@@ -1,0 +1,1775 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00047.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="f470e172-ca10-400e-b225-f7b6c3ae14c6">
+      <SHORT-NAME>ECU_EXTRACT</SHORT-NAME>
+      <ELEMENTS>
+        <SYSTEM UUID="f9cecf05-e87c-486a-8bed-970454460382">
+          <SHORT-NAME>EcuExtract</SHORT-NAME>
+          <CATEGORY>ECU_EXTRACT</CATEGORY>
+          <ANNOTATIONS>
+            <ANNOTATION T="2025-09-18T16:40:18.825+09:00">
+              <ANNOTATION-ORIGIN>DBC_C:/0.Work/3.Integration/e_estec_avas_asr_swp_fbl/References/DB/FD_CAN.dbc</ANNOTATION-ORIGIN>
+              <ANNOTATION-TEXT>
+                <DEF-LIST SI="Nodes">
+                  <DEF-ITEM SI="CGW">
+                    <SHORT-NAME>CGW</SHORT-NAME>
+                  </DEF-ITEM>
+                </DEF-LIST>
+                <DEF-LIST SI="Messages">
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>V_CGW_07_B</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>V_CGW_06_A</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>V_CGW_05_C</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>V_CGW_02_A</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>V_CGW_01_B</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>XCP_Response</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>XCP_Request</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>BSD_01_50ms_P11</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>TCU_01_10ms_P11</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>TCU_01_10ms_P06</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>BSD_01_50ms_P06</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_MDPS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_ECS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>Normal_Msg_FD_TP_01_B</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>Normal_Msg_FD_TP_01_A</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_CGW</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>CGW_GW1_0xAB</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>ECS_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>ECS_02_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>MFC_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>SPAS_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>ESC_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>ESC_02_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>ESC_03_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>WHL_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>BSD_01_50ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>SCC_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>SAS_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>MDPS_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>CLU_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>CLU_02_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>CLU_05_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>CLU_06_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>AWD_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>EMS_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>EMS_02_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>EMS_03_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>EMS_04_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>EMS_05_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>EMS_06_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>TCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>TCU_02_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>TCU_03_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>CCU_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>CCU_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>ACU_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>ODS_01_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>IBU_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>BCM_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>BCM_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>BCM_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>BCM_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>SMK_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>SMK_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>SMK_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>SMK_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>TPMS_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>AFLS_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>AHLS_01_300ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>AVM_01_600ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>PSB_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>SWRC_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>MFSW_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>MFSW_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>SCM_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>PSM_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>PSM_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>WPC_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>HSWS_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>DDM_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>DDM_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>DDM_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Diag" HELP-ENTRY="0">
+                    <SHORT-NAME>VESS_GST</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Diag" HELP-ENTRY="0">
+                    <SHORT-NAME>GST_VESS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Diag" HELP-ENTRY="1">
+                    <SHORT-NAME>GST_ALL</SHORT-NAME>
+                  </DEF-ITEM>
+                </DEF-LIST>
+                <DEF-LIST SI="Messages_E2E">
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V_CGW_07_B</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V_CGW_06_A</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V_CGW_05_C</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V_CGW_02_A</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V_CGW_01_B</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>XCP_Response</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>XCP_Request</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="YES">
+                    <SHORT-NAME>BSD_01_50ms_P11</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="YES">
+                    <SHORT-NAME>TCU_01_10ms_P11</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="YES">
+                    <SHORT-NAME>TCU_01_10ms_P06</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="YES">
+                    <SHORT-NAME>BSD_01_50ms_P06</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_MDPS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ECS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>Normal_Msg_FD_TP_01_B</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>Normal_Msg_FD_TP_01_A</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_CGW</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CGW_GW1_0xAB</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ECS_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ECS_02_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>MFC_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SPAS_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ESC_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ESC_02_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ESC_03_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>WHL_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="YES">
+                    <SHORT-NAME>BSD_01_50ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SCC_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SAS_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>MDPS_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="YES">
+                    <SHORT-NAME>CLU_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_02_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_05_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_06_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>AWD_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_02_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_03_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_04_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_05_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_06_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="YES">
+                    <SHORT-NAME>TCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TCU_02_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TCU_03_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CCU_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CCU_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ACU_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ODS_01_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>IBU_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BCM_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BCM_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BCM_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BCM_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SMK_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SMK_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SMK_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SMK_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TPMS_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>AFLS_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>AHLS_01_300ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>AVM_01_600ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>PSB_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SWRC_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>MFSW_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>MFSW_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SCM_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>PSM_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>PSM_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>WPC_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HSWS_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>DDM_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>DDM_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>DDM_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>VESS_GST</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>GST_VESS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>GST_ALL</SHORT-NAME>
+                  </DEF-ITEM>
+                </DEF-LIST>
+                <DEF-LIST SI="Messages_PNC">
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V_CGW_07_B</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V_CGW_06_A</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V_CGW_05_C</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V_CGW_02_A</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V_CGW_01_B</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>XCP_Response</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>XCP_Request</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BSD_01_50ms_P11</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TCU_01_10ms_P11</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TCU_01_10ms_P06</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BSD_01_50ms_P06</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_MDPS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ECS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>Normal_Msg_FD_TP_01_B</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>Normal_Msg_FD_TP_01_A</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_CGW</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CGW_GW1_0xAB</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ECS_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ECS_02_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>MFC_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SPAS_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ESC_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ESC_02_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ESC_03_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>WHL_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BSD_01_50ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SCC_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SAS_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>MDPS_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_02_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_05_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_06_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>AWD_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_02_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_03_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_04_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_05_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>EMS_06_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TCU_02_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TCU_03_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CCU_01_20ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CCU_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ACU_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>ODS_01_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>IBU_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BCM_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BCM_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BCM_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BCM_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SMK_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SMK_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SMK_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SMK_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TPMS_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>AFLS_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>AHLS_01_300ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>AVM_01_600ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>PSB_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SWRC_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>MFSW_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>MFSW_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SCM_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>PSM_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>PSM_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>WPC_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HSWS_01_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>DDM_01_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>DDM_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>DDM_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>VESS_GST</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>GST_VESS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>GST_ALL</SHORT-NAME>
+                  </DEF-ITEM>
+                </DEF-LIST>
+                <DEF-LIST SI="Options">
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_PREFIX_ENABLE</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_DIAGMSG_TO_CANFDFRAME</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_GENERATE_PORT_SN</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_SYSTEM_SIGNAL_WITH_MESSAGE_NAME</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_SEPARATE_SYSTEM_SIGNALS_FOR_DUPLICATED_NAME</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_E2E_DLC_ENABLE</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="false">
+                    <SHORT-NAME>B_CREATE_JSON</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="false">
+                    <SHORT-NAME>B_PN_WAKEUP_SUPPORT_ENABLE</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_GENERATE_SWC</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="FD_CAN_1">
+                    <SHORT-NAME>S_CLUSTER_NAME</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="NONE">
+                    <SHORT-NAME>S_MSG_SIGGROUP</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="DBCImport">
+                    <SHORT-NAME>S_PKG_NAME</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>S_CAN_DRIVER</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>S_MSG_TYPE_NONE_SIG_GRP</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="FD_CAN_1_">
+                    <SHORT-NAME>S_PREFIX_NAME</SHORT-NAME>
+                  </DEF-ITEM>
+                </DEF-LIST>
+              </ANNOTATION-TEXT>
+            </ANNOTATION>
+            <ANNOTATION T="2025-09-25T08:55:24.808+09:00">
+              <ANNOTATION-ORIGIN>DBC_D:/swp_cyt/e_estec_avas_asr_swp/e_estec_avas_asr_swp_fbl/References/DB/20250804_STD_DB_CAR_R2.0_2024_FD_M_v25.05.01.dbc</ANNOTATION-ORIGIN>
+              <ANNOTATION-TEXT>
+                <DEF-LIST SI="Nodes">
+                  <DEF-ITEM SI="VESS_FD">
+                    <SHORT-NAME>VESS_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                </DEF-LIST>
+                <DEF-LIST SI="Messages">
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>HTCU_04_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>HU_USM_02_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>PDC_FD_15_300ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Diag" HELP-ENTRY="0">
+                    <SHORT-NAME>VESS_GST</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>TCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>HU_USM_04_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Diag" HELP-ENTRY="0">
+                    <SHORT-NAME>GST_VESS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>HCU_04_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>OBC_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>BMS_06_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>CLU_04_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>CLU_05_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>HU_CLU_02_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>HU_GW_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>SOUND_TEST_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>TP_VESS_HU_Dev_Res</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>GNSS_05_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>TP_HU_VESS_Dev_Req</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>IAU_FD_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>WHL_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>BDC_FD_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>V2LC_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Diag" HELP-ENTRY="1">
+                    <SHORT-NAME>GST_ALL</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>VESS_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>HCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>CLU_19_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>HCU_03_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>HU_AMP_02_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>VCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>HTCU_05_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>VESS_01_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>VCMS_02_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>V2LC_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_AMP_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_RRC_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_ccIC_24_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_ICMU_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_ICC_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_ADP_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_ETCS_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_CDU_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_VESS_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_CGW_CCU</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_CLU_MM_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_H_U_MM_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_MKBD_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Ignore">
+                    <SHORT-NAME>NM_PIM_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                </DEF-LIST>
+                <DEF-LIST SI="Messages_E2E">
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HTCU_04_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HU_USM_02_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="YES">
+                    <SHORT-NAME>PDC_FD_15_300ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>VESS_GST</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HU_USM_04_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>GST_VESS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HCU_04_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>OBC_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BMS_06_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_04_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_05_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HU_CLU_02_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HU_GW_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SOUND_TEST_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TP_VESS_HU_Dev_Res</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>GNSS_05_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TP_HU_VESS_Dev_Req</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>IAU_FD_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>WHL_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BDC_FD_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V2LC_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>GST_ALL</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="YES">
+                    <SHORT-NAME>VESS_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_19_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HCU_03_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HU_AMP_02_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>VCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HTCU_05_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="YES">
+                    <SHORT-NAME>VESS_01_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>VCMS_02_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V2LC_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_AMP_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_RRC_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ccIC_24_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ICMU_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ICC_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ADP_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ETCS_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_CDU_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_VESS_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_CGW_CCU</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_CLU_MM_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_H_U_MM_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_MKBD_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_PIM_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                </DEF-LIST>
+                <DEF-LIST SI="Messages_PNC">
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HTCU_04_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HU_USM_02_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>PDC_FD_15_300ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>VESS_GST</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HU_USM_04_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>GST_VESS</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HCU_04_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>OBC_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BMS_06_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_04_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_05_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HU_CLU_02_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HU_GW_03_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>SOUND_TEST_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TP_VESS_HU_Dev_Res</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>GNSS_05_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>TP_HU_VESS_Dev_Req</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>IAU_FD_04_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>WHL_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>BDC_FD_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V2LC_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>GST_ALL</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>VESS_02_200ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>CLU_19_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HCU_03_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HU_AMP_02_00ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>VCU_01_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>HTCU_05_10ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>VESS_01_1000ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>VCMS_02_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>V2LC_01_100ms</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_AMP_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_RRC_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ccIC_24_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ICMU_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ICC_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ADP_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_ETCS_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_CDU_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_VESS_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_CGW_CCU</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_CLU_MM_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_H_U_MM_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_MKBD_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>NM_PIM_FD</SHORT-NAME>
+                  </DEF-ITEM>
+                </DEF-LIST>
+                <DEF-LIST SI="Options">
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_PREFIX_ENABLE</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_DIAGMSG_TO_CANFDFRAME</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_GENERATE_PORT_SN</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_SYSTEM_SIGNAL_WITH_MESSAGE_NAME</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_SEPARATE_SYSTEM_SIGNALS_FOR_DUPLICATED_NAME</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_E2E_DLC_ENABLE</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="false">
+                    <SHORT-NAME>B_CREATE_JSON</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="false">
+                    <SHORT-NAME>B_PN_WAKEUP_SUPPORT_ENABLE</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="true">
+                    <SHORT-NAME>B_GENERATE_SWC</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="FD_CAN_1">
+                    <SHORT-NAME>S_CLUSTER_NAME</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="E2E_ONLY">
+                    <SHORT-NAME>S_MSG_SIGGROUP</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="DBCImport">
+                    <SHORT-NAME>S_PKG_NAME</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="Can [/TS_T40D13M1I0R0/Can]">
+                    <SHORT-NAME>S_CAN_DRIVER</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="--">
+                    <SHORT-NAME>S_MSG_TYPE_NONE_SIG_GRP</SHORT-NAME>
+                  </DEF-ITEM>
+                  <DEF-ITEM SI="FD_CAN_1_">
+                    <SHORT-NAME>S_PREFIX_NAME</SHORT-NAME>
+                  </DEF-ITEM>
+                </DEF-LIST>
+              </ANNOTATION-TEXT>
+            </ANNOTATION>
+          </ANNOTATIONS>
+          <FIBEX-ELEMENTS>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="ECU-INSTANCE">/ECU_EXTRACT/FBL</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="CAN-TP-CONFIG">/DBCImport/CANTP/CanTpConfig_FD_CAN_1</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="CAN-CLUSTER">/DBCImport/CLUSTERS/FD_CAN_1</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/DBCImport/FRAMES/CanFrame_FD_CAN_1_GST_ALL</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/DBCImport/FRAMES/CanFrame_FD_CAN_1_GST_VESS</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/DBCImport/FRAMES/CanFrame_FD_CAN_1_VESS_GST</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="N-PDU">/DBCImport/PDUS/NPdu_FD_CAN_1_GST_ALL</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="N-PDU">/DBCImport/PDUS/NPdu_FD_CAN_1_GST_VESS</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="N-PDU">/DBCImport/PDUS/NPdu_FD_CAN_1_VESS_GST</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_GST_ALL</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_GST_VESS</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+            <FIBEX-ELEMENT-REF-CONDITIONAL>
+              <FIBEX-ELEMENT-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_VESS_GST</FIBEX-ELEMENT-REF>
+            </FIBEX-ELEMENT-REF-CONDITIONAL>
+          </FIBEX-ELEMENTS>
+          <MAPPINGS>
+            <SYSTEM-MAPPING UUID="16e3265a-abf0-4381-9fa8-5e3afcf459f0">
+              <SHORT-NAME>DataMappings</SHORT-NAME>
+            </SYSTEM-MAPPING>
+            <SYSTEM-MAPPING UUID="4f2f9d26-8896-4006-acb5-216c76ef491d">
+              <SHORT-NAME>SwMappings</SHORT-NAME>
+              <SW-MAPPINGS>
+                <SWC-TO-ECU-MAPPING UUID="87934f88-bd64-41e6-b1ba-d7250e6750ab">
+                  <SHORT-NAME>SwMapping0</SHORT-NAME>
+                  <COMPONENT-IREFS>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_DiagnosticService</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_WdgMTest</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/BswM</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/ComM</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Csm</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/DET</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Dcm</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/EcuM</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/KeyM</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Os_Master</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/WdgM</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/ECU_EXTRACT/EcuExtract/RootSwCompositionPrototype</CONTEXT-COMPOSITION-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Fota</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                  </COMPONENT-IREFS>
+                  <ECU-INSTANCE-REF DEST="ECU-INSTANCE">/ECU_EXTRACT/FBL</ECU-INSTANCE-REF>
+                </SWC-TO-ECU-MAPPING>
+              </SW-MAPPINGS>
+            </SYSTEM-MAPPING>
+            <SYSTEM-MAPPING UUID="317b0cea-a871-4ea0-8940-bead63c2f02b">
+              <SHORT-NAME>PncMappings</SHORT-NAME>
+            </SYSTEM-MAPPING>
+          </MAPPINGS>
+          <ROOT-SOFTWARE-COMPOSITIONS>
+            <ROOT-SW-COMPOSITION-PROTOTYPE UUID="809e9963-14ab-4c03-8d7e-15a9c409ae54">
+              <SHORT-NAME>RootSwCompositionPrototype</SHORT-NAME>
+              <SOFTWARE-COMPOSITION-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/ECU_EXTRACT/EcuComposition</SOFTWARE-COMPOSITION-TREF>
+            </ROOT-SW-COMPOSITION-PROTOTYPE>
+          </ROOT-SOFTWARE-COMPOSITIONS>
+          <SYSTEM-VERSION>4.4.0</SYSTEM-VERSION>
+        </SYSTEM>
+        <ECU-INSTANCE UUID="76c506bd-1f88-4c78-8130-cddb702f7d07">
+          <SHORT-NAME>FBL</SHORT-NAME>
+          <COMM-CONTROLLERS>
+            <CAN-COMMUNICATION-CONTROLLER UUID="31a67467-4ed5-4e80-9c1a-932357534e1d">
+              <SHORT-NAME>CCM_PCAN</SHORT-NAME>
+              <CAN-COMMUNICATION-CONTROLLER-VARIANTS>
+                <CAN-COMMUNICATION-CONTROLLER-CONDITIONAL>
+                  <CAN-CONTROLLER-ATTRIBUTES>
+                    <CAN-CONTROLLER-CONFIGURATION/>
+                  </CAN-CONTROLLER-ATTRIBUTES>
+                </CAN-COMMUNICATION-CONTROLLER-CONDITIONAL>
+              </CAN-COMMUNICATION-CONTROLLER-VARIANTS>
+            </CAN-COMMUNICATION-CONTROLLER>
+            <CAN-COMMUNICATION-CONTROLLER UUID="d893f0e5-210f-498d-9f33-9bb105548c37">
+              <SHORT-NAME>FBL_FD_CAN_1</SHORT-NAME>
+              <CAN-COMMUNICATION-CONTROLLER-VARIANTS>
+                <CAN-COMMUNICATION-CONTROLLER-CONDITIONAL>
+                  <CAN-CONTROLLER-ATTRIBUTES>
+                    <CAN-CONTROLLER-CONFIGURATION/>
+                  </CAN-CONTROLLER-ATTRIBUTES>
+                </CAN-COMMUNICATION-CONTROLLER-CONDITIONAL>
+              </CAN-COMMUNICATION-CONTROLLER-VARIANTS>
+            </CAN-COMMUNICATION-CONTROLLER>
+          </COMM-CONTROLLERS>
+          <CONNECTORS>
+            <CAN-COMMUNICATION-CONNECTOR UUID="677053a6-981f-4296-830c-8045d8445a5d">
+              <SHORT-NAME>Conn_CCM_PCAN</SHORT-NAME>
+              <COMM-CONTROLLER-REF DEST="CAN-COMMUNICATION-CONTROLLER">/ECU_EXTRACT/FBL/CCM_PCAN</COMM-CONTROLLER-REF>
+              <ECU-COMM-PORT-INSTANCES>
+                <FRAME-PORT UUID="51d7d622-be4c-4215-b684-2499cf81313c">
+                  <SHORT-NAME>FP_CCM_PCAN_CCM_GST_OUT</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>OUT</COMMUNICATION-DIRECTION>
+                </FRAME-PORT>
+                <I-PDU-PORT UUID="243ee647-be36-46e6-8784-9e7b8749ecd9">
+                  <SHORT-NAME>PP_CCM_PCAN_CCM_GST_OUT</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>OUT</COMMUNICATION-DIRECTION>
+                </I-PDU-PORT>
+                <FRAME-PORT UUID="34e3c4e7-8df9-4bed-91a2-984b54671af7">
+                  <SHORT-NAME>FP_CCM_PCAN_GST_CCM_IN</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>IN</COMMUNICATION-DIRECTION>
+                </FRAME-PORT>
+                <I-PDU-PORT UUID="f7f93df6-7c7e-465a-923a-80b91bf87b61">
+                  <SHORT-NAME>PP_CCM_PCAN_GST_CCM_IN</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>IN</COMMUNICATION-DIRECTION>
+                </I-PDU-PORT>
+                <FRAME-PORT UUID="98d9246a-0747-4a0a-9b00-7286564b8b2a">
+                  <SHORT-NAME>FP_CCM_PCAN_GST_ALL_IN</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>IN</COMMUNICATION-DIRECTION>
+                </FRAME-PORT>
+                <I-PDU-PORT UUID="4b1f0466-3f56-42e8-a60d-32ac59fe1f0a">
+                  <SHORT-NAME>PP_CCM_PCAN_GST_ALL_IN</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>IN</COMMUNICATION-DIRECTION>
+                </I-PDU-PORT>
+              </ECU-COMM-PORT-INSTANCES>
+            </CAN-COMMUNICATION-CONNECTOR>
+            <CAN-COMMUNICATION-CONNECTOR UUID="a8792e1c-6630-4911-8a09-da42514b5364">
+              <SHORT-NAME>Conn_FBL_FD_CAN_1</SHORT-NAME>
+              <COMM-CONTROLLER-REF DEST="CAN-COMMUNICATION-CONTROLLER">/ECU_EXTRACT/FBL/FBL_FD_CAN_1</COMM-CONTROLLER-REF>
+              <ECU-COMM-PORT-INSTANCES>
+                <FRAME-PORT UUID="de4b42d9-8132-42b3-b931-714d63cc398f">
+                  <SHORT-NAME>FP_FBL_FD_CAN_1_VESS_GST_OUT</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>OUT</COMMUNICATION-DIRECTION>
+                </FRAME-PORT>
+                <I-PDU-PORT UUID="dabc7fab-5aca-43b5-a940-4f6ba1b77a87">
+                  <SHORT-NAME>PP_FBL_FD_CAN_1_VESS_GST_OUT</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>OUT</COMMUNICATION-DIRECTION>
+                </I-PDU-PORT>
+                <FRAME-PORT UUID="bfa879f6-1290-4a6a-bff4-30fc8ef57de9">
+                  <SHORT-NAME>FP_FBL_FD_CAN_1_GST_VESS_IN</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>IN</COMMUNICATION-DIRECTION>
+                </FRAME-PORT>
+                <I-PDU-PORT UUID="23e53be3-7314-4cb2-b0a0-5907edd2f9c5">
+                  <SHORT-NAME>PP_FBL_FD_CAN_1_GST_VESS_IN</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>IN</COMMUNICATION-DIRECTION>
+                </I-PDU-PORT>
+                <FRAME-PORT UUID="4f397e09-e9c6-48ef-8fda-d193fed793c7">
+                  <SHORT-NAME>FP_FBL_FD_CAN_1_GST_ALL_IN</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>IN</COMMUNICATION-DIRECTION>
+                </FRAME-PORT>
+                <I-PDU-PORT UUID="2abe5194-599f-4deb-971c-6850e78d941b">
+                  <SHORT-NAME>PP_FBL_FD_CAN_1_GST_ALL_IN</SHORT-NAME>
+                  <COMMUNICATION-DIRECTION>IN</COMMUNICATION-DIRECTION>
+                </I-PDU-PORT>
+              </ECU-COMM-PORT-INSTANCES>
+            </CAN-COMMUNICATION-CONNECTOR>
+          </CONNECTORS>
+          <SLEEP-MODE-SUPPORTED>false</SLEEP-MODE-SUPPORTED>
+          <WAKE-UP-OVER-BUS-SUPPORTED>false</WAKE-UP-OVER-BUS-SUPPORTED>
+        </ECU-INSTANCE>
+        <COMPOSITION-SW-COMPONENT-TYPE UUID="549f3a89-2d3d-4be0-9b01-24c2abb5b427">
+          <SHORT-NAME>EcuComposition</SHORT-NAME>
+          <COMPONENTS>
+            <SW-COMPONENT-PROTOTYPE UUID="ac5ef84e-5fe6-423c-98b9-894b788070ba">
+              <SHORT-NAME>SWC_AppMode</SHORT-NAME>
+              <TYPE-TREF DEST="APPLICATION-SW-COMPONENT-TYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="cc15f187-5b5b-47c9-99da-8696b052465b">
+              <SHORT-NAME>SWC_DiagnosticService</SHORT-NAME>
+              <TYPE-TREF DEST="APPLICATION-SW-COMPONENT-TYPE">/AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="cfd16c41-26ae-4326-b2fa-d056ef8d219a">
+              <SHORT-NAME>SWC_WdgMTest</SHORT-NAME>
+              <TYPE-TREF DEST="APPLICATION-SW-COMPONENT-TYPE">/App_WdgM/SWC_WdgMTest</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="e0ea9250-6762-4397-a20a-e627b33fbdd4">
+              <SHORT-NAME>BswM</SHORT-NAME>
+              <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/BswM/ServiceSwComponentTypes/BswM_Partition_Main</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="17378a2b-a7fb-4246-9c40-e27776d7f34a">
+              <SHORT-NAME>ComM</SHORT-NAME>
+              <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/Svc_ComM/ServiceSwComponentType/ComM</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="624f1372-edad-4b92-a3e0-7e99e193b8c7">
+              <SHORT-NAME>Csm</SHORT-NAME>
+              <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/Csm/ServiceSwComponentTypes/Csm</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="e474c6c0-7baf-4857-96e6-f2aa4d4543e6">
+              <SHORT-NAME>DET</SHORT-NAME>
+              <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/Svc_Det/ServiceSwComponentTypes/DET</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="bed61f84-9f31-495a-a259-ff702da1b1ef">
+              <SHORT-NAME>Dcm</SHORT-NAME>
+              <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/Svc_Dcm/Dcm</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="8190ebbf-d66d-4cd3-8ebb-c8a70be182dd">
+              <SHORT-NAME>EcuM</SHORT-NAME>
+              <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/EcuM/ServiceSwComponentTypes/EcuM</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="9dd52882-39f7-43aa-9c27-8477dc092c75">
+              <SHORT-NAME>KeyM</SHORT-NAME>
+              <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/KeyM/ServiceSwComponentTypes/KeyM</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="8aac50f8-8401-4773-882d-cb18059ee42c">
+              <SHORT-NAME>WdgM</SHORT-NAME>
+              <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/WdgM/ServiceSwComponentTypes/WdgM</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="f13d897c-cfd3-41e5-9ffb-141c811fdcd8">
+              <SHORT-NAME>Fota</SHORT-NAME>
+              <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/Fota/ServiceSwComponentTypes/Fota</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+            <SW-COMPONENT-PROTOTYPE UUID="cb7a0fe4-ded6-4bde-95cf-b69f56bcdf92">
+              <SHORT-NAME>Os_Master</SHORT-NAME>
+              <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/Os/ServiceSwComponentTypes/Os_Master</TYPE-TREF>
+            </SW-COMPONENT-PROTOTYPE>
+          </COMPONENTS>
+          <CONNECTORS>
+            <ASSEMBLY-SW-CONNECTOR UUID="91aa2014-4744-4b94-855c-7397768d340a">
+              <SHORT-NAME>modeSwitchPort_Dcm_DiagnosticSessionControlModeSwitchInterfaceOfBswMTomodeNotificationPort_SessionControlOfSWC_DiagnosticService</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/BswM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/BswM/ServiceSwComponentTypes/BswM_Partition_Main/modeSwitchPort_Dcm_DiagnosticSessionControlModeSwitchInterface</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_DiagnosticService</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/modeNotificationPort_SessionControl</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="f57743bb-36e8-40d9-b31e-c552ed0f86fc">
+              <SHORT-NAME>modeSwitchPort_InitStateOfBswMTomodeNotificationPort_InitStateOfSWC_AppMode</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/BswM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/BswM/ServiceSwComponentTypes/BswM_Partition_Main/modeSwitchPort_InitState</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode/modeNotificationPort_InitState</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="50b4a653-16c5-4595-8c31-4fdb2a80d163">
+              <SHORT-NAME>modeSwitchPort_WakeupEventOfBswMTomodeNotificationPort_WakeupEventOfSWC_AppMode</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/BswM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/BswM/ServiceSwComponentTypes/BswM_Partition_Main/modeSwitchPort_WakeupEvent</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode/modeNotificationPort_WakeupEvent</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="9e4e8840-c3ad-41e8-b0fb-e099168f3507">
+              <SHORT-NAME>CallbackDCMRequestServicesOfSWC_DiagnosticServiceToCallbackDCMRequestServices_ECU1OfDcm</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_DiagnosticService</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/CallbackDCMRequestServices</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Dcm</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/Svc_Dcm/Dcm/CallbackDCMRequestServices_ECU1</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="b251ce1b-9b7b-455b-94d4-9fda70f9c789">
+              <SHORT-NAME>DCMServicesOfDcmToDCM_ServicesOfSWC_DiagnosticService</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Dcm</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/Svc_Dcm/Dcm/DCMServices</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_DiagnosticService</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/DCM_Services</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="19bd2de2-f290-4014-b533-f83b879dd59b">
+              <SHORT-NAME>ServiceRequestManufacturerNotification_DcmDsdServiceRequestManufacturerNotification0OfSWC_DiagnosticServiceToServiceRequestSupplierNotification_DcmDsdServiceRequestSupplierNotification0OfDcm</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_DiagnosticService</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/ServiceRequestManufacturerNotification_DcmDsdServiceRequestManufacturerNotification0</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Dcm</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/Svc_Dcm/Dcm/ServiceRequestSupplierNotification_DcmDsdServiceRequestSupplierNotification0</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="eff57725-6280-43ee-a8ad-b59c2263bc6d">
+              <SHORT-NAME>UploadDownloadServicesOfSWC_DiagnosticServiceToUploadDownloadServicesOfDcm</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_DiagnosticService</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/UploadDownloadServices</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Dcm</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/Svc_Dcm/Dcm/UploadDownloadServices</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="8529772f-ae84-4086-b7a2-364019f7d516">
+              <SHORT-NAME>staterequestOfEcuMToclientPort_StateRequestOfSWC_AppMode</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/EcuM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/EcuM/ServiceSwComponentTypes/EcuM/staterequest</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode/clientPort_StateRequest</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="6181dc5b-ee38-483e-a3c0-0e9567ccdc07">
+              <SHORT-NAME>currentModeOfEcuMTomodeNotificationPort_currentModeOfSWC_AppMode</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/EcuM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/EcuM/ServiceSwComponentTypes/EcuM/currentMode</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode/modeNotificationPort_currentMode</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="298023d3-fbc9-4805-a510-700b9d260a9f">
+              <SHORT-NAME>bootTargetOfEcuMTorequirePort_BootTargetOfSWC_AppMode</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/EcuM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/EcuM/ServiceSwComponentTypes/EcuM/bootTarget</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode/requirePort_BootTarget</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="6e3cad47-e5c3-45f7-be33-1bcb3b34a5ea">
+              <SHORT-NAME>timeOfEcuMTorequirePort_EcuMTimeOfSWC_AppMode</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/EcuM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/EcuM/ServiceSwComponentTypes/EcuM/time</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode/requirePort_EcuMTime</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="450afaa8-a9e8-40ad-b202-506930adcb65">
+              <SHORT-NAME>shutdownTargetOfEcuMTorequirePort_ShutdownTargetOfSWC_AppMode</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/EcuM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/EcuM/ServiceSwComponentTypes/EcuM/shutdownTarget</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode/requirePort_ShutdownTarget</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="7f909dac-df2b-4cbe-843f-ca23bc394783">
+              <SHORT-NAME>localSupervision_SE_Init_CP_Init_AS0OfWdgMToSE_Init_CP_AS0OfSWC_WdgMTest</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/WdgM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/WdgM/ServiceSwComponentTypes/WdgM/localSupervision_SE_Init_CP_Init_AS0</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_WdgMTest</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/App_WdgM/SWC_WdgMTest/SE_Init_CP_AS0</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="63a4e5c4-cbc8-4423-a7f0-e9ecc8cf83b1">
+              <SHORT-NAME>globalSupervisionOfWdgMToWdgM_GlobalSupervisionOfSWC_WdgMTest</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/WdgM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/WdgM/ServiceSwComponentTypes/WdgM/globalSupervision</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_WdgMTest</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/App_WdgM/SWC_WdgMTest/WdgM_GlobalSupervision</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="ae5d75f6-5138-46a6-b3fa-6fe08deb4f48">
+              <SHORT-NAME>globalModeOfWdgMToglobalModeOfSWC_WdgMTest</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/WdgM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/WdgM/ServiceSwComponentTypes/WdgM/globalMode</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_WdgMTest</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/App_WdgM/SWC_WdgMTest/globalMode</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="c85a3d67-ac34-48bd-9e5c-8058f945e053">
+              <SHORT-NAME>Swap_ServiceRequestNotificationOfFotaToServiceRequestSupplierNotification_DcmDsdServiceRequestSupplierNotification1OfDcm</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Fota</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/Fota/ServiceSwComponentTypes/Fota/Swap_ServiceRequestNotification</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Dcm</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/Svc_Dcm/Dcm/ServiceRequestSupplierNotification_DcmDsdServiceRequestSupplierNotification1</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="61345dad-7ac1-4532-bbd5-5ee685f226e5">
+              <SHORT-NAME>staterequestOfEcuMToFota_StateRequestOfFota</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/EcuM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/EcuM/ServiceSwComponentTypes/EcuM/staterequest</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Fota</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/Fota/ServiceSwComponentTypes/Fota/Fota_StateRequest</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="a62ad04a-4970-4168-bf4d-c2f0027261e4">
+              <SHORT-NAME>SecurityAccess_L1OfSWC_DiagnosticServiceToSecurityAccess_L1OfDcm</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_DiagnosticService</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/SecurityAccess_L1</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Dcm</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/Svc_Dcm/Dcm/SecurityAccess_L1</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="7f69f562-88e3-47d3-bca8-de0be072f550">
+              <SHORT-NAME>modeRequestPort_ComMMode_FD_CAN_1OfSWC_AppModeTomodeRequestPort_ComMMode_FD_CAN_1OfBswM</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode/modeRequestPort_ComMMode_FD_CAN_1</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/BswM</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/BswM/ServiceSwComponentTypes/BswM_Partition_Main/modeRequestPort_ComMMode_FD_CAN_1</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="e3d74346-0f56-4b1a-9171-138940030468">
+              <SHORT-NAME>modeSwitchPort_CanSMBORState_FD_CAN_1OfBswMTomodeNotificationPort_CanSMBORState_FD_CAN_1OfSWC_AppMode</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/BswM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/BswM/ServiceSwComponentTypes/BswM_Partition_Main/modeSwitchPort_CanSMBORState_FD_CAN_1</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode/modeNotificationPort_CanSMBORState_FD_CAN_1</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="cfae54b7-3bcc-405a-9938-2fd47fba04dc">
+              <SHORT-NAME>modeSwitchPort_CanSMState_FD_CAN_1OfBswMTomodeNotificationPort_CanSMState_FD_CAN_1OfSWC_AppMode</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/BswM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/BswM/ServiceSwComponentTypes/BswM_Partition_Main/modeSwitchPort_CanSMState_FD_CAN_1</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode/modeNotificationPort_CanSMState_FD_CAN_1</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="c96b063e-f28d-47c6-80d3-045472cf3692">
+              <SHORT-NAME>modeSwitchPort_ComMMode_FD_CAN_1OfBswMTomodeNotificationPort_ComMMode_FD_CAN_1OfSWC_AppMode</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/BswM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/BswM/ServiceSwComponentTypes/BswM_Partition_Main/modeSwitchPort_ComMMode_FD_CAN_1</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_AppMode</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppMode/ApplicationSwComponentTypes/SWC_AppMode/modeNotificationPort_ComMMode_FD_CAN_1</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="a573baff-2604-4b77-b586-58233492771e">
+              <SHORT-NAME>modeSwitchPort_Dcm_CommunicationControlModeSwitchInterface_ComMChannel_FD_CAN_1OfBswMToDcm_CommunicationControlModeSwitchInterface_ComMChannel_FD_CAN_1OfSWC_DiagnosticService</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/BswM</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/BswM/ServiceSwComponentTypes/BswM_Partition_Main/modeSwitchPort_Dcm_CommunicationControlModeSwitchInterface_ComMChannel_FD_CAN_1</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_DiagnosticService</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/Dcm_CommunicationControlModeSwitchInterface_ComMChannel_FD_CAN_1</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+            <ASSEMBLY-SW-CONNECTOR UUID="43225c24-64a2-4d6c-896f-d3be457aa287">
+              <SHORT-NAME>CsmJob_RandomGenerate_L1OfCsmToHaeHsmRandomGenerate_L1_CsmRandomGenerateConfigOfSWC_DiagnosticService</SHORT-NAME>
+              <PROVIDER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/Csm</CONTEXT-COMPONENT-REF>
+                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/Csm/ServiceSwComponentTypes/Csm/CsmJob_RandomGenerate_L1</TARGET-P-PORT-REF>
+              </PROVIDER-IREF>
+              <REQUESTER-IREF>
+                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/ECU_EXTRACT/EcuComposition/SWC_DiagnosticService</CONTEXT-COMPONENT-REF>
+                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/HaeHsmRandomGenerate_L1_CsmRandomGenerateConfig</TARGET-R-PORT-REF>
+              </REQUESTER-IREF>
+            </ASSEMBLY-SW-CONNECTOR>
+          </CONNECTORS>
+        </COMPOSITION-SW-COMPONENT-TYPE>
+      </ELEMENTS>
+    </AR-PACKAGE>
+    <AR-PACKAGE UUID="b3850f83-0ada-4eb1-9028-4d37a359855f">
+      <SHORT-NAME>SW_COPONENTS</SHORT-NAME>
+    </AR-PACKAGE>
+    <AR-PACKAGE UUID="bbaa19b4-1836-4f31-89b5-44a68c91b25f">
+      <SHORT-NAME>FIBEX_ELEMENTS</SHORT-NAME>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>
+

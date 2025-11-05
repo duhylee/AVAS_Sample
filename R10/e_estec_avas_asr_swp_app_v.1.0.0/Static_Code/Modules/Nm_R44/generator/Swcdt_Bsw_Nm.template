@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00047.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="51551e37-6b72-42bd-a298-9e1787bab3a0">
+      <SHORT-NAME>Svc_Nm</SHORT-NAME>
+      <ELEMENTS>
+        <SWC-IMPLEMENTATION UUID="c86573c9-fafa-4b6e-a968-503b80a6c529">
+          <SHORT-NAME>SwcImplementation_Nm</SHORT-NAME>
+          <SWC-BSW-MAPPING-REF DEST="SWC-BSW-MAPPING">/Bsw_Nm/SwcBswMapping_Nm</SWC-BSW-MAPPING-REF>
+          <BEHAVIOR-REF DEST="SWC-INTERNAL-BEHAVIOR">/Svc_Nm/ServiceSwComponentTypes/Nm/SwcIB_Nm</BEHAVIOR-REF>
+        </SWC-IMPLEMENTATION>
+      </ELEMENTS>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="6c04e4c9-a93d-4590-b1df-5a8e1dabe012">
+          <SHORT-NAME>ClientServerInterfaces</SHORT-NAME>
+          <ELEMENTS>
+            <CLIENT-SERVER-INTERFACE UUID="44e992c0-d5ec-430b-8c83-de10ab5e0890">
+              <SHORT-NAME>Nm_ChangeTWaitBusSleep</SHORT-NAME>
+              <IS-SERVICE>true</IS-SERVICE>
+              <SERVICE-KIND>VENDOR-SPECIFIC</SERVICE-KIND>
+              <OPERATIONS>
+                <CLIENT-SERVER-OPERATION UUID="bbf3bd0a-9a1a-46d5-8ba7-c5b3cc19597e">
+                  <SHORT-NAME>ChangeTWaitBusSleep</SHORT-NAME>
+                  <ARGUMENTS>
+                    <ARGUMENT-DATA-PROTOTYPE UUID="b680227e-e8d8-4efa-9e93-0055806dbca8">
+                      <SHORT-NAME>TwaitBusSleep</SHORT-NAME>
+                      <TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR_DataTypes/ImplementationDataTypes/uint32</TYPE-TREF>
+                      <DIRECTION>IN</DIRECTION>
+                    </ARGUMENT-DATA-PROTOTYPE>
+                  </ARGUMENTS>
+                </CLIENT-SERVER-OPERATION>
+              </OPERATIONS>
+            </CLIENT-SERVER-INTERFACE>
+          </ELEMENTS>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="858f12a6-1fd2-4b09-852b-5324aa9b20ca">
+          <SHORT-NAME>ServiceSwComponentTypes</SHORT-NAME>
+          <ELEMENTS>
+            <SERVICE-SW-COMPONENT-TYPE UUID="59c8d885-fdd3-4283-8c48-0ac0d7a3bfa6">
+              <SHORT-NAME>Nm</SHORT-NAME>
+              <PORTS>
+                <P-PORT-PROTOTYPE UUID="87a6c011-4a38-4987-8c2a-78a4719214cd">
+                  <SHORT-NAME>Nm_ChangeTWaitBusSleep</SHORT-NAME>
+                  <PROVIDED-COM-SPECS>
+                    <SERVER-COM-SPEC>
+                      <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/Svc_Nm/ClientServerInterfaces/Nm_ChangeTWaitBusSleep/ChangeTWaitBusSleep</OPERATION-REF>
+                      <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                    </SERVER-COM-SPEC>
+                  </PROVIDED-COM-SPECS>
+                  <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/Svc_Nm/ClientServerInterfaces/Nm_ChangeTWaitBusSleep</PROVIDED-INTERFACE-TREF>
+                </P-PORT-PROTOTYPE>
+              </PORTS>
+              <INTERNAL-BEHAVIORS>
+                <SWC-INTERNAL-BEHAVIOR UUID="3ed70dfb-668e-4795-8c93-9165ea284d07">
+                  <SHORT-NAME>SwcIB_Nm</SHORT-NAME>
+                  <EVENTS>
+                    <OPERATION-INVOKED-EVENT UUID="4ec76014-c996-4d03-8ec7-7a366e945c1a">
+                      <SHORT-NAME>OIE_ChangeTWaitBusSleep_Nm_ChangeTWaitBusSleep_ChangeTWaitBusSleep</SHORT-NAME>
+                      <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/Svc_Nm/ServiceSwComponentTypes/Nm/SwcIB_Nm/ChangeTWaitBusSleep</START-ON-EVENT-REF>
+                      <OPERATION-IREF>
+                        <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/Svc_Nm/ServiceSwComponentTypes/Nm/Nm_ChangeTWaitBusSleep</CONTEXT-P-PORT-REF>
+                        <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/Svc_Nm/ClientServerInterfaces/Nm_ChangeTWaitBusSleep/ChangeTWaitBusSleep</TARGET-PROVIDED-OPERATION-REF>
+                      </OPERATION-IREF>
+                    </OPERATION-INVOKED-EVENT>
+                  </EVENTS>
+                  <HANDLE-TERMINATION-AND-RESTART>NO-SUPPORT</HANDLE-TERMINATION-AND-RESTART>
+                  <RUNNABLES>
+                    <RUNNABLE-ENTITY UUID="71f81c8b-8e34-49d9-8b83-653ea908d996">
+                      <SHORT-NAME>ChangeTWaitBusSleep</SHORT-NAME>
+                      <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                      <CAN-BE-INVOKED-CONCURRENTLY>true</CAN-BE-INVOKED-CONCURRENTLY>
+                      <SYMBOL>Nm_ChangeTWaitBusSleep</SYMBOL>
+                    </RUNNABLE-ENTITY>
+                  </RUNNABLES>
+                  <SUPPORTS-MULTIPLE-INSTANTIATION>false</SUPPORTS-MULTIPLE-INSTANTIATION>
+                </SWC-INTERNAL-BEHAVIOR>
+              </INTERNAL-BEHAVIORS>
+            </SERVICE-SW-COMPONENT-TYPE>
+          </ELEMENTS>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>
+

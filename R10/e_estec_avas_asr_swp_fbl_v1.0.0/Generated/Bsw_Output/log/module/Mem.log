@@ -1,0 +1,100 @@
+2025-10-20 16:41:13,531 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:41:13,531 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [Mem] Module initialization start
+2025-10-20 16:41:13,537 [INFO] com.autron.odin.generator.core.BswCodeGenModule - BSWMD Template Path: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_fbl_v1.0.0\Static_Code\Modules\Mem_R44\generator\Bswmdt_Mem_76_Pfls.template
+2025-10-20 16:41:13,537 [INFO] com.autron.odin.generator.core.BswCodeGenModule - SWCD Template Path: >>> Not Configuration!!! <<<
+2025-10-20 16:41:13,542 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 44
+2025-10-20 16:41:13,542 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 
+2025-10-20 16:41:13,542 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is {}
+2025-10-20 16:41:13,542 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:41:13,542 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:41:13,542 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:41:13,542 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:41:13,545 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [Mem] Get Module Bundle
+2025-10-20 16:41:13,545 [INFO] com.autron.odin.generator.core.BswCodeGenModule - >>> Module [Mem], jar version: [2.0.1.0] found at: 
+[C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_fbl_v1.0.0\Static_Code\Modules\Mem_R44\generator\com.autron.odin.generator.bsw.mem_2.0.1.0.jar]
+2025-10-20 16:41:13,545 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:41:13,545 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:41:13,545 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option GenericValidationPath in YML file. Default value is Build\ruleID.csv
+2025-10-20 16:41:13,545 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [Mem] Module initialization SUCCESS
+2025-10-20 16:41:28,646 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - ________________________________________________________________________________
+2025-10-20 16:41:28,649 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - [Mem] Load Input Files start
+2025-10-20 16:41:28,652 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option Mem in YML file. Default value is {CodeInputs=[Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml], BswmdInputs=[Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]}
+2025-10-20 16:41:28,652 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CodeInputs in YML file. Default value is [Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]
+2025-10-20 16:41:28,652 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option BswmdInputs in YML file. Default value is [Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]
+2025-10-20 16:41:28,658 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option Mem in YML file. Default value is {CodeInputs=[Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml], BswmdInputs=[Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]}
+2025-10-20 16:41:28,658 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CodeInputs in YML file. Default value is [Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]
+2025-10-20 16:41:28,658 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option BswmdInputs in YML file. Default value is [Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]
+2025-10-20 16:41:28,664 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option Mem in YML file. Default value is {CodeInputs=[Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml], BswmdInputs=[Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]}
+2025-10-20 16:41:28,664 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CodeInputs in YML file. Default value is [Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]
+2025-10-20 16:41:28,664 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option BswmdInputs in YML file. Default value is [Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]
+2025-10-20 16:41:28,667 [WARN] c.autron.odin.generator.core.logging.LogForModule - WRN000011: The input files below may be ignored as not found: 
+Generated\Bsw_Output\bswmd\Bswmd_Mem_76_Pfls.arxml
+2025-10-20 16:41:28,670 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total input files: 2
+2025-10-20 16:41:28,670 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_fbl_v1.0.0\Configuration\Ecu\Ecud_Mem_76_Pfls.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_fbl_v1.0.0\Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml
+
+2025-10-20 16:41:28,673 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_fbl_v1.0.0\Configuration\Ecu\Ecud_Mem_76_Pfls.arxml
+2025-10-20 16:41:28,673 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_fbl_v1.0.0\Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml
+2025-10-20 16:41:28,689 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total Resource Set Size [URI]: 2
+2025-10-20 16:41:28,689 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_fbl_v1.0.0/Configuration/Ecu/Ecud_Mem_76_Pfls.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_fbl_v1.0.0/Static_Code/Modules/Mem_R44/generator/Mem_76_Pfls_ECU_Configuration_PDF.arxml
+
+2025-10-20 16:41:28,689 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - INF000000: [Mem] Load Input Files SUCCESS in 43 ms
+2025-10-20 16:41:33,369 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:41:33,369 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [Mem] Module Generator initialize start
+2025-10-20 16:41:33,398 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanTrcv with version 2.0.0.0
+2025-10-20 16:41:33,398 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanSM with version 2.0.0.0
+2025-10-20 16:41:33,398 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Os with version 2.0.0.0
+2025-10-20 16:41:33,402 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module PduR with version 2.0.0.0
+2025-10-20 16:41:33,402 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Det with version 2.0.0.0
+2025-10-20 16:41:33,402 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Dcm with version 2.0.1.1
+2025-10-20 16:41:33,402 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Fota with version 2.1.2.0
+2025-10-20 16:41:33,402 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module KeyM with version 2.0.0.0
+2025-10-20 16:41:33,402 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Csm with version 2.0.0.0
+2025-10-20 16:41:33,402 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanTp with version 2.0.1.0
+2025-10-20 16:41:33,402 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module WdgIf with version 2.0.0.1
+2025-10-20 16:41:33,406 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Mem with version 2.0.1.0
+2025-10-20 16:41:33,406 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Crc with version 2.0.0.0
+2025-10-20 16:41:33,406 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanIf with version 2.0.0.0
+2025-10-20 16:41:33,406 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CryIf with version 2.0.0.1
+2025-10-20 16:41:33,406 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module OsImp with version 1.0.0.0
+2025-10-20 16:41:33,406 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module ComM with version 2.0.1.0
+2025-10-20 16:41:33,406 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module WdgM with version 2.0.1.1
+2025-10-20 16:41:33,406 [INFO] c.a.o.g.core.module.provider.BswGeneratorRegistry - Get module [Mem] with version 2.0.1.0
+2025-10-20 16:41:33,416 [INFO] c.autron.odin.generator.core.logging.LogForModule - 
+****************************************************************************************
+*                         HYUNDAI AUTOEVER Corp.                                       *
+*          AUTOSAR Mem Generation Tool Version 2.0.1.0 [15-Jun-2025]                   *
+*                    AUTOSAR Architecture Version 4.4.0.                               *
+****************************************************************************************
+
+2025-10-20 16:41:33,416 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Executing with FW version: 1.2.6.2
+2025-10-20 16:41:33,416 [INFO] com.autron.odin.generator.core.BswCodeGenModule - INF000000: Execute module: Mem, version: 2.0.1.0 started at 15-Jun-2025
+2025-10-20 16:41:33,416 [INFO] com.autron.odin.generator.core.BswCodeGenModule - START Module: Mem, version: 2.0.1.0
+2025-10-20 16:41:33,416 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Module options: 0 
+ {}
+2025-10-20 16:41:33,416 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Code Generator is loading all the required files.
+2025-10-20 16:41:33,418 [INFO] c.autron.odin.generator.core.logging.LogForModule - excuteGenerateFile init
+2025-10-20 16:41:33,418 [INFO] com.autron.odin.generator.core.module.ABaseModule - Start Mem set ABaseModule FileGenerator Settings
+2025-10-20 16:41:33,469 [INFO] com.autron.odin.generator.core.module.ABaseModule - End ABaseModule FileGenerator Settings...
+2025-10-20 16:41:33,469 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [Mem] Module Generator initialization SUCCESS
+2025-10-20 16:41:35,600 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - ________________________________________________________________________________
+2025-10-20 16:41:35,603 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - [Mem] Generate BSWMD File...
+2025-10-20 16:41:35,603 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - Starting BSWMD generation...
+2025-10-20 16:41:35,633 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_fbl_v1.0.0\Generated\Bsw_Output\bswmd\Bswmd_Mem_76_Pfls.arxml successfully!
+2025-10-20 16:41:35,647 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - Generate BSWMD has FINISHED.
+2025-10-20 16:41:35,647 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - INF000000: [Mem] BSWMD File Generation SUCCESS in 47 ms
+2025-10-20 16:41:41,298 [INFO] c.autron.odin.generator.core.BswModuleValidation - [Mem] Module Validation start
+2025-10-20 16:41:41,298 [INFO] c.autron.odin.generator.core.BswModuleValidation - Starting Validation...
+2025-10-20 16:41:41,298 [INFO] com.autron.odin.generator.core.module.ABaseModule - Starting validation for module: Mem
+2025-10-20 16:41:41,298 [INFO] com.autron.odin.generator.core.module.ABaseModule - [Mem] Generic Validation start
+2025-10-20 16:41:41,298 [INFO] com.autron.odin.generator.core.module.ABaseModule - [Mem] Module Specific Validation start
+2025-10-20 16:41:41,304 [INFO] com.autron.odin.generator.core.module.ABaseModule - [Mem] Generic Validation SUCCESS in 6 ms
+2025-10-20 16:41:41,315 [INFO] com.autron.odin.generator.core.module.ABaseModule - [Mem] Module Specific Validation SUCCESS in 17 ms
+2025-10-20 16:41:41,315 [INFO] com.autron.odin.generator.core.module.ABaseModule - Validation completed successfully for module 'Mem' in 17ms
+2025-10-20 16:41:41,315 [INFO] c.autron.odin.generator.core.BswModuleValidation - INF000000: [Mem] Validation SUCCESS in 17 ms
+2025-10-20 16:41:43,226 [INFO] com.autron.odin.generator.core.BswCodeGenCode - ________________________________________________________________________________
+2025-10-20 16:41:43,226 [INFO] com.autron.odin.generator.core.BswCodeGenCode - [Mem] Generate CODE File...
+2025-10-20 16:41:43,248 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_fbl_v1.0.0\Generated\Bsw_Output\src\Mem_76_Pfls_Cfg.c successfully!
+2025-10-20 16:41:43,270 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_fbl_v1.0.0\Generated\Bsw_Output\inc\Mem_76_Pfls_Cfg.h successfully!
+2025-10-20 16:41:43,270 [INFO] com.autron.odin.generator.core.BswCodeGenCode - INF000000: [Mem] CODE Files Generation SUCCESS in 44 ms

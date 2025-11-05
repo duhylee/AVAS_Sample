@@ -1,0 +1,487 @@
+<?xml version='1.0'?>
+
+<!--
+ \file
+
+ \brief AUTOSAR Eth
+
+ This file contains the implementation of the AUTOSAR
+ module Eth.
+
+ \version 1.1.0
+
+ \author Elektrobit Automotive GmbH, 91058 Erlangen, Germany
+
+ Copyright 2011 - 2024 Elektrobit Automotive GmbH
+ All rights exclusively reserved for Elektrobit Automotive GmbH,
+ unless expressly agreed to otherwise.
+ -->
+
+<datamodel version="4.0"
+           xmlns="http://www.tresos.de/_projects/DataModel2/10/root.xsd"
+           xmlns:a="http://www.tresos.de/_projects/DataModel2/10/attribute.xsd"
+           xmlns:v="http://www.tresos.de/_projects/DataModel2/06/schema.xsd"
+           xmlns:d="http://www.tresos.de/_projects/DataModel2/06/data.xsd">
+
+  <d:ctr type="AUTOSAR" factory="autosar"
+         xmlns:ad="http://www.tresos.de/_projects/DataModel2/08/admindata.xsd"
+         xmlns:icc="http://www.tresos.de/_projects/DataModel2/08/implconfigclass.xsd"
+         xmlns:mt="http://www.tresos.de/_projects/DataModel2/11/multitest.xsd" >
+    <d:lst type="TOP-LEVEL-PACKAGES">
+      <d:ctr name="Eth_TS_T40DxM1I1R0_CYT" type="AR-PACKAGE">
+        <d:lst type="ELEMENTS">
+          <d:chc name="Eth_QoSCtrlStrm" type="AR-ELEMENT" value="MODULE-CONFIGURATION">
+            <d:ctr type="MODULE-CONFIGURATION">
+              <a:a name="DEF" value="ASPath:/Eth_TS_T40DxM1I1R0_CYT/Eth"/>
+              <d:var name="IMPLEMENTATION_CONFIG_VARIANT" type="ENUMERATION"
+                     value="VariantPostBuild"/>
+              <d:ctr name="EthGeneral" type="IDENTIFIABLE">
+                <d:var name="EthDevErrorDetect" type="BOOLEAN" value="true">
+                  <a:a name="IMPORTER_INFO" value="@DEF"/>
+                </d:var>
+                <d:var name="EthIndex" type="INTEGER" value="0">
+                  <a:a name="IMPORTER_INFO" value="@DEF"/>
+                </d:var>
+                <d:var name="EthMaxCtrlsSupported" type="INTEGER" value="1">
+                  <a:a name="IMPORTER_INFO" value="@DEF"/>
+                </d:var>
+                <d:var name="EthVersionInfoApi" type="BOOLEAN" value="true">
+                  <a:a name="IMPORTER_INFO" value="@DEF"/>
+                </d:var>
+                <d:var name="EthUpdatePhysAddrFilter" type="BOOLEAN"
+                       value="true"/>
+                <d:ctr name="VendorSpecific" type="IDENTIFIABLE">
+                  <d:var name="EthMultiRxBufferFrameSupport" type="BOOLEAN"
+                         value="true">
+                    <a:a name="IMPORTER_INFO" value="@DEF"/>
+                  </d:var>
+                  <d:var name="EthMultiTxBufferFrameSupport" type="BOOLEAN"
+                         value="true">
+                    <a:a name="IMPORTER_INFO" value="@DEF"/>
+                  </d:var>
+                  <d:var name="EthRelocatablePbcfgEnable" type="BOOLEAN"
+                         value="true">
+                    <a:a name="IMPORTER_INFO" value="@DEF"/>
+                  </d:var>
+                  <d:var name="EthRxBufTotalMax" type="INTEGER" value="512"/>
+                  <d:var name="EthTxBufTotalMax" type="INTEGER" value="512"/>
+                  <d:var name="EthRxMulticastPoolSizeTotalMax" type="INTEGER"
+                         value="32"/>
+                  <d:var name="EthEnableMiiSupport" type="BOOLEAN" value="true"/>
+                  <d:var name="EthEnableRxInterruptSupport" type="BOOLEAN"
+                         value="true"/>
+                  <d:var name="EthEnableTxInterruptSupport" type="BOOLEAN"
+                         value="true"/>
+                  <d:var name="EthQoSSupport" type="BOOLEAN" value="true"/>
+                  <d:var name="EthQoSTxDispatcherPeriod" type="FLOAT"
+                         value="5.0E-4"/>
+                  <d:var name="EthQoSCtrlStrmSupport" type="BOOLEAN"
+                         value="true"/>
+                  <d:var name="EthQoSIngressFifoMax" type="INTEGER" value="2"/>
+                  <d:var name="EthQoSEgressFifoMax" type="INTEGER" value="32"/>
+                  <d:var name="EthQoSEgressSchedulerMax" type="INTEGER"
+                         value="32">
+                    <a:a name="IMPORTER_INFO" value="@DEF"/>
+                  </d:var>
+                </d:ctr>
+                <d:var name="EthGlobalTimeSupport" type="BOOLEAN" value="true"/>
+                <d:var name="EthGetDropCountApi" type="BOOLEAN" value="true">
+                  <a:a name="IMPORTER_INFO" value="@DEF"/>
+                </d:var>
+                <d:var name="EthGetRxStatsApi" type="BOOLEAN" value="false">
+                  <a:a name="IMPORTER_INFO" value="@DEF"/>
+                </d:var>
+              </d:ctr>
+              <d:ctr name="EthConfigSet" type="IDENTIFIABLE">
+                <d:lst name="EthCtrlConfig" type="MAP">
+                  <d:ctr name="EthCtrlConfig" type="IDENTIFIABLE">
+                    <d:var name="EthCtrlEnableMii" type="BOOLEAN" value="true">
+                      <a:a name="IMPORTER_INFO" value="@DEF"/>
+                    </d:var>
+                    <d:var name="EthCtrlEnableRxInterrupt" type="BOOLEAN"
+                           value="false"/>
+                    <d:var name="EthCtrlEnableTxInterrupt" type="BOOLEAN"
+                           value="false"/>
+                    <d:var name="EthCtrlIdx" type="INTEGER" value="0"/>
+                    <d:ctr name="EthDemEventParameterRefs"
+                           type="IDENTIFIABLE">
+                      <d:ref name="ETH_E_ACCESS" type="REFERENCE" >
+                        <a:a name="ENABLE" value="false"/>
+                        <a:a name="IMPORTER_INFO" value="@DEF"/>
+                      </d:ref>
+                      <d:ref name="ETH_E_RX_FRAMES_LOST" type="REFERENCE" >
+                        <a:a name="ENABLE" value="false"/>
+                      </d:ref>
+                      <d:ref name="ETH_E_CRC" type="REFERENCE" >
+                        <a:a name="ENABLE" value="false"/>
+                      </d:ref>
+                      <d:ref name="ETH_E_UNDERSIZEFRAME" type="REFERENCE" >
+                        <a:a name="ENABLE" value="false"/>
+                        <a:a name="IMPORTER_INFO" value="@DEF"/>
+                      </d:ref>
+                      <d:ref name="ETH_E_OVERSIZEFRAME" type="REFERENCE" >
+                        <a:a name="ENABLE" value="false"/>
+                        <a:a name="IMPORTER_INFO" value="@DEF"/>
+                      </d:ref>
+                      <d:ref name="ETH_E_ALIGNMENT" type="REFERENCE" >
+                        <a:a name="ENABLE" value="false"/>
+                        <a:a name="IMPORTER_INFO" value="@DEF"/>
+                      </d:ref>
+                      <d:ref name="ETH_E_SINGLECOLLISION" type="REFERENCE" >
+                        <a:a name="ENABLE" value="false"/>
+                        <a:a name="IMPORTER_INFO" value="@DEF"/>
+                      </d:ref>
+                      <d:ref name="ETH_E_MULTIPLECOLLISION" type="REFERENCE" >
+                        <a:a name="ENABLE" value="false"/>
+                        <a:a name="IMPORTER_INFO" value="@DEF"/>
+                      </d:ref>
+                      <d:ref name="ETH_E_LATECOLLISION" type="REFERENCE" >
+                        <a:a name="ENABLE" value="false"/>
+                        <a:a name="IMPORTER_INFO" value="@DEF"/>
+                      </d:ref>
+                    </d:ctr>
+                    <d:var name="EthCtrlPhyAddress" type="STRING"
+                           value="00:22:33:44:55:66"/>
+                    <d:ctr name="VendorSpecific" type="IDENTIFIABLE">
+                      <d:var name="EthFullDuplexEnable" type="BOOLEAN"
+                             value="true">
+                        <a:a name="IMPORTER_INFO" value="@DEF"/>
+                      </d:var>
+                      <d:var name="EthDropBroadcastFrame" type="BOOLEAN"
+                             value="false"/>
+                      <d:var name="EthEnablePromiscuousMode" type="BOOLEAN"
+                             value="false">
+                        <a:a name="IMPORTER_INFO" value="@DEF"/>
+                      </d:var>
+                      <d:var name="EthRxMulticastPoolSize" type="INTEGER"
+                             value="32">
+                        <a:a name="IMPORTER_INFO" value="@DEF"/>
+                      </d:var>
+                    </d:ctr>
+                    <d:ctr name="EthCtrlConfigEgress" type="IDENTIFIABLE">
+                      <d:ref name="EthCtrlConfigEgressLastSchedulerRef"
+                             type="REFERENCE"
+                             value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigScheduler_Last"/>
+                      <d:lst name="EthCtrlConfigEgressFifo" type="MAP">
+                        <d:ctr name="EthCtrlConfigEgressFifo_BE"
+                               type="IDENTIFIABLE">
+                          <d:var name="EthCtrlConfigEgressFifoIdx"
+                                 type="INTEGER" value="0"/>
+                          <d:lst
+                                 name="EthCtrlConfigEgressFifoPriorityAssignment"/>
+                          <d:var name="EthCtrlConfigEgressFifoBufTotal"
+                                 type="INTEGER" value="4"/>
+                          <d:var name="EthCtrlConfigEgressFifoBufLenByte"
+                                 type="INTEGER" value="400"/>
+                        </d:ctr>
+                        <d:ctr name="EthCtrlConfigEgressFifo_CtrlStrm0"
+                               type="IDENTIFIABLE">
+                          <d:var name="EthCtrlConfigEgressFifoIdx"
+                                 type="INTEGER" value="1"/>
+                          <d:lst
+                                 name="EthCtrlConfigEgressFifoPriorityAssignment">
+                            <d:var type="INTEGER" value="4"/>
+                          </d:lst>
+                          <d:var name="EthCtrlConfigEgressFifoBufTotal"
+                                 type="INTEGER" value="4"/>
+                          <d:var name="EthCtrlConfigEgressFifoBufLenByte"
+                                 type="INTEGER" value="400"/>
+                        </d:ctr>
+                        <d:ctr name="EthCtrlConfigEgressFifo_CtrlStrm1"
+                               type="IDENTIFIABLE">
+                          <d:var name="EthCtrlConfigEgressFifoIdx"
+                                 type="INTEGER" value="2"/>
+                          <d:lst
+                                 name="EthCtrlConfigEgressFifoPriorityAssignment">
+                            <d:var type="INTEGER" value="11"/>
+                          </d:lst>
+                          <d:var name="EthCtrlConfigEgressFifoBufTotal"
+                                 type="INTEGER" value="4"/>
+                          <d:var name="EthCtrlConfigEgressFifoBufLenByte"
+                                 type="INTEGER" value="400"/>
+                        </d:ctr>
+                        <d:ctr name="EthCtrlConfigEgressFifo_CtrlStrm2"
+                               type="IDENTIFIABLE">
+                          <d:var name="EthCtrlConfigEgressFifoIdx"
+                                 type="INTEGER" value="3"/>
+                          <d:lst
+                                 name="EthCtrlConfigEgressFifoPriorityAssignment">
+                            <d:var type="INTEGER" value="20"/>
+                          </d:lst>
+                          <d:var name="EthCtrlConfigEgressFifoBufTotal"
+                                 type="INTEGER" value="4"/>
+                          <d:var name="EthCtrlConfigEgressFifoBufLenByte"
+                                 type="INTEGER" value="400"/>
+                        </d:ctr>
+                        <d:ctr name="EthCtrlConfigEgressFifo_CtrlStrm3"
+                               type="IDENTIFIABLE">
+                          <d:var name="EthCtrlConfigEgressFifoIdx"
+                                 type="INTEGER" value="4"/>
+                          <d:lst
+                                 name="EthCtrlConfigEgressFifoPriorityAssignment">
+                            <d:var type="INTEGER" value="28"/>
+                          </d:lst>
+                          <d:var name="EthCtrlConfigEgressFifoBufTotal"
+                                 type="INTEGER" value="4"/>
+                          <d:var name="EthCtrlConfigEgressFifoBufLenByte"
+                                 type="INTEGER" value="400"/>
+                        </d:ctr>
+                      </d:lst>
+                      <d:lst name="EthCtrlConfigScheduler" type="MAP">
+                        <d:ctr name="EthCtrlConfigScheduler_Last"
+                               type="IDENTIFIABLE">
+                          <d:var name="EthCtrlConfigSchedulerAlgorithm"
+                                 type="ENUMERATION"
+                                 value="ETHSWT_SCHEDULER_STRICT_PRIORITY"/>
+                          <d:lst name="EthCtrlConfigSchedulerPredecessor"
+                                 type="MAP">
+                            <d:ctr name="EthCtrlConfigSchedulerPredecessor_0"
+                                   type="IDENTIFIABLE">
+                              <d:var
+                                     name="EthCtrlConfigSchedulerPredecessorOrder"
+                                     type="INTEGER" value="0"/>
+                              <d:ref
+                                     name="EthCtrlConfigSchedulerPredecessorRef"
+                                     type="REFERENCE"
+                                     value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigEgressFifo_BE"/>
+                            </d:ctr>
+                            <d:ctr name="EthCtrlConfigSchedulerPredecessor_1"
+                                   type="IDENTIFIABLE">
+                              <d:var
+                                     name="EthCtrlConfigSchedulerPredecessorOrder"
+                                     type="INTEGER" value="20"/>
+                              <d:ref
+                                     name="EthCtrlConfigSchedulerPredecessorRef"
+                                     type="REFERENCE"
+                                     value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigScheduler_Prio"/>
+                            </d:ctr>
+                          </d:lst>
+                        </d:ctr>
+                        <d:ctr name="EthCtrlConfigScheduler_Prio"
+                               type="IDENTIFIABLE">
+                          <d:var name="EthCtrlConfigSchedulerAlgorithm"
+                                 type="ENUMERATION"
+                                 value="ETHSWT_SCHEDULER_WEIGHTED_ROUND_ROBIN"/>
+                          <d:lst name="EthCtrlConfigSchedulerPredecessor"
+                                 type="MAP">
+                            <d:ctr name="EthCtrlConfigSchedulerPredecessor_0"
+                                   type="IDENTIFIABLE">
+                              <d:var
+                                     name="EthCtrlConfigSchedulerPredecessorOrder"
+                                     type="INTEGER" >
+                                <a:a name="IMPORTER_INFO" value="@DEF"/>
+                              </d:var>
+                              <d:ref
+                                     name="EthCtrlConfigSchedulerPredecessorRef"
+                                     type="REFERENCE"
+                                     value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigScheduler_AVB1"/>
+                            </d:ctr>
+                            <d:ctr name="EthCtrlConfigSchedulerPredecessor_1"
+                                   type="IDENTIFIABLE">
+                              <d:var
+                                     name="EthCtrlConfigSchedulerPredecessorOrder"
+                                     type="INTEGER" >
+                                <a:a name="IMPORTER_INFO" value="@DEF"/>
+                              </d:var>
+                              <d:ref
+                                     name="EthCtrlConfigSchedulerPredecessorRef"
+                                     type="REFERENCE"
+                                     value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigScheduler_AVB2"/>
+                            </d:ctr>
+                          </d:lst>
+                        </d:ctr>
+                        <d:ctr name="EthCtrlConfigScheduler_AVB1"
+                               type="IDENTIFIABLE">
+                          <d:var name="EthCtrlConfigSchedulerAlgorithm"
+                                 type="ENUMERATION"
+                                 value="ETHSWT_SCHEDULER_WEIGHTED_ROUND_ROBIN"/>
+                          <d:lst name="EthCtrlConfigSchedulerPredecessor"
+                                 type="MAP">
+                            <d:ctr name="EthCtrlConfigSchedulerPredecessor_0"
+                                   type="IDENTIFIABLE">
+                              <d:var
+                                     name="EthCtrlConfigSchedulerPredecessorOrder"
+                                     type="INTEGER" >
+                                <a:a name="IMPORTER_INFO" value="@DEF"/>
+                              </d:var>
+                              <d:ref
+                                     name="EthCtrlConfigSchedulerPredecessorRef"
+                                     type="REFERENCE"
+                                     value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigShaper_CtrlStrm0"/>
+                            </d:ctr>
+                            <d:ctr name="EthCtrlConfigSchedulerPredecessor_1"
+                                   type="IDENTIFIABLE">
+                              <d:var
+                                     name="EthCtrlConfigSchedulerPredecessorOrder"
+                                     type="INTEGER" >
+                                <a:a name="IMPORTER_INFO" value="@DEF"/>
+                              </d:var>
+                              <d:ref
+                                     name="EthCtrlConfigSchedulerPredecessorRef"
+                                     type="REFERENCE"
+                                     value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigShaper_CtrlStrm1"/>
+                            </d:ctr>
+                          </d:lst>
+                        </d:ctr>
+                        <d:ctr name="EthCtrlConfigScheduler_AVB2"
+                               type="IDENTIFIABLE">
+                          <d:var name="EthCtrlConfigSchedulerAlgorithm"
+                                 type="ENUMERATION"
+                                 value="ETHSWT_SCHEDULER_WEIGHTED_ROUND_ROBIN"/>
+                          <d:lst name="EthCtrlConfigSchedulerPredecessor"
+                                 type="MAP">
+                            <d:ctr name="EthCtrlConfigSchedulerPredecessor_0"
+                                   type="IDENTIFIABLE">
+                              <d:var
+                                     name="EthCtrlConfigSchedulerPredecessorOrder"
+                                     type="INTEGER" >
+                                <a:a name="IMPORTER_INFO" value="@DEF"/>
+                              </d:var>
+                              <d:ref
+                                     name="EthCtrlConfigSchedulerPredecessorRef"
+                                     type="REFERENCE"
+                                     value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigShaper_CtrlStrm2"/>
+                            </d:ctr>
+                            <d:ctr name="EthCtrlConfigSchedulerPredecessor_1"
+                                   type="IDENTIFIABLE">
+                              <d:var
+                                     name="EthCtrlConfigSchedulerPredecessorOrder"
+                                     type="INTEGER" >
+                                <a:a name="IMPORTER_INFO" value="@DEF"/>
+                              </d:var>
+                              <d:ref
+                                     name="EthCtrlConfigSchedulerPredecessorRef"
+                                     type="REFERENCE"
+                                     value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigShaper_CtrlStrm3"/>
+                            </d:ctr>
+                          </d:lst>
+                        </d:ctr>
+                      </d:lst>
+                      <d:lst name="EthCtrlConfigShaper" type="MAP">
+                        <d:ctr name="EthCtrlConfigShaper_CtrlStrm0"
+                               type="IDENTIFIABLE">
+                          <d:ctr name="VendorSpecific" type="IDENTIFIABLE">
+                            <d:var name="EthCtrlStreamTspecPeriod"
+                                   type="FLOAT" value="0.01"/>
+                            <d:var name="EthCtrlStreamTspecByte"
+                                   type="INTEGER" value="1000"/>
+                          </d:ctr>
+                          <d:var name="EthCtrlConfigShaperIdleSlope"
+                                 type="INTEGER" >
+                            <a:a name="IMPORTER_INFO" value="@DEF"/>
+                          </d:var>
+                          <d:ref
+                                 name="EthCtrlConfigShaperPredecessorFifoRef"
+                                 type="REFERENCE"
+                                 value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigEgressFifo_CtrlStrm0"/>
+                        </d:ctr>
+                        <d:ctr name="EthCtrlConfigShaper_CtrlStrm1"
+                               type="IDENTIFIABLE">
+                          <d:ctr name="VendorSpecific" type="IDENTIFIABLE">
+                            <d:var name="EthCtrlStreamTspecPeriod"
+                                   type="FLOAT" value="0.011"/>
+                            <d:var name="EthCtrlStreamTspecByte"
+                                   type="INTEGER" value="1100"/>
+                          </d:ctr>
+                          <d:var name="EthCtrlConfigShaperIdleSlope"
+                                 type="INTEGER" >
+                            <a:a name="IMPORTER_INFO" value="@DEF"/>
+                          </d:var>
+                          <d:ref
+                                 name="EthCtrlConfigShaperPredecessorFifoRef"
+                                 type="REFERENCE"
+                                 value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigEgressFifo_CtrlStrm1"/>
+                        </d:ctr>
+                        <d:ctr name="EthCtrlConfigShaper_CtrlStrm2"
+                               type="IDENTIFIABLE">
+                          <d:ctr name="VendorSpecific" type="IDENTIFIABLE">
+                            <d:var name="EthCtrlStreamTspecPeriod"
+                                   type="FLOAT" value="0.012"/>
+                            <d:var name="EthCtrlStreamTspecByte"
+                                   type="INTEGER" value="1200"/>
+                          </d:ctr>
+                          <d:var name="EthCtrlConfigShaperIdleSlope"
+                                 type="INTEGER" >
+                            <a:a name="IMPORTER_INFO" value="@DEF"/>
+                          </d:var>
+                          <d:ref
+                                 name="EthCtrlConfigShaperPredecessorFifoRef"
+                                 type="REFERENCE"
+                                 value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigEgressFifo_CtrlStrm2"/>
+                        </d:ctr>
+                        <d:ctr name="EthCtrlConfigShaper_CtrlStrm3"
+                               type="IDENTIFIABLE">
+                          <d:ctr name="VendorSpecific" type="IDENTIFIABLE">
+                            <d:var name="EthCtrlStreamTspecPeriod"
+                                   type="FLOAT" value="0.013"/>
+                            <d:var name="EthCtrlStreamTspecByte"
+                                   type="INTEGER" value="1300"/>
+                          </d:ctr>
+                          <d:var name="EthCtrlConfigShaperIdleSlope"
+                                 type="INTEGER" >
+                            <a:a name="IMPORTER_INFO" value="@DEF"/>
+                          </d:var>
+                          <d:ref
+                                 name="EthCtrlConfigShaperPredecessorFifoRef"
+                                 type="REFERENCE"
+                                 value="ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig/EthCtrlConfigEgress/EthCtrlConfigEgressFifo_CtrlStrm3"/>
+                        </d:ctr>
+                      </d:lst>
+                    </d:ctr>
+                    <d:ctr name="EthCtrlConfigIngress" type="IDENTIFIABLE">
+                      <d:lst name="EthCtrlConfigIngressFifo" type="MAP">
+                        <d:ctr name="EthCtrlConfigIngressFifo_0"
+                               type="IDENTIFIABLE">
+                          <d:var name="EthCtrlConfigIngressFifoIdx"
+                                 type="INTEGER" value="0"/>
+                          <d:lst
+                                 name="EthCtrlConfigIngressFifoPriorityAssignment"/>
+                          <d:var name="EthCtrlConfigIngressFifoBufTotal"
+                                 type="INTEGER" value="8"/>
+                          <d:var name="EthCtrlConfigIngressFifoBufLenByte"
+                                 type="INTEGER" value="400"/>
+                        </d:ctr>
+                        <d:ctr name="EthCtrlConfigIngressFifo_1"
+                               type="IDENTIFIABLE">
+                          <d:var name="EthCtrlConfigIngressFifoIdx"
+                                 type="INTEGER" value="1"/>
+                          <d:lst
+                                 name="EthCtrlConfigIngressFifoPriorityAssignment">
+                            <d:var type="INTEGER" value="4"/>
+                            <d:var type="INTEGER" value="5"/>
+                          </d:lst>
+                          <d:var name="EthCtrlConfigIngressFifoBufTotal"
+                                 type="INTEGER" value="8"/>
+                          <d:var name="EthCtrlConfigIngressFifoBufLenByte"
+                                 type="INTEGER" value="200"/>
+                        </d:ctr>
+                      </d:lst>
+                    </d:ctr>
+                  </d:ctr>
+                </d:lst>
+              </d:ctr>
+              <d:ctr name="PublishedInformation" type="IDENTIFIABLE">
+                <d:var name="PbcfgMSupport" type="BOOLEAN" value="true">
+                  <a:a name="IMPORTER_INFO" value="@DEF"/>
+                </d:var>
+              </d:ctr>
+              <d:ctr name="EthDefensiveProgramming" type="IDENTIFIABLE">
+                <d:var name="EthDefProgEnabled" type="BOOLEAN" value="true"/>
+                <d:var name="EthPrecondAssertEnabled" type="BOOLEAN"
+                       value="true"/>
+                <d:var name="EthPostcondAssertEnabled" type="BOOLEAN"
+                       value="true"/>
+                <d:var name="EthStaticAssertEnabled" type="BOOLEAN" value="true"/>
+                <d:var name="EthUnreachAssertEnabled" type="BOOLEAN"
+                       value="true"/>
+                <d:var name="EthInvariantAssertEnabled" type="BOOLEAN"
+                       value="true"/>
+              </d:ctr>
+            </d:ctr>
+          </d:chc>
+        </d:lst>
+      </d:ctr>
+    </d:lst>
+  </d:ctr>
+
+</datamodel>

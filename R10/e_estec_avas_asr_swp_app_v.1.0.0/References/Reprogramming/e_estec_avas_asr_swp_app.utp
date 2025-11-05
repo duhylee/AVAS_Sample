@@ -1,0 +1,29 @@
+# This is the UTIP Configuration File
+
+# Init Area
+INIT -r=0x10058000-0x101F7FFF
+
+# Load file
+LOAD C:\0.Work\2.Test\ESTec\e_estec_avas_asr_swp_app\References\Reprogramming\e_estec_avas_asr_swp_app.sre
+
+# Fill Area
+FILL skip -r=0x10058000-0x101F7FFF -op=0xFF
+
+# Section Area
+SECTION 'ASW' 		-r=0x10058000-0x1005880F
+SECTION 'CRC' 		-r=0x10058810-0x100588FF
+SECTION 'SIGNATURE' -r=0x10058900-0x10058AFF
+SECTION 'SK' 		-r=0x10058B00-0x10058BFF
+SECTION 'ASW' 		-r=0x10058C00-0x101F7FFF
+
+# ENCRYPT Information
+
+# CRCSUM Information
+CRCSUM CRC16 I -r=ASW -w=0x10058810 -i=0x10058807 
+
+# SIGINFO Information, Only FDT Enable support
+
+# Save Information
+save 'e_estec_avas_asr_swp_app.s19' MOTO32 -r=ASW, CRC
+
+exit

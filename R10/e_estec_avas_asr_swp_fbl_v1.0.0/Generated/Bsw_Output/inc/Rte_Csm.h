@@ -1,0 +1,349 @@
+/*******************************************************************************
+**                           HYUNDAI AUTOEVER Corp.                           **
+********************************************************************************
+** (C) 2021 HYUNDAI AUTOEVER Corp.                                            **
+** Confidential Proprietary Information. Distribution Limited.                **
+** This source code is permitted to be used only in projects contracted       **
+** with Hyundai Autoever, and any other use is prohibited.                    **
+** If you use it for other purposes or change the source code,                **
+** you may take legal responsibility.                                         **
+** In this case, There is no warranty and technical support.                  **
+********************************************************************************
+**  Module Name : RTE                                                         **
+**                                                                            **
+**  File Name : Rte_Csm.h                                                     **
+**                                                                            **
+**  Generated On : The time-stamp is removed
+**                                                                            **
+**  Generated from :                                                          **
+**  Configuration\Definition\ECUConfigurationParameters.arxml                 **
+**  Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml            **
+**  Configuration\Ecu\ECUCD_EcucValueCollection.arxml                         **
+**  Configuration\Ecu\Ecud_BswM.arxml                                         **
+**  Configuration\Ecu\Ecud_CanIf.arxml                                        **
+**  Configuration\Ecu\Ecud_CanSM.arxml                                        **
+**  Configuration\Ecu\Ecud_CanTp.arxml                                        **
+**  Configuration\Ecu\Ecud_CanTrcv.arxml                                      **
+**  Configuration\Ecu\Ecud_Com.arxml                                          **
+**  Configuration\Ecu\Ecud_ComM.arxml                                         **
+**  Configuration\Ecu\Ecud_Crc.arxml                                          **
+**  Configuration\Ecu\Ecud_CryIf.arxml                                        **
+**  Configuration\Ecu\Ecud_Crypto_76_HaeModule.arxml                          **
+**  Configuration\Ecu\Ecud_Csm.arxml                                          **
+**  Configuration\Ecu\Ecud_Dcm.arxml                                          **
+**  Configuration\Ecu\Ecud_Det.arxml                                          **
+**  Configuration\Ecu\Ecud_EcuC.arxml                                         **
+**  Configuration\Ecu\Ecud_EcuM.arxml                                         **
+**  Configuration\Ecu\Ecud_Fota.arxml                                         **
+**  Configuration\Ecu\Ecud_HwResource.arxml                                   **
+**  Configuration\Ecu\Ecud_KeyM.arxml                                         **
+**  Configuration\Ecu\Ecud_Mem_76_Pfls.arxml                                  **
+**  Configuration\Ecu\Ecud_Os.arxml                                           **
+**  Configuration\Ecu\Ecud_OsImp.arxml                                        **
+**  Configuration\Ecu\Ecud_PduR.arxml                                         **
+**  Configuration\Ecu\Ecud_Rte.arxml                                          **
+**  Configuration\Ecu\Ecud_WdgIf.arxml                                        **
+**  Configuration\Ecu\Ecud_WdgM.arxml                                         **
+**  Configuration\Ecu\Mcal\Ecud_Can.arxml                                     **
+**  Configuration\Ecu\Mcal\Ecud_Dio.arxml                                     **
+**  Configuration\Ecu\Mcal\Ecud_Gpt.arxml                                     **
+**  Configuration\Ecu\Mcal\Ecud_Mcu.arxml                                     **
+**  Configuration\Ecu\Mcal\Ecud_Port.arxml                                    **
+**  Configuration\Ecu\Mcal\Ecud_Resource.arxml                                **
+**  Configuration\Ecu\Mcal\Ecud_Spi.arxml                                     **
+**  Configuration\Ecu\Mcal\Ecud_Wdg.arxml                                     **
+**  Configuration\System\Bswmd\Bswmd_Adc.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_BswM.arxml                               **
+**  Configuration\System\Bswmd\Bswmd_Can.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_Dio.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_Gpt.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_Mcu.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_Port.arxml                               **
+**  Configuration\System\Bswmd\Bswmd_Spi.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_Wdg.arxml                                **
+**  Configuration\System\Composition\EcuExtract.arxml                         **
+**  Configuration\System\DBImport\FD_CAN_1.arxml                              **
+**  Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml                    **
+**  Configuration\System\DataTypes\CanStack_DataTypes.arxml                   **
+**  Configuration\System\DataTypes\ComStack_DataTypes.arxml                   **
+**  Configuration\System\Swcd_App\App_Dcm.arxml                               **
+**  Configuration\System\Swcd_App\App_Mode.arxml                              **
+**  Configuration\System\Swcd_App\App_WdgM.arxml                              **
+**  Configuration\System\Swcd_Bsw\MODE_PortInterfaces.arxml                   **
+**  Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml                         **
+**  Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_CanSM.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_CanTp.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml                            **
+**  Generated\Bsw_Output\bswmd\Bswmd_ComM.arxml                               **
+**  Generated\Bsw_Output\bswmd\Bswmd_Crc.arxml                                **
+**  Generated\Bsw_Output\bswmd\Bswmd_CryIf.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_Crypto_76_HaeModule.arxml                **
+**  Generated\Bsw_Output\bswmd\Bswmd_Csm.arxml                                **
+**  Generated\Bsw_Output\bswmd\Bswmd_Dcm.arxml                                **
+**  Generated\Bsw_Output\bswmd\Bswmd_Det.arxml                                **
+**  Generated\Bsw_Output\bswmd\Bswmd_EcuM.arxml                               **
+**  Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml                               **
+**  Generated\Bsw_Output\bswmd\Bswmd_KeyM.arxml                               **
+**  Generated\Bsw_Output\bswmd\Bswmd_Mem_76_Pfls.arxml                        **
+**  Generated\Bsw_Output\bswmd\Bswmd_Os.arxml                                 **
+**  Generated\Bsw_Output\bswmd\Bswmd_OsImp.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml                               **
+**  Generated\Bsw_Output\bswmd\Bswmd_WdgIf.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_WdgM.arxml                               **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_ComM.arxml                             **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_Csm.arxml                              **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml                              **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_Det.arxml                              **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_EcuM.arxml                             **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_Fota.arxml                             **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_KeyM.arxml                             **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml                               **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_WdgM.arxml                             **
+**  Static_Code\Modules\EcuM_R44\generator\EcuM_PortInterface.arxml           **
+**                                                                            **
+**  Generator version : 1.10.1.0                                              **
+**                                                                            **
+**  NOTE: This is a generated file, Please DO NOT EDIT manually!              **
+**                                                                           **/
+/******************************************************************************/
+/*                 Multiple Header Inclusion Protection Start                 */
+/******************************************************************************/
+#ifndef RTE_CSM_H
+#define RTE_CSM_H
+#ifndef RTE_ALLOW_CROSS_HEADER_INCLUSION
+#ifdef RTE_APPLICATION_HEADER_FILE
+#error Multiple Application Header Files included.
+#endif
+#define RTE_APPLICATION_HEADER_FILE
+#endif
+
+/******************************************************************************/
+/*                              Header Inclusion                              */
+/******************************************************************************/
+#include "Rte_User.h"
+#include "Rte_Csm_Type.h"
+#include "Rte_Static.h"
+#include "Rte_DataHandleType.h"
+#include "Rte_Hook.h"
+#include "Rte_IntMacros.h"
+
+/******************************************************************************/
+/*                Compatibility between C/C++ Languages Start                 */
+/******************************************************************************/
+#ifdef __cplusplus
+extern "C" 
+{
+
+#endif
+
+/******************************************************************************/
+/*                                Init Macros                                 */
+/******************************************************************************/
+
+/******************************************************************************/
+/*                          Component Data Structure                          */
+/******************************************************************************/
+struct Rte_CDS_Csm
+{
+  uint8 Rte_Dummy;
+};
+/******************************************************************************/
+/*               Type Definitions for Component Data Structure                */
+/******************************************************************************/
+typedef struct Rte_CDS_Csm Rte_CDS_Csm;
+
+/******************************************************************************/
+/*                           Instance Handle Type                             */
+/******************************************************************************/
+#define RTE_Csm_START_SEC_CONST_ASIL_D_UNSPECIFIED
+#include "Rte_MemMap.h"
+extern CONST(Rte_CDS_Csm, RTE_CONST) Rte_Inst_Csm;
+#define RTE_Csm_STOP_SEC_CONST_ASIL_D_UNSPECIFIED
+#include "Rte_MemMap.h"
+
+/******************************************************************************/
+/*                         Runnable Prototype Mapping                         */
+/******************************************************************************/
+#ifndef RTE_RUNNABLE_KeyCopy
+#define RTE_RUNNABLE_KeyCopy Csm_KeyCopy
+#endif
+
+#ifndef RTE_RUNNABLE_KeyDerive
+#define RTE_RUNNABLE_KeyDerive Csm_KeyDerive
+#endif
+
+#ifndef RTE_RUNNABLE_KeyElementCopy
+#define RTE_RUNNABLE_KeyElementCopy Csm_KeyElementCopy
+#endif
+
+#ifndef RTE_RUNNABLE_KeyElementCopyPartial
+#define RTE_RUNNABLE_KeyElementCopyPartial Csm_KeyElementCopyPartial
+#endif
+
+#ifndef RTE_RUNNABLE_KeyElementGet
+#define RTE_RUNNABLE_KeyElementGet Csm_KeyElementGet
+#endif
+
+#ifndef RTE_RUNNABLE_KeyElementSet
+#define RTE_RUNNABLE_KeyElementSet Csm_KeyElementSet
+#endif
+
+#ifndef RTE_RUNNABLE_KeyExchangeCalcPubVal
+#define RTE_RUNNABLE_KeyExchangeCalcPubVal Csm_KeyExchangeCalcPubVal
+#endif
+
+#ifndef RTE_RUNNABLE_KeyExchangeCalcSecret
+#define RTE_RUNNABLE_KeyExchangeCalcSecret Csm_KeyExchangeCalcSecret
+#endif
+
+#ifndef RTE_RUNNABLE_KeyGenerate
+#define RTE_RUNNABLE_KeyGenerate Csm_KeyGenerate
+#endif
+
+#ifndef RTE_RUNNABLE_KeySetValid
+#define RTE_RUNNABLE_KeySetValid Csm_KeySetValid
+#endif
+
+#ifndef RTE_RUNNABLE_MainFunction
+#define RTE_RUNNABLE_MainFunction Csm_MainFunction
+#endif
+
+#ifndef RTE_RUNNABLE_RandomGenerate
+#define RTE_RUNNABLE_RandomGenerate Csm_RandomGenerate
+#endif
+
+#ifndef RTE_RUNNABLE_RandomSeed
+#define RTE_RUNNABLE_RandomSeed Csm_RandomSeed
+#endif
+
+/******************************************************************************/
+/*                             Runnable Prototype                             */
+/******************************************************************************/
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_KeyCopy(VAR(uint32, AUTOMATIC) keyId, VAR(uint32, AUTOMATIC) targetKeyId);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_KeyDerive(VAR(uint32, AUTOMATIC) keyId, VAR(uint32, AUTOMATIC) targetKeyId);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_KeyElementCopy(VAR(uint32, AUTOMATIC) keyId, VAR(uint32, AUTOMATIC) keyElementId, VAR(uint32, AUTOMATIC) targetKeyId, VAR(uint32, AUTOMATIC) targetKeyElementId);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_KeyElementCopyPartial(VAR(uint32, AUTOMATIC) keyId, VAR(uint32, AUTOMATIC) keyElementId, VAR(uint32, AUTOMATIC) keyElementSourceOffset, VAR(uint32, AUTOMATIC) keyElementTargetOffset, VAR(uint32, AUTOMATIC) keyElementCopyLength, VAR(uint32, AUTOMATIC) targetKeyId, VAR(uint32, AUTOMATIC) targetKeyElementId);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_KeyElementGet(VAR(uint32, AUTOMATIC) keyId, VAR(uint32, AUTOMATIC) keyElementId, P2VAR(uint8, AUTOMATIC, RTE_APPL_DATA) keyPtr, P2VAR(uint32, AUTOMATIC, RTE_APPL_DATA) keyLengthPtr);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_KeyElementSet(VAR(uint32, AUTOMATIC) keyId, VAR(uint32, AUTOMATIC) keyElementId, VAR(Csm_ConstDataPtr, AUTOMATIC) keyPtr, VAR(uint32, AUTOMATIC) keyLength);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_KeyExchangeCalcPubVal(VAR(uint32, AUTOMATIC) keyId, P2VAR(uint8, AUTOMATIC, RTE_APPL_DATA) publicValuePtr, P2VAR(uint32, AUTOMATIC, RTE_APPL_DATA) publicValueLengthPtr);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_KeyExchangeCalcSecret(VAR(uint32, AUTOMATIC) keyId, VAR(Csm_ConstDataPtr, AUTOMATIC) partnerPublicValuePtr, VAR(uint32, AUTOMATIC) partnerPublicValueLength);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_KeyGenerate(VAR(uint32, AUTOMATIC) keyId);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_KeySetValid(VAR(uint32, AUTOMATIC) keyId);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(void, Csm_CODE) Csm_MainFunction(void);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_RandomGenerate(VAR(uint32, AUTOMATIC) jobId, P2VAR(uint8, AUTOMATIC, RTE_APPL_DATA) resultPtr, P2VAR(uint32, AUTOMATIC, RTE_APPL_DATA) resultLengthPtr);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+#define Csm_START_SEC_CODE
+#include "Csm_MemMap.h"
+FUNC(Std_ReturnType, Csm_CODE) Csm_RandomSeed(VAR(uint32, AUTOMATIC) keyId, VAR(Csm_ConstDataPtr, AUTOMATIC) seedPtr, VAR(uint32, AUTOMATIC) seedLength);
+#define Csm_STOP_SEC_CODE
+#include "Csm_MemMap.h"
+
+/******************************************************************************/
+/*                              RTE API Mapping                               */
+/******************************************************************************/
+
+/******************************************************************************/
+/*                             Application Errors                             */
+/******************************************************************************/
+#define RTE_E_CsmKeyManagement_CryptoKey_Dummy_CSM_E_KEY_WRITE_FAIL 7U
+
+#define RTE_E_HaeHsmRandomGenerate_L1_RandomGenerate_L1_CSM_E_BUSY 2U
+
+#define RTE_E_HaeHsmRandomGenerate_L1_RandomGenerate_L1_E_OK 0U
+
+#define RTE_E_CsmKeyManagement_CryptoKey_Dummy_CSM_E_KEY_NOT_AVAILABLE 8U
+
+#define RTE_E_CsmKeyManagement_CryptoKey_Dummy_E_NOT_OK 1U
+
+#define RTE_E_CsmKeyManagement_CryptoKey_Dummy_E_OK 0U
+
+#define RTE_E_HaeHsmRandomGenerate_L1_RandomGenerate_L1_CSM_E_ENTROPY_EXHAUSTION 4U
+
+#define RTE_E_CsmKeyManagement_CryptoKey_Dummy_CSM_E_KEY_EMPTY 13U
+
+#define RTE_E_CsmKeyManagement_CryptoKey_Dummy_CSM_E_KEY_SIZE_MISMATCH 10U
+
+#define RTE_E_CsmKeyManagement_CryptoKey_Dummy_CSM_E_SMALL_BUFFER 3U
+
+#define RTE_E_CsmKeyManagement_CryptoKey_Dummy_CSM_E_BUSY 2U
+
+#define RTE_E_CsmKeyManagement_CryptoKey_Dummy_CSM_E_KEY_READ_FAIL 6U
+
+#define RTE_E_HaeHsmRandomGenerate_L1_RandomGenerate_L1_E_NOT_OK 1U
+
+/******************************************************************************/
+/*                 Compatibility between C/C++ Languages End                  */
+/******************************************************************************/
+#ifdef __cplusplus
+}
+#endif
+
+/******************************************************************************/
+/*                  Multiple Header Inclusion Protection End                  */
+/******************************************************************************/
+#endif
+
+/******************************************************************************/
+/*                              End of the file                               */
+/******************************************************************************/
+

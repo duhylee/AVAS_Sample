@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00047.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="b5bf16b1-8a31-4d08-a58d-5beb1b303180">
+      <SHORT-NAME>EcucModules</SHORT-NAME>
+      <ELEMENTS>
+        <ECUC-MODULE-CONFIGURATION-VALUES UUID="1c168e56-67d7-47e6-967e-21d5f3046126">
+          <SHORT-NAME>Mem_76_Pfls</SHORT-NAME>
+          <DEFINITION-REF DEST="ECUC-MODULE-DEF">/AUTRON/Mem</DEFINITION-REF>
+          <ECUC-DEF-EDITION>4.4.7</ECUC-DEF-EDITION>
+          <IMPLEMENTATION-CONFIG-VARIANT>VARIANT-PRE-COMPILE</IMPLEMENTATION-CONFIG-VARIANT>
+          <MODULE-DESCRIPTION-REF DEST="BSW-IMPLEMENTATION">/Bsw_Mem/BswImplementation_Mem</MODULE-DESCRIPTION-REF>
+          <CONTAINERS>
+            <ECUC-CONTAINER-VALUE UUID="ed7afa77-3997-4633-aa92-b81da6d536ce">
+              <SHORT-NAME>MemGeneral</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                    <SD T="2022-05-10T13:42:23Z" GID="MemDevErrorDetect">1</SD>
+                    <SD T="2022-05-27T11:08:58Z" GID="MemMainfunctionPeriod">0.005</SD>
+                    <SD T="2023-10-30T00:14:11Z" GID="MemUserIncludeFiles">Fota.h,Mem_76_Pfls_User_Callouts.h</SD>
+                    <SD T="2024-04-04T14:44:06Z" GID="MemProcessorSeries">CYT2BLX_CYT3BX_CYT4BBX</SD>
+                    <SD T="2023-10-24T23:13:43Z" GID="MemUseNvm">0</SD>
+                    <SD T="2023-10-25T15:12:33Z" GID="WdgTriggerCalloutFunction"/>
+                    <SD T="2023-10-30T00:14:01Z" GID="MemDisableEccTrap">1</SD>
+                    <SD T="2025-06-30T15:16:12Z" GID="MemUseRamCode">1</SD>
+                    <SD T="2025-06-30T15:20:07Z" GID="MemUseAttemptcounterBlockforFBLRef">/EcucModules/Mem_76_Pfls/MemInstance1</SD>
+                    <SD T="2025-06-30T15:20:15Z" GID="UseMemProcessTask">0</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemGeneral</DEFINITION-REF>
+              <PARAMETER-VALUES>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Mem/MemGeneral/MemDevErrorDetect</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-FLOAT-PARAM-DEF">/AUTRON/Mem/MemGeneral/MemMainfunctionPeriod</DEFINITION-REF>
+                  <VALUE>0.005</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-TEXTUAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/Mem/MemGeneral/MemUserIncludeFiles</DEFINITION-REF>
+                  <VALUE>Fota.h</VALUE>
+                </ECUC-TEXTUAL-PARAM-VALUE>
+                <ECUC-TEXTUAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/Mem/MemGeneral/MemUserIncludeFiles</DEFINITION-REF>
+                  <VALUE>Mem_76_Pfls_User_Callouts.h</VALUE>
+                </ECUC-TEXTUAL-PARAM-VALUE>
+                <ECUC-TEXTUAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Mem/MemGeneral/MemProcessorSeries</DEFINITION-REF>
+                  <VALUE>CYT2BLX_CYT3BX_CYT4BBX</VALUE>
+                </ECUC-TEXTUAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Mem/MemGeneral/MemDisableEccTrap</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Mem/MemGeneral/MemUseRamCode</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Mem/MemGeneral/UseMemProcessTask</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+              </PARAMETER-VALUES>
+              <REFERENCE-VALUES>
+                <ECUC-REFERENCE-VALUE>
+                  <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Mem/MemGeneral/MemUseAttemptcounterBlockforFBLRef</DEFINITION-REF>
+                  <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/EcucModules/Mem_76_Pfls/MemInstance1</VALUE-REF>
+                </ECUC-REFERENCE-VALUE>
+              </REFERENCE-VALUES>
+            </ECUC-CONTAINER-VALUE>
+            <ECUC-CONTAINER-VALUE UUID="b492af20-c2dc-4378-9ef9-6842394277da">
+              <SHORT-NAME>MemPublishedInformation</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                    <SD T="2022-08-08T17:40:38Z" GID="MemErasedValue">0x00000000</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemPublishedInformation</DEFINITION-REF>
+              <PARAMETER-VALUES>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemPublishedInformation/MemErasedValue</DEFINITION-REF>
+                  <VALUE>0x00000000</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+              </PARAMETER-VALUES>
+            </ECUC-CONTAINER-VALUE>
+            <ECUC-CONTAINER-VALUE UUID="2296af22-02e1-425e-8229-48a5c0da56e3">
+              <SHORT-NAME>MemInstance0</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                    <SD T="2022-05-10T13:42:42Z" GID="MemInstanceId">0</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance</DEFINITION-REF>
+              <PARAMETER-VALUES>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemInstanceId</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+              </PARAMETER-VALUES>
+              <SUB-CONTAINERS>
+                <ECUC-CONTAINER-VALUE UUID="b55e33d5-9853-44b9-9bc4-9911a0af2fde">
+                  <SHORT-NAME>MemSectorBatch0_32KB</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2022-05-10T13:42:48Z" GID="MemNumberOfSectors">1</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2022-06-30T18:10:32Z" GID="MemReadPageSize">1</SD>
+                        <SD T="2023-03-14T17:53:17Z" GID="MemSpecifiedEraseCycles">0xffffffff</SD>
+                        <SD T="2023-08-02T12:00:11Z" GID="MemStartAddress">0x10058000</SD>
+                        <SD T="2022-09-27T16:48:58Z" GID="MemWritePageSize">8</SD>
+                        <SD T="2023-03-14T17:56:44Z" GID="MemEraseSectorSize">0x8000</SD>
+                        <SD T="2024-04-04T14:43:43Z" GID="MemNumberOfSectors">52</SD>
+                        <SD T="2023-08-02T12:00:18Z" GID="MemAltStartAddress">0x12058000</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemNumberOfSectors</DEFINITION-REF>
+                      <VALUE>52</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemReadPageSize</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemWritePageSize</DEFINITION-REF>
+                      <VALUE>8</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemStartAddress</DEFINITION-REF>
+                      <VALUE>0x10058000</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemSpecifiedEraseCycles</DEFINITION-REF>
+                      <VALUE>0xffffffff</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemEraseSectorSize</DEFINITION-REF>
+                      <VALUE>0x8000</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemAltStartAddress</DEFINITION-REF>
+                      <VALUE>0x12058000</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <SUB-CONTAINERS>
+                    <ECUC-CONTAINER-VALUE UUID="ceed507d-0006-4eeb-8f7c-700a54c12374">
+                      <SHORT-NAME>MemBurstSettings</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2023-09-21T22:34:28Z" GID="MemReadBurstSize">0x0</SD>
+                            <SD T="2023-09-21T22:32:14Z" GID="MemEraseBurstSize">0x0</SD>
+                            <SD T="2023-10-06T11:16:31Z" GID="MemWriteBurstSize">0x200</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemBurstSettings</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemBurstSettings/MemEraseBurstSize</DEFINITION-REF>
+                          <VALUE>0x0</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemBurstSettings/MemWriteBurstSize</DEFINITION-REF>
+                          <VALUE>0x200</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemBurstSettings/MemReadBurstSize</DEFINITION-REF>
+                          <VALUE>0x0</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                  </SUB-CONTAINERS>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="7b7b8c0d-6b37-4648-a12d-224c7b31fd47">
+                  <SHORT-NAME>UserPreCalloutFunction0</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T15:23:23Z" GID="UserPreCalloutFunction">Mem_76_Pfls_WdgDisable_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction/UserPreCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_WdgDisable_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="b0230f2b-3f34-4916-abf1-144ad0f1dace">
+                  <SHORT-NAME>UserPreCalloutFunction1</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T15:23:13Z" GID="UserPreCalloutFunction">Mem_76_Pfls_HwSecurityUnitTempStop_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction/UserPreCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_HwSecurityUnitTempStop_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="e80b3b15-cc7f-4fe7-8d91-e6110600cb31">
+                  <SHORT-NAME>UserPreCalloutFunction2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T16:26:16Z" GID="UserPreCalloutFunction">Mem_76_Pfls_FlashcMainFlashEnable_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction/UserPreCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_FlashcMainFlashEnable_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="0eab4e67-9aee-4b5f-9171-6aee43550bdc">
+                  <SHORT-NAME>UserPostCalloutFunction0</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T15:22:56Z" GID="UserPostCalloutFunction">Mem_76_Pfls_HwSecurityUnitRestart_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction/UserPostCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_HwSecurityUnitRestart_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="6debc579-def6-4e25-88b0-7116ed8fc98a">
+                  <SHORT-NAME>UserPostCalloutFunction1</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T15:23:06Z" GID="UserPostCalloutFunction">Mem_76_Pfls_WdgEnable_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction/UserPostCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_WdgEnable_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="a5bae74e-6b34-459a-aec0-46ddd3c60298">
+                  <SHORT-NAME>UserPostCalloutFunction2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T16:16:19Z" GID="UserPostCalloutFunction">Mem_76_Pfls_FlashcMainFlashDisable_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction/UserPostCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_FlashcMainFlashDisable_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+              </SUB-CONTAINERS>
+            </ECUC-CONTAINER-VALUE>
+            <ECUC-CONTAINER-VALUE UUID="08f7bfcd-845f-4d4e-810a-90396a280780">
+              <SHORT-NAME>MemInstance1</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                    <SD T="2025-06-30T15:12:52Z" GID="MemInstanceId">0</SD>
+                  </SDG>
+                  <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                    <SD T="2025-06-30T15:12:53Z" GID="MemInstanceId">1</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance</DEFINITION-REF>
+              <PARAMETER-VALUES>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemInstanceId</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+              </PARAMETER-VALUES>
+              <SUB-CONTAINERS>
+                <ECUC-CONTAINER-VALUE UUID="0e7f64d1-a842-40dc-ad6c-0d32a273c349">
+                  <SHORT-NAME>PFEE_PART1</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2025-06-30T15:13:04Z" GID="MemNumberOfSectors">1</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T15:13:20Z" GID="MemEraseSectorSize">0x2000</SD>
+                        <SD T="2025-06-30T15:13:24Z" GID="MemReadPageSize">1</SD>
+                        <SD T="2025-06-30T15:13:31Z" GID="MemSpecifiedEraseCycles">0xFFFFFFFF</SD>
+                        <SD T="2025-06-30T15:14:13Z" GID="MemWritePageSize">8</SD>
+                        <SD T="2025-06-30T15:15:48Z" GID="MemStartAddress">0x101F8000</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemNumberOfSectors</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemEraseSectorSize</DEFINITION-REF>
+                      <VALUE>0x2000</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemReadPageSize</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemSpecifiedEraseCycles</DEFINITION-REF>
+                      <VALUE>0xFFFFFFFF</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemWritePageSize</DEFINITION-REF>
+                      <VALUE>8</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemStartAddress</DEFINITION-REF>
+                      <VALUE>0x101F8000</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="582fee2a-65e0-4998-9a42-86c5ae310272">
+                  <SHORT-NAME>PFEE_PART2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2025-06-30T15:13:05Z" GID="MemNumberOfSectors">1</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T15:13:21Z" GID="MemEraseSectorSize">0x2000</SD>
+                        <SD T="2025-06-30T15:13:24Z" GID="MemReadPageSize">1</SD>
+                        <SD T="2025-06-30T15:13:32Z" GID="MemSpecifiedEraseCycles">0xFFFFFFFF</SD>
+                        <SD T="2025-06-30T15:14:14Z" GID="MemWritePageSize">8</SD>
+                        <SD T="2025-06-30T15:15:51Z" GID="MemStartAddress">0x121F8000</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemNumberOfSectors</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemEraseSectorSize</DEFINITION-REF>
+                      <VALUE>0x2000</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemReadPageSize</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemSpecifiedEraseCycles</DEFINITION-REF>
+                      <VALUE>0xFFFFFFFF</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemWritePageSize</DEFINITION-REF>
+                      <VALUE>8</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Mem/MemInstance/MemSectorBatch/MemStartAddress</DEFINITION-REF>
+                      <VALUE>0x121F8000</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="e746d051-fc34-4052-bd3f-fe778f5b15c4">
+                  <SHORT-NAME>UserPreCalloutFunction0</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T15:21:40Z" GID="UserPreCalloutFunction">Mem_76_Pfls_HwSecurityUnitTempStop_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction/UserPreCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_HwSecurityUnitTempStop_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="3246d1b6-4786-4044-ae6f-7435118a0242">
+                  <SHORT-NAME>UserPreCalloutFunction1</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T15:21:50Z" GID="UserPreCalloutFunction">Mem_76_Pfls_WdgDisable_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction/UserPreCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_WdgDisable_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="940ef202-4318-4fb1-aeef-c104efeab6af">
+                  <SHORT-NAME>UserPreCalloutFunction2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T16:24:38Z" GID="UserPreCalloutFunction">Mem_76_Pfls_FlashcMainFlashEnable_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPreCalloutFunction/UserPreCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_FlashcMainFlashEnable_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="9a985936-6a62-4cf8-bf54-3185adbc6595">
+                  <SHORT-NAME>UserPostCalloutFunction0</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T15:22:03Z" GID="UserPostCalloutFunction">Mem_76_Pfls_HwSecurityUnitRestart_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction/UserPostCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_HwSecurityUnitRestart_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="692b95b0-5e81-4dea-b496-c641e460f9e3">
+                  <SHORT-NAME>UserPostCalloutFunction1</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T15:22:07Z" GID="UserPostCalloutFunction">Mem_76_Pfls_WdgEnable_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction/UserPostCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_WdgEnable_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="1029a8d2-2838-4912-9383-c741cccc7cbf">
+                  <SHORT-NAME>UserPostCalloutFunction2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-06-30T16:17:48Z" GID="UserPostCalloutFunction">Mem_76_Pfls_FlashcMainFlashDisable_Callout</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-FUNCTION-NAME-DEF">/AUTRON/Mem/MemInstance/UserPostCalloutFunction/UserPostCalloutFunction</DEFINITION-REF>
+                      <VALUE>Mem_76_Pfls_FlashcMainFlashDisable_Callout</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+              </SUB-CONTAINERS>
+            </ECUC-CONTAINER-VALUE>
+          </CONTAINERS>
+        </ECUC-MODULE-CONFIGURATION-VALUES>
+      </ELEMENTS>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>
+

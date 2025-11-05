@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_4-0-3.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="c00cc501-e661-4c71-9dd6-5e8b318085e3">
+      <SHORT-NAME>Bsw_OsImp</SHORT-NAME>
+      <ELEMENTS>
+        <BSW-IMPLEMENTATION UUID="73d68002-d3ae-4ce3-b269-c2d7ce973e07">
+          <SHORT-NAME>BswImplementation_OsImp</SHORT-NAME>
+          <CODE-DESCRIPTORS>
+            <CODE UUID="50ff6225-4ed1-4860-a0b1-ec46eafa9ec2">
+              <SHORT-NAME>Code_OsImp</SHORT-NAME>
+              <ARTIFACT-DESCRIPTORS>
+                <AUTOSAR-ENGINEERING-OBJECT>
+                  <SHORT-LABEL>OsImp_Cfg.c</SHORT-LABEL>
+                  <CATEGORY>SWSRC</CATEGORY>
+                </AUTOSAR-ENGINEERING-OBJECT>
+                <AUTOSAR-ENGINEERING-OBJECT>
+                  <SHORT-LABEL>OsImp_Cfg.h</SHORT-LABEL>
+                  <CATEGORY>SWHDR</CATEGORY>
+                </AUTOSAR-ENGINEERING-OBJECT>
+              </ARTIFACT-DESCRIPTORS>
+            </CODE>
+          </CODE-DESCRIPTORS>
+          <PROGRAMMING-LANGUAGE>C</PROGRAMMING-LANGUAGE>
+          <SW-VERSION>1.0.0</SW-VERSION>
+          <VENDOR-ID>76</VENDOR-ID>
+          <AR-RELEASE-VERSION>4.4.0</AR-RELEASE-VERSION>
+          <BEHAVIOR-REF DEST="BSW-INTERNAL-BEHAVIOR">/Bsw_OsImp/OsImp/BswInternalBehavior_OsImp</BEHAVIOR-REF>
+          <VENDOR-SPECIFIC-MODULE-DEF-REFS>
+            <VENDOR-SPECIFIC-MODULE-DEF-REF DEST="ECUC-MODULE-DEF">/AUTRON/OsImp</VENDOR-SPECIFIC-MODULE-DEF-REF>
+          </VENDOR-SPECIFIC-MODULE-DEF-REFS>
+        </BSW-IMPLEMENTATION>
+        <BSW-MODULE-DESCRIPTION UUID="32bfbc87-c97d-4577-96ae-c5acaa86ae7c">
+          <SHORT-NAME>OsImp</SHORT-NAME>
+          <CATEGORY>BSW_MODULE</CATEGORY>
+          <MODULE-ID>255</MODULE-ID>
+          <BSW-MODULE-DEPENDENCYS>
+            <BSW-MODULE-DEPENDENCY UUID="60f7124a-f7dc-4a5f-855b-4f41ed2c4920">
+              <SHORT-NAME>BswModuleDependency_Os</SHORT-NAME>
+              <TARGET-MODULE-ID>1</TARGET-MODULE-ID>
+            </BSW-MODULE-DEPENDENCY>
+          </BSW-MODULE-DEPENDENCYS>
+          <INTERNAL-BEHAVIORS>
+            <BSW-INTERNAL-BEHAVIOR UUID="4f5c9063-21c3-4a5e-bf93-c419e67199dd">
+              <SHORT-NAME>BswInternalBehavior_OsImp</SHORT-NAME>
+              <ENTITYS>
+                <BSW-SCHEDULABLE-ENTITY UUID="c034b107-5bf5-4c14-8bc0-c8e6b69579fa">
+                  <SHORT-NAME>BswSE_OsImp_MeasureCPULoad</SHORT-NAME>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_OsImp/ImplementedEntries/OsImpSchedules/OsImp_MeasureCPULoad</IMPLEMENTED-ENTRY-REF>
+                </BSW-SCHEDULABLE-ENTITY>
+              </ENTITYS>
+              <EVENTS>
+                <BSW-TIMING-EVENT UUID="6c2b4300-3ddf-4e49-be3a-fb6405a86d71">
+                  <SHORT-NAME>BswTE_OsImp_MeasureCPULoad</SHORT-NAME>
+                  <CONTEXT-LIMITATION-REFS>
+                    <CONTEXT-LIMITATION-REF DEST="BSW-DISTINGUISHED-PARTITION">/Bsw_OsImp/OsImp/BswInternalBehavior_OsImp/BswDistinguishedPartition_OsImp</CONTEXT-LIMITATION-REF>
+                  </CONTEXT-LIMITATION-REFS>
+                  <STARTS-ON-EVENT-REF DEST="BSW-SCHEDULABLE-ENTITY">/Bsw_OsImp/OsImp/BswInternalBehavior_OsImp/BswSE_OsImp_MeasureCPULoad</STARTS-ON-EVENT-REF>
+                  <PERIOD>0.1</PERIOD>
+                </BSW-TIMING-EVENT>
+              </EVENTS>
+              <DISTINGUISHED-PARTITIONS>
+                <BSW-DISTINGUISHED-PARTITION>
+                  <SHORT-NAME>BswDistinguishedPartition_OsImp</SHORT-NAME>
+                </BSW-DISTINGUISHED-PARTITION>
+              </DISTINGUISHED-PARTITIONS>
+            </BSW-INTERNAL-BEHAVIOR>
+          </INTERNAL-BEHAVIORS>
+        </BSW-MODULE-DESCRIPTION>
+      </ELEMENTS>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="a951c296-898a-43cc-bdab-d5f4ef45fd3f">
+          <SHORT-NAME>ImplementedEntries</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="a659f784-72c4-46b2-9a12-aea78542a6ad">
+              <SHORT-NAME>OsImpSchedules</SHORT-NAME>
+              <ELEMENTS>
+                <BSW-MODULE-ENTRY UUID="ea73bbc6-415a-4025-a5a1-b570f8696533">
+                  <SHORT-NAME>OsImp_MeasureCPULoad</SHORT-NAME>
+                  <SERVICE-ID>11</SERVICE-ID>
+                  <IS-REENTRANT>false</IS-REENTRANT>
+                  <IS-SYNCHRONOUS>false</IS-SYNCHRONOUS>
+                  <CALL-TYPE>SCHEDULED</CALL-TYPE>
+                  <EXECUTION-CONTEXT>TASK</EXECUTION-CONTEXT>
+                  <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+                  <BSW-ENTRY-KIND>CONCRETE</BSW-ENTRY-KIND>
+                </BSW-MODULE-ENTRY>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

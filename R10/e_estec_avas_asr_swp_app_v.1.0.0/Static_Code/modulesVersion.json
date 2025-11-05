@@ -1,0 +1,346 @@
+{
+  "MCAL": {
+    "Adc": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "2.17.0"
+    },
+    "Can": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.22.0"
+    },
+    "Dio": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.11.0"
+    },
+    "Eth": {
+      "ArVersion": "4.6.0",
+      "moduleVersion": "1.1.0"
+    },
+    "Fee": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.17.0"
+    },
+    "Fls": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.22.0"
+    },
+    "Gpt": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.14.0"
+    },
+    "Icu": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.20.0"
+    },
+    "Lin": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.13.0"
+    },
+    "Mcu": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.25.0"
+    },
+    "Ocu": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.12.0"
+    },
+    "Port": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.22.0"
+    },
+    "Pwm": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.17.0"
+    },
+    "Spi": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.23.0"
+    },
+    "Wdg": {
+      "ArVersion": "4.2.2",
+      "moduleVersion": "1.18.0"
+    }
+  },
+  "BswM": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.3.0"
+    }
+  ],
+  "CanCM": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF3"
+    }
+  ],
+  "CanIf": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF4"
+    }
+  ],
+  "CanNm": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF4"
+    }
+  ],
+  "CanSM": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF3"
+    }
+  ],
+  "CanTp": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.1.0_HF1"
+    }
+  ],
+  "CanTrcv": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF3"
+    }
+  ],
+  "CddOsProfiler": [
+    {
+      "ArVersion": "4.0.3",
+      "moduleVersion": "1.5.10.0"
+    }
+  ],
+  "Cdd_Router": [
+    {
+      "ArVersion": "4.0.3",
+      "moduleVersion": "2.0.1.0_HF1"
+    }
+  ],
+  "Com": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF5"
+    }
+  ],
+  "ComM": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.1.0_HF3"
+    }
+  ],
+  "ComXf": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF1"
+    }
+  ],
+  "Crc": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0"
+    }
+  ],
+  "CryIf": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.1_HF2"
+    }
+  ],
+  "Csm": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF2"
+    }
+  ],
+  "DataLog": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.3.0"
+    }
+  ],
+  "Dcm": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.1.1_HF3"
+    }
+  ],
+  "Dem": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "3.0.1.1_HF3"
+    }
+  ],
+  "Det": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF1"
+    }
+  ],
+  "E2E": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.1"
+    }
+  ],
+  "E2EXf": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.1.1"
+    }
+  ],
+  "EcuM": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.2.0_HF1"
+    }
+  ],
+  "FiM": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF2"
+    }
+  ],
+  "Fota": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.1.2.0"
+    }
+  ],
+  "HwResource": [
+    {
+      "ArVersion": "4.0.3",
+      "moduleVersion": "1.2.0.1"
+    }
+  ],
+  "Integration_Wdg": [
+    {
+      "ArVersion": "4.0.3",
+      "moduleVersion": "1.4.5.1"
+    }
+  ],
+  "IoHwAb": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.1"
+    }
+  ],
+  "IpduM": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF3"
+    }
+  ],
+  "KeyM": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF3"
+    }
+  ],
+  "MemIf": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.1.0"
+    }
+  ],
+  "Mem_76_Pfls": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.1.0"
+    }
+  ],
+  "Nm": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF3"
+    }
+  ],
+  "Nml": [
+    {
+      "ArVersion": "4.0.3",
+      "moduleVersion": "2.2.1"
+    }
+  ],
+  "NvM": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.2.0"
+    }
+  ],
+  "OsImp_CYTxxx": [
+    {
+      "ArVersion": "4.0.3",
+      "moduleVersion": "1.0.0.0_HF2"
+    }
+  ],
+  "Os_CYTXXX": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF5"
+    }
+  ],
+  "PduR": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.0_HF4"
+    }
+  ],
+  "Rte": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "1.10.1.0"
+    }
+  ],
+  "WdgIf": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.0.1"
+    }
+  ],
+  "WdgM": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "2.0.1.1"
+    }
+  ],
+  "integration_Dcm": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "1.5.0.0"
+    }
+  ],
+  "integration_EcuM": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "1.4.5.0"
+    }
+  ],
+  "integration_Fota_F": [
+    {
+      "ArVersion": "4.0.3",
+      "moduleVersion": "1.1.9.0"
+    }
+  ],
+  "integration_IoHwAb": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "1.1.0.0"
+    }
+  ],
+  "integration_Mem": [
+    {
+      "ArVersion": "4.0.3",
+      "moduleVersion": "1.8.2.0"
+    }
+  ],
+  "integration_Pfls": [
+    {
+      "ArVersion": "4.4.0",
+      "moduleVersion": "1.3.5.0_HF1"
+    }
+  ],
+  "integration_Transformer": [
+    {
+      "ArVersion": "4.0.3",
+      "moduleVersion": "1.0.2.0"
+    }
+  ]
+}

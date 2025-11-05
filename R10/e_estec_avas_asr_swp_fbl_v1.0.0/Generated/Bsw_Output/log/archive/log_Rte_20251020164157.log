@@ -1,0 +1,480 @@
+Module : Rte
+
+Code Generator Version : 1.10.1.0
+
+Code Generator is loading all the required files...
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /AUTOSAR_BswM/BswModuleDescriptions/BswM/BswIB_BswM/DATA_PROTECTION(Configuration\System\Bswmd\Bswmd_BswM.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /AUTOSAR_BswM/BswModuleDescriptions/BswM/BswIB_BswM/RULEPREVRESULT_PROTECTION(Configuration\System\Bswmd\Bswmd_BswM.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /AUTOSAR_BswM/BswModuleDescriptions/BswM/BswIB_BswM/RULESTATUS_PROTECTION(Configuration\System\Bswmd\Bswmd_BswM.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/MODE_STATUS_PROTECTION(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/RX_DATA_PROTECTION(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/RX_NOTIFSTATUS_PROTECTION(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/TX_DYNCANID_PROTECTION(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/TX_NOTIFSTATUS_PROTECTION(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/TX_QUEUE_PROTECTION(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_Dcm/Dcm/BswInternalBehavior_Dcm/DATA_UPDATE(Generated\Bsw_Output\bswmd\Bswmd_Dcm.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_Dcm/Dcm/BswInternalBehavior_Dcm/ProtclProtection(Generated\Bsw_Output\bswmd\Bswmd_Dcm.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_Dcm/Dcm/BswInternalBehavior_Dcm/RxLengthProtection(Generated\Bsw_Output\bswmd\Bswmd_Dcm.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_Dcm/Dcm/BswInternalBehavior_Dcm/RxPduIdProtection(Generated\Bsw_Output\bswmd\Bswmd_Dcm.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_Dcm/Dcm/BswInternalBehavior_Dcm/SIGNAL_DATA_PROTECTION_AREA(Generated\Bsw_Output\bswmd\Bswmd_Dcm.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_Dcm/Dcm/BswInternalBehavior_Dcm/SecurityAccessProtection(Generated\Bsw_Output\bswmd\Bswmd_Dcm.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_Dcm/Dcm/BswInternalBehavior_Dcm/TimerProtection(Generated\Bsw_Output\bswmd\Bswmd_Dcm.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_Det/Det/BswInternalBehavior_Det/RAM_DATA_PROTECTION(Generated\Bsw_Output\bswmd\Bswmd_Det.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_Fota/Fota/BswInternalBehavior_Fota/CRITICAL_SECTION(Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /Bsw_Mem/Mem/BswInternalBehavior_Mem/CRITICAL_SECTION(Generated\Bsw_Output\bswmd\Bswmd_Mem_76_Pfls.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /TS_T40D13M1I0R0/BswDescr/Can/CanBehavior/CAN_EXCLUSIVE_AREA_0(Configuration\System\Bswmd\Bswmd_Can.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /TS_T40D13M1I0R0/BswDescr/Dio/DioBehavior/DIO_EXCLUSIVE_AREA_0(Configuration\System\Bswmd\Bswmd_Dio.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /TS_T40D13M1I0R0/BswDescr/Gpt/GptBehavior/GPT_EXCLUSIVE_AREA_0(Configuration\System\Bswmd\Bswmd_Gpt.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /TS_T40D13M1I0R0/BswDescr/Mcu/McuBehavior/MCU_EXCLUSIVE_AREA_0(Configuration\System\Bswmd\Bswmd_Mcu.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /TS_T40D13M1I0R0/BswDescr/Port/PortBehavior/PORT_EXCLUSIVE_AREA_0(Configuration\System\Bswmd\Bswmd_Port.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /TS_T40D13M1I0R0/BswDescr/Spi/SpiBehavior/SPI_EXCLUSIVE_AREA_0(Configuration\System\Bswmd\Bswmd_Spi.arxml)
+
+SAFERTE_WARN_0020: BswExclusiveAreaPolicy is not configured for the exclusive area, Default value: COMMON shall be assumed.
+/Path : /TS_T40D13M1I0R0/BswDescr/Wdg/WdgBehavior/WDG_EXCLUSIVE_AREA_0(Configuration\System\Bswmd\Bswmd_Wdg.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /AppMode/ApplicationSwComponentTypes/SWC_AppMode/SwcIB_AppMode/WakeupEventValidated(Configuration\System\Swcd_App\App_Mode.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/InternalBehaviors_DiagnosticService/DO_NOT_REMPOVE(Configuration\System\Swcd_App\App_Dcm.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_CanSMBORState_FD_CAN_1(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_CanSMState_FD_CAN_1(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_ComMMode_FD_CAN_1(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_Dcm_CommunicationControlModeSwitchInterface_ComMChannel_FD_CAN_1(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_Dcm_ControlDTCSettingModeSwitchInterface(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_Dcm_DiagnosticSessionControlModeSwitchInterface(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_Dcm_EcuResetModeSwitchInterface(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_InitState(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_WakeupEvent(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /Csm/ServiceSwComponentTypes/Csm/CsmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Csm.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /EcuM/ServiceSwComponentTypes/EcuM/SwcIB_EcuM/Rte_Switch_currentMode_currentMode(Generated\Bsw_Output\swcd\Swcd_Bsw_EcuM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /KeyM/ServiceSwComponentTypes/KeyM/KeyMInternalBehavior/MainBackgroundFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_KeyM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /KeyM/ServiceSwComponentTypes/KeyM/KeyMInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_KeyM.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0023: Runnable entity is not mapped to any RTE Event. Correct behavior related to OsTask switching cannot be ensured by code generator for the RTE APIs generated for this RunnableEntity, shall have to be verified by ECU integrator.
+/Path : /WdgM/ServiceSwComponentTypes/WdgM/WdgMInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_WdgM.arxml)
+
+SAFERTE_WARN_0041: For the DataPrototype typed by an ImplementationDataType that references a CompuMethod of category TEXTTABLE or BITFIELD_TEXTTABLE, the ValueSpecification shall be a TextValueSpecification.
+/Path : /MODE_FD_CAN_1/SenderReceiverInterfaces/ComMModeRequestInterface_FD_CAN_1/ComMMode_FD_CAN_1(Configuration\System\Swcd_Bsw\MODE_PortInterfaces.arxml)
+
+SAFERTE_WARN_0051: Rte Generator shall ignore configured Partition as only Single Ecuc Partition has been configured.
+/Path : /AUTOSAR/EcuC/EcucPartitionCollection/EcucPartition_Main(Configuration\Ecu\Ecud_EcuC.arxml)
+
+Code Generator file loading is completed.
+Module Generation validation is started for Rte
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_CallbackDCMRequestServices_ECU1_StartProtocol code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_CallbackDCMRequestServices_ECU1_StopProtocol code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_DataServices_Data_FF00H_ConditionCheckRead code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_DataServices_Data_FF00H_ReadData code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_DataServices_Data_FF00H_WriteData code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_SecurityAccess_L1_CompareKey code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_SecurityAccess_L1_GetSecurityAttemptCounter code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_SecurityAccess_L1_GetSeed code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_SecurityAccess_L1_SetSecurityAttemptCounter code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_ServiceRequestSupplierNotification_DcmDsdServiceRequestSupplierNotification0_Confirmation code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_ServiceRequestSupplierNotification_DcmDsdServiceRequestSupplierNotification0_Indication code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_ServiceRequestSupplierNotification_DcmDsdServiceRequestSupplierNotification1_Confirmation code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_ServiceRequestSupplierNotification_DcmDsdServiceRequestSupplierNotification1_Indication code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_UploadDownloadServices_ProcessRequestDownload code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_UploadDownloadServices_ProcessRequestTransferExit code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_UploadDownloadServices_ProcessRequestUpload code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_UploadDownloadServices_ProcessTransferDataRead code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Dcm_UploadDownloadServices_ProcessTransferDataWrite code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_Dcm/Dcm/DcmInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_Fota_Fota_StateRequest_RequestReset code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Fota/ServiceSwComponentTypes/Fota/InternalBehavior/Fota_ServiceRequest_SupplierNotification_Confirmation(Generated\Bsw_Output\swcd\Swcd_Bsw_Fota.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_KeyM_KeyMCryptoKeyNotification_CryptoKeyUpdateCallbackNotification code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /KeyM/ServiceSwComponentTypes/KeyM/KeyMInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_KeyM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_SWC_AppMode_clientPort_StateRequest_RequestRUN code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppMode/ApplicationSwComponentTypes/SWC_AppMode/SwcIB_AppMode/WakeupEventValidated(Configuration\System\Swcd_App\App_Mode.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_SWC_DiagnosticService_DCM_Services_GetActiveProtocol code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/InternalBehaviors_DiagnosticService/DO_NOT_REMPOVE(Configuration\System\Swcd_App\App_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_SWC_DiagnosticService_DCM_Services_GetSecurityLevel code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/InternalBehaviors_DiagnosticService/DO_NOT_REMPOVE(Configuration\System\Swcd_App\App_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_SWC_DiagnosticService_DCM_Services_GetSesCtrlType code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/InternalBehaviors_DiagnosticService/DO_NOT_REMPOVE(Configuration\System\Swcd_App\App_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_SWC_DiagnosticService_DCM_Services_ResetToDefaultSession code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/InternalBehaviors_DiagnosticService/DO_NOT_REMPOVE(Configuration\System\Swcd_App\App_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_SWC_DiagnosticService_HaeHsmRandomGenerate_L1_CsmRandomGenerateConfig_RandomGenerate code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/InternalBehaviors_DiagnosticService/L1_GetSeed(Configuration\System\Swcd_App\App_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Call_SWC_WdgMTest_WdgM_GlobalSupervision_GetGlobalStatus code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /App_WdgM/SWC_WdgMTest/InternalBehavior/RE_WdgMTestGlobalMode(Configuration\System\Swcd_App\App_WdgM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Mode_SWC_AppMode_modeNotificationPort_CanSMBORState_FD_CAN_1_CanSMBORState_FD_CAN_1 code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppMode/ApplicationSwComponentTypes/SWC_AppMode/SwcIB_AppMode/CanSMBorStateSwitched_FD_CAN_1(Configuration\System\Swcd_App\App_Mode.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Mode_SWC_AppMode_modeNotificationPort_ComMMode_FD_CAN_1_ComMMode_FD_CAN_1 code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppMode/ApplicationSwComponentTypes/SWC_AppMode/SwcIB_AppMode/ComMModeSwtiched_FD_CAN_1(Configuration\System\Swcd_App\App_Mode.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Mode_SWC_AppMode_modeNotificationPort_InitState_InitState code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppMode/ApplicationSwComponentTypes/SWC_AppMode/SwcIB_AppMode/InitCompleted(Configuration\System\Swcd_App\App_Mode.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Mode_SWC_AppMode_modeNotificationPort_WakeupEvent_WakeupEvent code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppMode/ApplicationSwComponentTypes/SWC_AppMode/SwcIB_AppMode/WakeupEventValidated(Configuration\System\Swcd_App\App_Mode.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Mode_SWC_AppMode_modeNotificationPort_currentMode_currentMode code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppMode/ApplicationSwComponentTypes/SWC_AppMode/SwcIB_AppMode/EcuModeSwitched(Configuration\System\Swcd_App\App_Mode.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Mode_SWC_DiagnosticService_modeNotificationPort_SessionControl_Dcm_DiagnosticSessionControlModeSwitchInterface code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/InternalBehaviors_DiagnosticService/DiagnosticSessionControlNotification(Configuration\System\Swcd_App\App_Dcm.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Mode_SWC_WdgMTest_globalMode_currentMode code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /App_WdgM/SWC_WdgMTest/InternalBehavior/RE_WdgMTestGlobalMode(Configuration\System\Swcd_App\App_WdgM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Mode_WdgM_globalMode_currentMode code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /WdgM/ServiceSwComponentTypes/WdgM/WdgMInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_WdgM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Mode_WdgM_mode_SE_Init_currentMode code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /WdgM/ServiceSwComponentTypes/WdgM/WdgMInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_WdgM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_BswM_Partition_Main_modeSwitchPort_CanSMBORState_FD_CAN_1_CanSMBORState_FD_CAN_1 code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_CanSMBORState_FD_CAN_1(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_BswM_Partition_Main_modeSwitchPort_CanSMState_FD_CAN_1_CanSMState_FD_CAN_1 code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_CanSMState_FD_CAN_1(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_BswM_Partition_Main_modeSwitchPort_ComMMode_FD_CAN_1_ComMMode_FD_CAN_1 code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_ComMMode_FD_CAN_1(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_BswM_Partition_Main_modeSwitchPort_Dcm_CommunicationControlModeSwitchInterface_ComMChannel_FD_CAN_1_Dcm_CommunicationControlModeSwitchInterface_ComMChannel_FD_CAN_1 code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_Dcm_CommunicationControlModeSwitchInterface_ComMChannel_FD_CAN_1(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_BswM_Partition_Main_modeSwitchPort_Dcm_ControlDTCSettingModeSwitchInterface_Dcm_ControlDTCSettingModeSwitchInterface code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_Dcm_ControlDTCSettingModeSwitchInterface(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_BswM_Partition_Main_modeSwitchPort_Dcm_DiagnosticSessionControlModeSwitchInterface_Dcm_DiagnosticSessionControlModeSwitchInterface code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_Dcm_DiagnosticSessionControlModeSwitchInterface(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_BswM_Partition_Main_modeSwitchPort_Dcm_EcuResetModeSwitchInterface_Dcm_EcuResetModeSwitchInterface code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_Dcm_EcuResetModeSwitchInterface(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_BswM_Partition_Main_modeSwitchPort_InitState_InitState code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_InitState(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_BswM_Partition_Main_modeSwitchPort_WakeupEvent_WakeupEvent code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /BswM/ServiceSwComponentTypes/BswM_Partition_Main/SwcIB_BswM/BswM_ActionList_RteSwitch_WakeupEvent(Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_ComM_UM_ComMUser_FD_CAN_1_currentMode code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Svc_ComM/ServiceSwComponentType/ComM/SwcIB_ComM/GetCurrentComMode(Generated\Bsw_Output\swcd\Swcd_Bsw_ComM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_EcuM_currentMode_currentMode code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /EcuM/ServiceSwComponentTypes/EcuM/SwcIB_EcuM/Rte_Switch_currentMode_currentMode(Generated\Bsw_Output\swcd\Swcd_Bsw_EcuM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_WdgM_globalMode_currentMode code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /WdgM/ServiceSwComponentTypes/WdgM/WdgMInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_WdgM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Switch_WdgM_mode_SE_Init_currentMode code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /WdgM/ServiceSwComponentTypes/WdgM/WdgMInternalBehavior/MainFunction(Generated\Bsw_Output\swcd\Swcd_Bsw_WdgM.arxml)
+
+SAFERTE_WARN_0024: Generated API: Rte_Write_SWC_AppMode_modeRequestPort_ComMMode_FD_CAN_1_ComMMode_FD_CAN_1 code shall not be able to detect calls from illegal context as the runnable from where API is to be used is not mapped to an OsTask. ECU Integrator has to ensure correct run-time behavior.
+/Path : /AppMode/ApplicationSwComponentTypes/SWC_AppMode/SwcIB_AppMode/EcuModeSwitched(Configuration\System\Swcd_App\App_Mode.arxml)
+
+SAFERTE_WARN_0026: Given Mode Switch Point is part of a synchronous mode machine instance and the runnable containing it is not mapped to any OsTask. The Priority assessment of Mode Manager Task, Mode Machine Task and Tasks with mode-disabling dependencies cannot be performed to ensure Synchronous behavior. 
+ECU Integrator shall ensure correct run-time behavior.
+/Path : /WdgM/ServiceSwComponentTypes/WdgM/WdgMInternalBehavior/MainFunction/ModeSwitchPoint_globalMode(Generated\Bsw_Output\swcd\Swcd_Bsw_WdgM.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_CanIf_MODE_STATUS_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_CanIf_RX_DATA_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_CanIf_RX_NOTIFSTATUS_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_CanIf_TX_DYNCANID_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_CanIf_TX_NOTIFSTATUS_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_CanIf_TX_QUEUE_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_CanSM_BUSOFF_STATUS_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanSM/CanSM/BswInternalBehavior_CanSM/BswCE_CanSM_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanSM.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_CanSM_MODE_STATUS_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanSM/CanSM/BswInternalBehavior_CanSM/BswCE_CanSM_ControllerModeIndication(Generated\Bsw_Output\bswmd\Bswmd_CanSM.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_CanTrcv_INTERRUPT_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanTrcv/CanTrcv/BswInternalBehavior_CanTrcv/BswCE_CanTrcv_DeInit(Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_Can_CAN_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Can/CanBehavior/Can_Init(Configuration\System\Bswmd\Bswmd_Can.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_Det_RAM_DATA_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_Det/Det/BswInternalBehavior_Det/BswCE_Det_ReportError(Generated\Bsw_Output\bswmd\Bswmd_Det.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Dio/DioBehavior/Dio_WriteChannelGroup(Configuration\System\Bswmd\Bswmd_Dio.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_Gpt_GPT_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Gpt/GptBehavior/Gpt_Init(Configuration\System\Bswmd\Bswmd_Gpt.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Mcu/McuBehavior/Mcu_Init(Configuration\System\Bswmd\Bswmd_Mcu.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_PduR_DATA_BUFFER_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_PduR_FIFO_STATUS_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_PduR_GROUP_STATUS_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_PduR_MULTICAST_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_PduR_TP_GATEWAY_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_PduR_TP_TX_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_Port_PORT_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Port/PortBehavior/Port_Init(Configuration\System\Bswmd\Bswmd_Port.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_Spi_SPI_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Spi/SpiBehavior/Spi_DeInit(Configuration\System\Bswmd\Bswmd_Spi.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Enter_Wdg_66_IA_WDG_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Wdg/WdgBehavior/Wdg_Init(Configuration\System\Bswmd\Bswmd_Wdg.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_CanIf_MODE_STATUS_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_CanIf_RX_DATA_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_CanIf_RX_NOTIFSTATUS_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_CanIf_TX_DYNCANID_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_CanIf_TX_NOTIFSTATUS_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_CanIf_TX_QUEUE_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanIf/CanIf/BswInternalBehavior_CanIf/BswCE_CanIf_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_CanSM_BUSOFF_STATUS_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanSM/CanSM/BswInternalBehavior_CanSM/BswCE_CanSM_ControllerBusOff(Generated\Bsw_Output\bswmd\Bswmd_CanSM.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_CanSM_MODE_STATUS_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanSM/CanSM/BswInternalBehavior_CanSM/BswCE_CanSM_ControllerModeIndication(Generated\Bsw_Output\bswmd\Bswmd_CanSM.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_CanTrcv_INTERRUPT_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_CanTrcv/CanTrcv/BswInternalBehavior_CanTrcv/BswCE_CanTrcv_DeInit(Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_Can_CAN_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Can/CanBehavior/Can_Init(Configuration\System\Bswmd\Bswmd_Can.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_Det_RAM_DATA_PROTECTION can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_Det/Det/BswInternalBehavior_Det/BswCE_Det_ReportError(Generated\Bsw_Output\bswmd\Bswmd_Det.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Dio/DioBehavior/Dio_WriteChannelGroup(Configuration\System\Bswmd\Bswmd_Dio.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_Gpt_GPT_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Gpt/GptBehavior/Gpt_Init(Configuration\System\Bswmd\Bswmd_Gpt.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Mcu/McuBehavior/Mcu_Init(Configuration\System\Bswmd\Bswmd_Mcu.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_PduR_DATA_BUFFER_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_PduR_FIFO_STATUS_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_PduR_GROUP_STATUS_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_PduR_MULTICAST_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_PduR_TP_GATEWAY_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_PduR_TP_TX_PROTECTION_AREA can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /Bsw_PduR/PduR/BswInternalBehavior_PduR/BswCalledEntity0(Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_Port_PORT_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Port/PortBehavior/Port_Init(Configuration\System\Bswmd\Bswmd_Port.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_Spi_SPI_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Spi/SpiBehavior/Spi_DeInit(Configuration\System\Bswmd\Bswmd_Spi.arxml)
+
+SAFERTE_WARN_0047: Generated API: SchM_Exit_Wdg_66_IA_WDG_EXCLUSIVE_AREA_0 can not identify Nesting Order as calling BswModuleEntity not mapped to OsTask in configuration. ECU Integrator has to ensure correct run-time behavior.
+/Path : /TS_T40D13M1I0R0/BswDescr/Wdg/WdgBehavior/Wdg_Init(Configuration\System\Bswmd\Bswmd_Wdg.arxml)
+
+SAFERTE_WARN_0052: If the shortLabel of PortDefinedArgument or the RunnableEntityArgument of the Runnable is NOT configured, RTE generator will name PDA_<i> as default name
+/Path : /Csm/ServiceSwComponentTypes/Csm/CsmInternalBehavior/@portAPIOptions.0/@portArgValues.0(Generated\Bsw_Output\swcd\Swcd_Bsw_Csm.arxml)
+
+SAFERTE_WARN_0052: If the shortLabel of PortDefinedArgument or the RunnableEntityArgument of the Runnable is NOT configured, RTE generator will name PDA_<i> as default name
+/Path : /Csm/ServiceSwComponentTypes/Csm/CsmInternalBehavior/@portAPIOptions.1/@portArgValues.0(Generated\Bsw_Output\swcd\Swcd_Bsw_Csm.arxml)
+
+SAFERTE_WARN_0052: If the shortLabel of PortDefinedArgument or the RunnableEntityArgument of the Runnable is NOT configured, RTE generator will name PDA_<i> as default name
+/Path : /Svc_Det/ServiceSwComponentTypes/DET/DetInternalBehavior/@portAPIOptions.0/@portArgValues.0(Generated\Bsw_Output\swcd\Swcd_Bsw_Det.arxml)
+
+SAFERTE_WARN_0052: If the shortLabel of PortDefinedArgument or the RunnableEntityArgument of the Runnable is NOT configured, RTE generator will name PDA_<i> as default name
+/Path : /Svc_Det/ServiceSwComponentTypes/DET/DetInternalBehavior/@portAPIOptions.0/@portArgValues.1(Generated\Bsw_Output\swcd\Swcd_Bsw_Det.arxml)
+
+SAFERTE_WARN_0056: Unconnected R-PORT exists : DataServices_Data_FF00H
+/Path : /Svc_Dcm/Dcm/DataServices_Data_FF00H(Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml)
+
+SAFERTE_WARN_0056: Unconnected R-PORT exists : HaeHsmRandomGenerate_L1_CsmRandomGenerateConfig
+/Path : /AppSwComponent_Dcm/SwComponentType/SWC_DiagnosticService/HaeHsmRandomGenerate_L1_CsmRandomGenerateConfig(Configuration\System\Swcd_App\App_Dcm.arxml)
+
+SAFERTE_WARN_0056: Unconnected R-PORT exists : KeyMCryptoKeyNotification
+/Path : /KeyM/ServiceSwComponentTypes/KeyM/KeyMCryptoKeyNotification(Generated\Bsw_Output\swcd\Swcd_Bsw_KeyM.arxml)
+
+SAFERTE_WARN_0056: Unconnected R-PORT exists : SE_WdgMTest
+/Path : /App_WdgM/SWC_WdgMTest/SE_WdgMTest(Configuration\System\Swcd_App\App_WdgM.arxml)
+
+SAFERTE_WARN_0056: Unconnected R-PORT exists : requirePort_ComM_UserRequest_FD_CAN_1
+/Path : /AppMode/ApplicationSwComponentTypes/SWC_AppMode/requirePort_ComM_UserRequest_FD_CAN_1(Configuration\System\Swcd_App\App_Mode.arxml)
+
+SAFERTE_WARN_CLS003: callType should be regular and executionContext should be task for the implementedEntry mapped to the BswCalledEntity.
+/Path : /Bsw_CanTp/BswModuleEntries/CanTp_MainFunction(Generated\Bsw_Output\bswmd\Bswmd_CanTp.arxml)
+
+SAFERTE_WARN_CLS004: BswModuleEntry Mapped to bswModuleEntity is not unique inside a single BswModuleDescription.
+/Path : /Bsw_CanTp/BswModuleEntries/CanTp_MainFunction(Generated\Bsw_Output\bswmd\Bswmd_CanTp.arxml)
+
+Module Generation validation is completed for Rte
+Rte module Generation is started...
+Rte module Generation is completed successfully!
+Time taken: 
+Time taken for Loading of input files : 0 Min 8.989 Sec
+Time taken for Merging of all input models to handle splitables : 0 Min 0.548 Sec
+Time taken for creating AllAutosarInputs object : 0 Min 0.0 Sec
+Time taken for Mandatory Parameter Validation : 0 Min 4.565 Sec
+Time taken for Data Collection : 0 Min 2.669 Sec
+Time taken for Post-DataCollection Validation : 0 Min 1.965 Sec
+Time taken for Code Generation : 0 Min 3.675 Sec
+Total Time : 0 Min 22.411 Sec
+

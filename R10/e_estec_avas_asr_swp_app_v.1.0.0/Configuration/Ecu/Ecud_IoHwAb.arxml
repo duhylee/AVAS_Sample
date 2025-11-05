@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_4-0-3.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <ELEMENTS>
+        <ECUC-MODULE-CONFIGURATION-VALUES>
+          <SHORT-NAME>IoHwAb</SHORT-NAME>
+          <DEFINITION-REF DEST="ECUC-MODULE-DEF">/AUTRON/IoHwAb</DEFINITION-REF>
+          <IMPLEMENTATION-CONFIG-VARIANT>VARIANT-PRE-COMPILE</IMPLEMENTATION-CONFIG-VARIANT>
+          <MODULE-DESCRIPTION-REF DEST="BSW-IMPLEMENTATION">/Bsw_IoHwAb/BswImplementation_IoHwAb</MODULE-DESCRIPTION-REF>
+          <CONTAINERS>
+            <ECUC-CONTAINER-VALUE UUID="6851cf40-4a29-4a87-947a-0a174d61201c">
+              <SHORT-NAME>IoHwAbGeneral</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                    <SD T="2023-07-31T20:59:20Z" GID="IoHwAbMcalVendorVersion">CYPRESS_CYTXXX</SD>
+                    <SD T="2024-03-07T13:48:25Z" GID="IoHwAbDevErrorDetect">0</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral</DEFINITION-REF>
+              <PARAMETER-VALUES>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbDevErrorDetect</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbVersionInfoApi</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+              </PARAMETER-VALUES>
+              <SUB-CONTAINERS>
+                <ECUC-CONTAINER-VALUE UUID="b04bc7d6-aec5-4a2f-9e5e-57632ad53342">
+                  <SHORT-NAME>IoHwAbPortPinChs</SHORT-NAME>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbPortPinChs</DEFINITION-REF>
+                  <SUB-CONTAINERS>
+                    <ECUC-CONTAINER-VALUE UUID="e6d0af03-4028-48a9-9241-8c5f4b048a89">
+                      <SHORT-NAME>IoHwAbPortPinCh_PortPin_FD_CAN_RXD</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                            <SD T="2025-07-09T17:54:43Z" GID="IoHwAbPolarity">HighActive</SD>
+                          </SDG>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2025-07-09T17:54:59Z" GID="IoHwAbHwDioChRef">/Dio/Dio/DioConfig_0/DioPort14/DioChannel_P014_1</SD>
+                            <SD T="2025-07-09T17:55:07Z" GID="IoHwAbHwPortPinRef">/Port/Port/PortConfigSet_0/PortContainer14/PortPin_P014_1_CAN_Rx</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbPortPinChs/IoHwAbPortPinCh</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbPortPinChs/IoHwAbPortPinCh/IoHwAbPolarity</DEFINITION-REF>
+                          <VALUE>HighActive</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                      <REFERENCE-VALUES>
+                        <ECUC-REFERENCE-VALUE>
+                          <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbPortPinChs/IoHwAbPortPinCh/IoHwAbHwDioChRef</DEFINITION-REF>
+                          <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/Dio/Dio/DioConfig_0/DioPort14/DioChannel_P014_1</VALUE-REF>
+                        </ECUC-REFERENCE-VALUE>
+                        <ECUC-REFERENCE-VALUE>
+                          <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbPortPinChs/IoHwAbPortPinCh/IoHwAbHwPortPinRef</DEFINITION-REF>
+                          <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/Port/Port/PortConfigSet_0/PortContainer14/PortPin_P014_1_CAN_RXD</VALUE-REF>
+                        </ECUC-REFERENCE-VALUE>
+                      </REFERENCE-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                  </SUB-CONTAINERS>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="5acee151-5668-480e-b7fd-072e43e75431">
+                  <SHORT-NAME>IoHwAbAdcSetting</SHORT-NAME>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbAdcSetting</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbAdcSetting/IoHwAbAdcReadDirectMaxDelay</DEFINITION-REF>
+                      <VALUE>10000</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <SUB-CONTAINERS>
+                    <ECUC-CONTAINER-VALUE UUID="c8809450-54d2-4784-8e15-db2fa91a22a3">
+                      <SHORT-NAME>IoHwAbAdcGroups</SHORT-NAME>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbAdcSetting/IoHwAbAdcGroups</DEFINITION-REF>
+                      <SUB-CONTAINERS>
+                        <ECUC-CONTAINER-VALUE UUID="94838ee4-e192-462c-8752-9410e5606403">
+                          <SHORT-NAME>IoHwAbAdcGroup_ADC_U0C0</SHORT-NAME>
+                          <ADMIN-DATA>
+                            <SDGS>
+                              <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                                <SD T="2025-04-24T10:34:03Z" GID="IoHwAbHwAdcGroupRef">/Adc/Adc/AdcConfigSet_0/AdcHwUnit_1/AdcGroup_83</SD>
+                              </SDG>
+                            </SDGS>
+                          </ADMIN-DATA>
+                          <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbAdcSetting/IoHwAbAdcGroups/IoHwAbAdcGroup</DEFINITION-REF>
+                          <REFERENCE-VALUES>
+                            <ECUC-REFERENCE-VALUE>
+                              <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbAdcSetting/IoHwAbAdcGroups/IoHwAbAdcGroup/IoHwAbHwAdcGroupRef</DEFINITION-REF>
+                              <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/Adc/Adc/AdcConfigSet_0/AdcHwUnit_1/AdcGroup_U0C0</VALUE-REF>
+                            </ECUC-REFERENCE-VALUE>
+                          </REFERENCE-VALUES>
+                        </ECUC-CONTAINER-VALUE>
+                      </SUB-CONTAINERS>
+                    </ECUC-CONTAINER-VALUE>
+                    <ECUC-CONTAINER-VALUE UUID="09cdbdf8-a5ac-49d5-a4ca-3b859f2ccb60">
+                      <SHORT-NAME>IoHwAbAdcAllGroups</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2025-04-24T11:09:09Z" GID="IoHwAbHwAdcAllGroupRef"/>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbAdcSetting/IoHwAbAdcAllGroups</DEFINITION-REF>
+                    </ECUC-CONTAINER-VALUE>
+                  </SUB-CONTAINERS>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="0245bb5a-5b93-4868-bc7b-971b7e526c81">
+                  <SHORT-NAME>IoHwAbSymbolicNameConfig</SHORT-NAME>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig</DEFINITION-REF>
+                  <SUB-CONTAINERS>
+                    <ECUC-CONTAINER-VALUE UUID="bf557234-62cb-41a3-abd2-c99f8dc668a5">
+                      <SHORT-NAME>AdcGroupType</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2025-04-24T11:03:26Z" GID="IoHwAbTypeSelection">AdcGroupType</SD>
+                            <SD T="2025-04-24T11:03:31Z" GID="IoHwAbTypePrefix">AdcConf</SD>
+                            <SD T="2025-04-24T11:03:35Z" GID="IoHwAbTypeInfix">Definition</SD>
+                            <SD T="2025-04-24T11:03:38Z" GID="IoHwAbTypePostfix">ShortName</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeSelection</DEFINITION-REF>
+                          <VALUE>AdcGroupType</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePrefix</DEFINITION-REF>
+                          <VALUE>AdcConf</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeInfix</DEFINITION-REF>
+                          <VALUE>Definition</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePostfix</DEFINITION-REF>
+                          <VALUE>ShortName</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                    <ECUC-CONTAINER-VALUE UUID="b99c1273-4130-4219-822b-3e2882248135">
+                      <SHORT-NAME>DioChannelType</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2025-04-24T11:03:53Z" GID="IoHwAbTypeSelection">DioChannelType</SD>
+                            <SD T="2025-04-24T11:03:57Z" GID="IoHwAbTypePrefix">DioConf</SD>
+                            <SD T="2025-04-24T11:04:00Z" GID="IoHwAbTypeInfix">Definition</SD>
+                            <SD T="2025-04-24T11:04:03Z" GID="IoHwAbTypePostfix">ShortName</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeSelection</DEFINITION-REF>
+                          <VALUE>DioChannelType</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePrefix</DEFINITION-REF>
+                          <VALUE>DioConf</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeInfix</DEFINITION-REF>
+                          <VALUE>Definition</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePostfix</DEFINITION-REF>
+                          <VALUE>ShortName</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                    <ECUC-CONTAINER-VALUE UUID="f181116e-18d7-4b88-be49-4c46b1bbc96a">
+                      <SHORT-NAME>GptChannelType</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2025-04-24T11:04:15Z" GID="IoHwAbTypeSelection">GptChannelType</SD>
+                            <SD T="2025-04-24T11:04:19Z" GID="IoHwAbTypePrefix">GptConf</SD>
+                            <SD T="2025-04-24T11:04:23Z" GID="IoHwAbTypeInfix">Definition</SD>
+                            <SD T="2025-04-24T11:04:27Z" GID="IoHwAbTypePostfix">ShortName</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeSelection</DEFINITION-REF>
+                          <VALUE>GptChannelType</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePrefix</DEFINITION-REF>
+                          <VALUE>GptConf</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeInfix</DEFINITION-REF>
+                          <VALUE>Definition</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePostfix</DEFINITION-REF>
+                          <VALUE>ShortName</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                    <ECUC-CONTAINER-VALUE UUID="947f56f0-5f0e-4da8-ba53-573b9d7c37ea">
+                      <SHORT-NAME>IcuChannelType</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2025-04-24T11:04:51Z" GID="IoHwAbTypeSelection">IcuChannelType</SD>
+                            <SD T="2025-04-24T11:04:54Z" GID="IoHwAbTypePrefix">IcuConf</SD>
+                            <SD T="2025-04-24T11:04:56Z" GID="IoHwAbTypeInfix">Definition</SD>
+                            <SD T="2025-04-24T11:04:57Z" GID="IoHwAbTypePostfix">ShortName</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeSelection</DEFINITION-REF>
+                          <VALUE>IcuChannelType</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePrefix</DEFINITION-REF>
+                          <VALUE>IcuConf</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeInfix</DEFINITION-REF>
+                          <VALUE>Definition</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePostfix</DEFINITION-REF>
+                          <VALUE>ShortName</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                    <ECUC-CONTAINER-VALUE UUID="84bdc185-ca24-42ea-94d8-af32f4647b5f">
+                      <SHORT-NAME>PortPinType</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2025-04-24T11:05:11Z" GID="IoHwAbTypeSelection">PortPinType</SD>
+                            <SD T="2025-04-24T11:05:15Z" GID="IoHwAbTypePrefix">PortConf</SD>
+                            <SD T="2025-04-24T11:05:20Z" GID="IoHwAbTypeInfix">Definition</SD>
+                            <SD T="2025-04-24T11:05:23Z" GID="IoHwAbTypePostfix">ShortName</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeSelection</DEFINITION-REF>
+                          <VALUE>PortPinType</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePrefix</DEFINITION-REF>
+                          <VALUE>PortConf</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeInfix</DEFINITION-REF>
+                          <VALUE>Definition</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePostfix</DEFINITION-REF>
+                          <VALUE>ShortName</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                    <ECUC-CONTAINER-VALUE UUID="9c6cb17c-9729-40ae-addd-c09b70ec9548">
+                      <SHORT-NAME>PwmChannelType</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2025-04-24T11:05:34Z" GID="IoHwAbTypeSelection">PwmChannelType</SD>
+                            <SD T="2025-04-24T11:05:38Z" GID="IoHwAbTypePrefix">PwmConf</SD>
+                            <SD T="2025-04-24T11:05:40Z" GID="IoHwAbTypeInfix">Definition</SD>
+                            <SD T="2025-04-24T11:05:42Z" GID="IoHwAbTypePostfix">ShortName</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeSelection</DEFINITION-REF>
+                          <VALUE>PwmChannelType</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePrefix</DEFINITION-REF>
+                          <VALUE>PwmConf</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypeInfix</DEFINITION-REF>
+                          <VALUE>Definition</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbGeneral/IoHwAbSymbolicNameConfig/IoHwAbTypeConfig/IoHwAbTypePostfix</DEFINITION-REF>
+                          <VALUE>ShortName</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                  </SUB-CONTAINERS>
+                </ECUC-CONTAINER-VALUE>
+              </SUB-CONTAINERS>
+            </ECUC-CONTAINER-VALUE>
+            <ECUC-CONTAINER-VALUE UUID="d4f4cf83-4824-424e-8575-569fb7376b04">
+              <SHORT-NAME>IoHwAbConfig</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                    <SD T="2025-09-26T16:53:12Z" GID="IoHwAbUseIcu">0</SD>
+                    <SD T="2019-12-18T14:31:55Z" GID="IoHwAbUseIOManager">1</SD>
+                    <SD T="2025-07-09T17:31:05Z" GID="IoHwAbUseAnalogInputDirect">1</SD>
+                    <SD T="2025-07-09T17:54:13Z" GID="IoHwAbUseDigitalDirect">1</SD>
+                    <SD T="2025-09-26T16:52:32Z" GID="IoHwAbUsePwm">0</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbConfig</DEFINITION-REF>
+              <PARAMETER-VALUES>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbUseDigitalDirect</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbUseGpt</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbUseOcu</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbUseIOManager</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbUsePwm</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbUseIcu</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbUseAnalogInputDirect</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+              </PARAMETER-VALUES>
+              <SUB-CONTAINERS>
+                <ECUC-CONTAINER-VALUE UUID="2d7b5810-f751-44da-b977-583228d6fe11">
+                  <SHORT-NAME>IoHwAbDemEventParameterRefs</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2023-05-22T19:08:35Z" GID="IOHWAB_E_WRONG_STATE">/AUTRON/Dem/DemConfigSet/IOHWAB_E_WRONG_STATE</SD>
+                        <SD T="2023-05-22T19:08:44Z" GID="IOHWAB_E_WRONG_SETTING">/AUTRON/Dem/DemConfigSet/IOHWAB_E_WRONG_SETTING</SD>
+                        <SD T="2023-05-22T19:08:52Z" GID="IOHWAB_E_WRONG_PARAM">/AUTRON/Dem/DemConfigSet/IOHWAB_E_WRONG_PARAM</SD>
+                        <SD T="2023-05-22T19:09:02Z" GID="IOHWAB_E_SETUP_FAIL">/AUTRON/Dem/DemConfigSet/IOHWAB_E_SETUP_FAIL</SD>
+                        <SD T="2023-05-22T19:09:09Z" GID="IOHWAB_E_PROC_FAIL">/AUTRON/Dem/DemConfigSet/IOHWAB_E_PROC_FAIL</SD>
+                        <SD T="2023-05-22T19:09:14Z" GID="IOHWAB_E_BUSY">/AUTRON/Dem/DemConfigSet/IOHWAB_E_BUSY</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbDemEventParameterRefs</DEFINITION-REF>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-SYMBOLIC-NAME-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbDemEventParameterRefs/IOHWAB_E_WRONG_STATE</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Dem/DemConfigSet/IOHWAB_E_WRONG_STATE</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-SYMBOLIC-NAME-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbDemEventParameterRefs/IOHWAB_E_WRONG_SETTING</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Dem/DemConfigSet/IOHWAB_E_WRONG_SETTING</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-SYMBOLIC-NAME-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbDemEventParameterRefs/IOHWAB_E_WRONG_PARAM</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Dem/DemConfigSet/IOHWAB_E_WRONG_PARAM</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-SYMBOLIC-NAME-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbDemEventParameterRefs/IOHWAB_E_SETUP_FAIL</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Dem/DemConfigSet/IOHWAB_E_SETUP_FAIL</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-SYMBOLIC-NAME-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbDemEventParameterRefs/IOHWAB_E_PROC_FAIL</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Dem/DemConfigSet/IOHWAB_E_PROC_FAIL</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-SYMBOLIC-NAME-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbDemEventParameterRefs/IOHWAB_E_BUSY</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Dem/DemConfigSet/IOHWAB_E_BUSY</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="ccde8639-6e6a-4539-9924-ca73a63273c3">
+                  <SHORT-NAME>IoHwAbGpt</SHORT-NAME>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbGpt</DEFINITION-REF>
+                  <SUB-CONTAINERS>
+                    <ECUC-CONTAINER-VALUE UUID="4ca8d470-169d-4092-9db0-935fcb0a91a1">
+                      <SHORT-NAME>IoHwAbGptLogical_Test</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2023-10-12T09:44:18Z" GID="IoHwAbHwGptChRef">/Gpt/Gpt/GptChannelConfigSet_0/GptChannelConfiguration_0</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbGpt/IoHwAbGptLogical</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbGpt/IoHwAbGptLogical/IoHwAbGptCallbackViaRte</DEFINITION-REF>
+                          <VALUE>0</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                      <REFERENCE-VALUES>
+                        <ECUC-REFERENCE-VALUE>
+                          <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbGpt/IoHwAbGptLogical/IoHwAbHwGptChRef</DEFINITION-REF>
+                          <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/Gpt/Gpt/GptChannelConfigSet_0/GptChannelConfiguration_Test</VALUE-REF>
+                        </ECUC-REFERENCE-VALUE>
+                      </REFERENCE-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                  </SUB-CONTAINERS>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="3a62bf13-7dd3-4bfa-9490-45e31abd0ce5">
+                  <SHORT-NAME>IoHwAbIOManager</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2019-12-18T13:45:22Z" GID="IoHwAbUseLowPowerFlag">1</SD>
+                        <SD T="2019-12-18T13:45:22Z" GID="IoHwAbUsePmModule">1</SD>
+                        <SD T="2019-12-18T13:45:22Z" GID="IoHwAbUseAnalogInput">0</SD>
+                        <SD T="2019-12-18T13:45:22Z" GID="IoHwAbUseDigitalInput">0</SD>
+                        <SD T="2019-12-18T13:45:22Z" GID="IoHwAbUseDigitalOutput">0</SD>
+                        <SD T="2019-12-18T13:45:22Z" GID="IoHwAbUseInputSupplySwitch">0</SD>
+                        <SD T="2019-12-18T13:45:22Z" GID="IoHwAbUseVoltageMonitoring">0</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2019-12-18T13:45:26Z" GID="IoHwAbUsePmModule">0</SD>
+                        <SD T="2025-04-24T10:23:27Z" GID="IoHwAbUseAnalogInput">0</SD>
+                        <SD T="2025-04-24T10:23:28Z" GID="IoHwAbUseDigitalInput">0</SD>
+                        <SD T="2025-04-24T10:23:28Z" GID="IoHwAbUseDigitalOutput">0</SD>
+                        <SD T="2025-04-24T10:23:30Z" GID="IoHwAbUseInputSupplySwitch">0</SD>
+                        <SD T="2025-09-18T15:23:40Z" GID="IoHwAbUseVoltageMonitoring">0</SD>
+                        <SD T="2019-12-18T13:45:37Z" GID="IoHwAbTaskFG1Ref">/AUTOSAR/Os/OsTask_BSW_FG1_IOManager</SD>
+                        <SD T="2019-12-18T13:45:42Z" GID="IoHwAbTaskFG2Ref">/AUTOSAR/Os/OsTask_BSW_FG2_IOManager</SD>
+                        <SD T="2019-12-18T15:04:58Z" GID="IoHwAbMultipleActivationDelay">200</SD>
+                        <SD T="2020-05-12T15:18:12Z" GID="IoHwAbUseLowPowerFlag">0</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager/IoHwAbUseLowPowerFlag</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager/IoHwAbUseAnalogInput</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager/IoHwAbUseDigitalInput</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager/IoHwAbUseDigitalOutput</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager/IoHwAbUseInputSupplySwitch</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager/IoHwAbUseVoltageMonitoring</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager/IoHwAbMultipleActivationDelay</DEFINITION-REF>
+                      <VALUE>200</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager/IoHwAbTaskFG1Ref</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTOSAR/Os/OsTask_BSW_FG1_IOManager</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager/IoHwAbTaskFG2Ref</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTOSAR/Os/OsTask_BSW_FG2_IOManager</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                  <SUB-CONTAINERS>
+                    <ECUC-CONTAINER-VALUE UUID="f2329459-73fb-470c-95ba-3e95a2a1d512">
+                      <SHORT-NAME>IoHwAbIOMTimer</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2019-12-18T14:56:07Z" GID="IoHwAbGptChRef">/Gpt/Gpt/GptChannelConfigSet_0/GptChannelConfiguration_GptTest</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager/IoHwAbIOMTimer</DEFINITION-REF>
+                      <REFERENCE-VALUES>
+                        <ECUC-REFERENCE-VALUE>
+                          <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbIOManager/IoHwAbIOMTimer/IoHwAbGptChRef</DEFINITION-REF>
+                          <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/Gpt/Gpt/GptChannelConfigSet_0/GptChannelConfiguration_IOManager</VALUE-REF>
+                        </ECUC-REFERENCE-VALUE>
+                      </REFERENCE-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                  </SUB-CONTAINERS>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="76708644-869d-4a7e-9f0f-552a8f59e2fe">
+                  <SHORT-NAME>IoHwAbAnalogInputDirect</SHORT-NAME>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbAnalogInputDirect</DEFINITION-REF>
+                  <SUB-CONTAINERS>
+                    <ECUC-CONTAINER-VALUE UUID="15704402-84db-43aa-90d7-133a10d4d36a">
+                      <SHORT-NAME>IoHwAbAnalogInputDirectLogical_BatteryVoltage</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2025-07-09T17:31:37Z" GID="IoHwAbAdcGroupRef">/AUTOSAR/IoHwAb/IoHwAbGeneral/IoHwAbAdcSetting/IoHwAbAdcGroups/IoHwAbAdcGroup_ADC_Sample</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbAnalogInputDirect/IoHwAbAnalogInputDirectLogical</DEFINITION-REF>
+                      <REFERENCE-VALUES>
+                        <ECUC-REFERENCE-VALUE>
+                          <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbAnalogInputDirect/IoHwAbAnalogInputDirectLogical/IoHwAbAdcGroupRef</DEFINITION-REF>
+                          <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTOSAR/IoHwAb/IoHwAbGeneral/IoHwAbAdcSetting/IoHwAbAdcGroups/IoHwAbAdcGroup_ADC_U0C0</VALUE-REF>
+                        </ECUC-REFERENCE-VALUE>
+                      </REFERENCE-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                  </SUB-CONTAINERS>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="5a2e0851-12d1-4d36-9b4e-ec869c11dbc1">
+                  <SHORT-NAME>IoHwAbDigitalDirect</SHORT-NAME>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbDigitalDirect</DEFINITION-REF>
+                  <SUB-CONTAINERS>
+                    <ECUC-CONTAINER-VALUE UUID="f62366ef-2edb-427a-9d03-4212dd805a22">
+                      <SHORT-NAME>IoHwAbDigitalDirectLogical_FD_CAN_1_RX</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2025-07-09T17:55:59Z" GID="IoHwAbPortPinChRef">/AUTOSAR/IoHwAb/IoHwAbGeneral/IoHwAbPortPinChs/IoHwAbPortPinCh_PortPin_P014_1</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbDigitalDirect/IoHwAbDigitalDirectLogical</DEFINITION-REF>
+                      <REFERENCE-VALUES>
+                        <ECUC-REFERENCE-VALUE>
+                          <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/IoHwAb/IoHwAbConfig/IoHwAbDigitalDirect/IoHwAbDigitalDirectLogical/IoHwAbPortPinChRef</DEFINITION-REF>
+                          <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTOSAR/IoHwAb/IoHwAbGeneral/IoHwAbPortPinChs/IoHwAbPortPinCh_PortPin_FD_CAN_RXD</VALUE-REF>
+                        </ECUC-REFERENCE-VALUE>
+                      </REFERENCE-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                  </SUB-CONTAINERS>
+                </ECUC-CONTAINER-VALUE>
+              </SUB-CONTAINERS>
+            </ECUC-CONTAINER-VALUE>
+          </CONTAINERS>
+        </ECUC-MODULE-CONFIGURATION-VALUES>
+      </ELEMENTS>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>
+

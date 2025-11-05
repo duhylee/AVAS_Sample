@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00047.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>Bsw_IoHwAb</SHORT-NAME>
+      <ELEMENTS>
+        <BSW-IMPLEMENTATION>
+          <SHORT-NAME>BswImplementation_IoHwAb</SHORT-NAME>
+          <SW-VERSION>2.0.0</SW-VERSION>
+          <SWC-BSW-MAPPING-REF DEST="SWC-BSW-MAPPING">/Bsw_IoHwAb/SwcBswMapping_IoHwAb</SWC-BSW-MAPPING-REF>
+          <VENDOR-ID>76</VENDOR-ID>
+          <AR-RELEASE-VERSION>4.4.0</AR-RELEASE-VERSION>
+          <BEHAVIOR-REF DEST="BSW-INTERNAL-BEHAVIOR">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb</BEHAVIOR-REF>
+        </BSW-IMPLEMENTATION>
+        <BSW-MODULE-DESCRIPTION>
+          <SHORT-NAME>IoHwAb</SHORT-NAME>
+          <MODULE-ID>254</MODULE-ID>
+          <REQUIRED-MODE-GROUPS>
+            <MODE-DECLARATION-GROUP-PROTOTYPE>
+              <SHORT-NAME>IoHwAb_EM_R</SHORT-NAME>
+              <TYPE-TREF DEST="MODE-DECLARATION-GROUP">/EcuM/ModeDeclarationGroups/EcuMode</TYPE-TREF>
+            </MODE-DECLARATION-GROUP-PROTOTYPE>
+          </REQUIRED-MODE-GROUPS>
+          <INTERNAL-BEHAVIORS>
+            <BSW-INTERNAL-BEHAVIOR>
+              <SHORT-NAME>BswInternalBehavior_IoHwAb</SHORT-NAME>
+              <DATA-TYPE-MAPPING-REFS>
+                <DATA-TYPE-MAPPING-REF DEST="DATA-TYPE-MAPPING-SET">/EcuM/DataTypeMappingSets/EcuModeMap</DATA-TYPE-MAPPING-REF>
+              </DATA-TYPE-MAPPING-REFS>
+              <EXCLUSIVE-AREAS>
+                <EXCLUSIVE-AREA>
+                  <SHORT-NAME>IoHwAbProtection</SHORT-NAME>
+                </EXCLUSIVE-AREA>
+              </EXCLUSIVE-AREAS>
+              <ENTITYS>
+                <BSW-SCHEDULABLE-ENTITY>
+                  <SHORT-NAME>BswSE_IoHwAb_IOM_10ms</SHORT-NAME>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <ACCESSED-MODE-GROUPS>
+                    <MODE-DECLARATION-GROUP-PROTOTYPE-REF-CONDITIONAL>
+                      <MODE-DECLARATION-GROUP-PROTOTYPE-REF DEST="MODE-DECLARATION-GROUP-PROTOTYPE">/Bsw_IoHwAb/IoHwAb/IoHwAb_EM_R</MODE-DECLARATION-GROUP-PROTOTYPE-REF>
+                    </MODE-DECLARATION-GROUP-PROTOTYPE-REF-CONDITIONAL>
+                  </ACCESSED-MODE-GROUPS>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_IoHwAb/IoHwAb_IOM_10ms</IMPLEMENTED-ENTRY-REF>
+                </BSW-SCHEDULABLE-ENTITY>
+                <BSW-SCHEDULABLE-ENTITY>
+                  <SHORT-NAME>BswSE_IoHwAb_IOM_5ms</SHORT-NAME>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <ACCESSED-MODE-GROUPS>
+                    <MODE-DECLARATION-GROUP-PROTOTYPE-REF-CONDITIONAL>
+                      <MODE-DECLARATION-GROUP-PROTOTYPE-REF DEST="MODE-DECLARATION-GROUP-PROTOTYPE">/Bsw_IoHwAb/IoHwAb/IoHwAb_EM_R</MODE-DECLARATION-GROUP-PROTOTYPE-REF>
+                    </MODE-DECLARATION-GROUP-PROTOTYPE-REF-CONDITIONAL>
+                  </ACCESSED-MODE-GROUPS>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_IoHwAb/IoHwAb_IOM_5ms</IMPLEMENTED-ENTRY-REF>
+                </BSW-SCHEDULABLE-ENTITY>
+                <BSW-CALLED-ENTITY UUID="1f9ff395-1dcc-4e99-a431-b2ffbb50a220">
+                  <SHORT-NAME>IoHwAb_AnaInDirReadDirect</SHORT-NAME>
+                  <CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                    <CAN-ENTER-EXCLUSIVE-AREA-REF DEST="EXCLUSIVE-AREA">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAbProtection</CAN-ENTER-EXCLUSIVE-AREA-REF>
+                  </CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_IoHwAb/IoHwAb_AnaInDirReadDirect</IMPLEMENTED-ENTRY-REF>
+                </BSW-CALLED-ENTITY>
+                <BSW-CALLED-ENTITY UUID="e321e791-29db-4143-bf30-181a18c6f97b">
+                  <SHORT-NAME>IoHwAb_DigDirIsInput</SHORT-NAME>
+                  <CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                    <CAN-ENTER-EXCLUSIVE-AREA-REF DEST="EXCLUSIVE-AREA">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAbProtection</CAN-ENTER-EXCLUSIVE-AREA-REF>
+                  </CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_IoHwAb/IoHwAb_DigDirIsInput</IMPLEMENTED-ENTRY-REF>
+                </BSW-CALLED-ENTITY>
+                <BSW-CALLED-ENTITY UUID="8415d174-9e5a-44a1-abf8-56045e21dcfe">
+                  <SHORT-NAME>IoHwAb_DigDirIsOutput</SHORT-NAME>
+                  <CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                    <CAN-ENTER-EXCLUSIVE-AREA-REF DEST="EXCLUSIVE-AREA">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAbProtection</CAN-ENTER-EXCLUSIVE-AREA-REF>
+                  </CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_IoHwAb/IoHwAb_DigDirIsOutput</IMPLEMENTED-ENTRY-REF>
+                </BSW-CALLED-ENTITY>
+                <BSW-CALLED-ENTITY UUID="8b9ad6c0-6380-40dc-a088-271a9862c14a">
+                  <SHORT-NAME>IoHwAb_DigDirReadDirect</SHORT-NAME>
+                  <CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                    <CAN-ENTER-EXCLUSIVE-AREA-REF DEST="EXCLUSIVE-AREA">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAbProtection</CAN-ENTER-EXCLUSIVE-AREA-REF>
+                  </CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_IoHwAb/IoHwAb_DigDirReadDirect</IMPLEMENTED-ENTRY-REF>
+                </BSW-CALLED-ENTITY>
+                <BSW-CALLED-ENTITY UUID="00f5db61-fd98-47b7-ba1b-279423674f11">
+                  <SHORT-NAME>IoHwAb_DigDirSetToInput</SHORT-NAME>
+                  <CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                    <CAN-ENTER-EXCLUSIVE-AREA-REF DEST="EXCLUSIVE-AREA">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAbProtection</CAN-ENTER-EXCLUSIVE-AREA-REF>
+                  </CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_IoHwAb/IoHwAb_DigDirSetToInput</IMPLEMENTED-ENTRY-REF>
+                </BSW-CALLED-ENTITY>
+                <BSW-CALLED-ENTITY UUID="25a0ca0f-83b0-4a75-b663-4bd56bc01a86">
+                  <SHORT-NAME>IoHwAb_DigDirSetToOutput</SHORT-NAME>
+                  <CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                    <CAN-ENTER-EXCLUSIVE-AREA-REF DEST="EXCLUSIVE-AREA">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAbProtection</CAN-ENTER-EXCLUSIVE-AREA-REF>
+                  </CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_IoHwAb/IoHwAb_DigDirSetToOutput</IMPLEMENTED-ENTRY-REF>
+                </BSW-CALLED-ENTITY>
+                <BSW-CALLED-ENTITY UUID="ca5db715-8bbd-48a4-9d69-fa63fcb0a9d9">
+                  <SHORT-NAME>IoHwAb_DigDirWriteDirect</SHORT-NAME>
+                  <CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                    <CAN-ENTER-EXCLUSIVE-AREA-REF DEST="EXCLUSIVE-AREA">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAbProtection</CAN-ENTER-EXCLUSIVE-AREA-REF>
+                  </CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_IoHwAb/IoHwAb_DigDirWriteDirect</IMPLEMENTED-ENTRY-REF>
+                </BSW-CALLED-ENTITY>
+                <BSW-CALLED-ENTITY UUID="80cb7590-4c58-4cd6-b2eb-151536399fdb">
+                  <SHORT-NAME>IoHwAb_GptStartTimer</SHORT-NAME>
+                  <CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                    <CAN-ENTER-EXCLUSIVE-AREA-REF DEST="EXCLUSIVE-AREA">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAbProtection</CAN-ENTER-EXCLUSIVE-AREA-REF>
+                  </CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_IoHwAb/IoHwAb_GptStartTimer</IMPLEMENTED-ENTRY-REF>
+                </BSW-CALLED-ENTITY>
+                <BSW-CALLED-ENTITY UUID="4fd3616f-df73-4f89-b420-554f816d40a9">
+                  <SHORT-NAME>IoHwAb_GptStopTimer</SHORT-NAME>
+                  <CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                    <CAN-ENTER-EXCLUSIVE-AREA-REF DEST="EXCLUSIVE-AREA">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAbProtection</CAN-ENTER-EXCLUSIVE-AREA-REF>
+                  </CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                  <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                  <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/Bsw_IoHwAb/IoHwAb_GptStopTimer</IMPLEMENTED-ENTRY-REF>
+                </BSW-CALLED-ENTITY>
+              </ENTITYS>
+              <EVENTS>
+                <BSW-TIMING-EVENT>
+                  <SHORT-NAME>BswTE_IoHwAb_IOM_10ms</SHORT-NAME>
+                  <CONTEXT-LIMITATION-REFS>
+                    <CONTEXT-LIMITATION-REF DEST="BSW-DISTINGUISHED-PARTITION">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/BswDistinguishedPartition_IoHwAb</CONTEXT-LIMITATION-REF>
+                  </CONTEXT-LIMITATION-REFS>
+                  <DISABLED-IN-MODE-IREFS>
+                    <DISABLED-IN-MODE-IREF>
+                      <CONTEXT-MODE-DECLARATION-GROUP-REF DEST="MODE-DECLARATION-GROUP-PROTOTYPE">/Bsw_IoHwAb/IoHwAb/IoHwAb_EM_R</CONTEXT-MODE-DECLARATION-GROUP-REF>
+                      <TARGET-MODE-REF DEST="MODE-DECLARATION">/EcuM/ModeDeclarationGroups/EcuMode/ECUM_STATE_STARTUP_ONE</TARGET-MODE-REF>
+                    </DISABLED-IN-MODE-IREF>
+                    <DISABLED-IN-MODE-IREF>
+                      <CONTEXT-MODE-DECLARATION-GROUP-REF DEST="MODE-DECLARATION-GROUP-PROTOTYPE">/Bsw_IoHwAb/IoHwAb/IoHwAb_EM_R</CONTEXT-MODE-DECLARATION-GROUP-REF>
+                      <TARGET-MODE-REF DEST="MODE-DECLARATION">/EcuM/ModeDeclarationGroups/EcuMode/ECUM_STATE_STARTUP_TWO</TARGET-MODE-REF>
+                    </DISABLED-IN-MODE-IREF>
+                  </DISABLED-IN-MODE-IREFS>
+                  <STARTS-ON-EVENT-REF DEST="BSW-SCHEDULABLE-ENTITY">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/BswSE_IoHwAb_IOM_10ms</STARTS-ON-EVENT-REF>
+                  <PERIOD>0.01</PERIOD>
+                </BSW-TIMING-EVENT>
+                <BSW-TIMING-EVENT>
+                  <SHORT-NAME>BswTE_IoHwAb_IOM_5ms</SHORT-NAME>
+                  <CONTEXT-LIMITATION-REFS>
+                    <CONTEXT-LIMITATION-REF DEST="BSW-DISTINGUISHED-PARTITION">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/BswDistinguishedPartition_IoHwAb</CONTEXT-LIMITATION-REF>
+                  </CONTEXT-LIMITATION-REFS>
+                  <STARTS-ON-EVENT-REF DEST="BSW-SCHEDULABLE-ENTITY">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/BswSE_IoHwAb_IOM_5ms</STARTS-ON-EVENT-REF>
+                  <PERIOD>0.005</PERIOD>
+                </BSW-TIMING-EVENT>
+              </EVENTS>
+              <DISTINGUISHED-PARTITIONS>
+                <BSW-DISTINGUISHED-PARTITION>
+                  <SHORT-NAME>BswDistinguishedPartition_IoHwAb</SHORT-NAME>
+                </BSW-DISTINGUISHED-PARTITION>
+              </DISTINGUISHED-PARTITIONS>
+            </BSW-INTERNAL-BEHAVIOR>
+          </INTERNAL-BEHAVIORS>
+        </BSW-MODULE-DESCRIPTION>
+        <BSW-MODULE-ENTRY UUID="512b0cfb-b2c7-4862-9916-94fde5cc3aab">
+          <SHORT-NAME>IoHwAb_AnaInDirReadDirect</SHORT-NAME>
+          <SERVICE-ID>0</SERVICE-ID>
+          <IS-REENTRANT>false</IS-REENTRANT>
+          <IS-SYNCHRONOUS>true</IS-SYNCHRONOUS>
+          <CALL-TYPE>REGULAR</CALL-TYPE>
+          <EXECUTION-CONTEXT>UNSPECIFIED</EXECUTION-CONTEXT>
+          <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+          <ARGUMENTS>
+            <SW-SERVICE-ARG UUID="a12e6a29-c12f-48dd-8822-992d0ba614cd">
+              <SHORT-NAME>ChIdx</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+            <SW-SERVICE-ARG UUID="ef1f521d-2967-4a0c-98c3-d015a951fce1">
+              <SHORT-NAME>Value</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+            </SW-SERVICE-ARG>
+            <SW-SERVICE-ARG UUID="d5105995-d5a8-439a-8cad-f55d927bd01c">
+              <SHORT-NAME>AnaInDirLength</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+          </ARGUMENTS>
+        </BSW-MODULE-ENTRY>
+        <BSW-MODULE-ENTRY UUID="d45c54e6-9477-466e-b837-e17977e1a9eb">
+          <SHORT-NAME>IoHwAb_DigDirIsInput</SHORT-NAME>
+          <SERVICE-ID>6</SERVICE-ID>
+          <IS-REENTRANT>true</IS-REENTRANT>
+          <IS-SYNCHRONOUS>true</IS-SYNCHRONOUS>
+          <CALL-TYPE>REGULAR</CALL-TYPE>
+          <EXECUTION-CONTEXT>UNSPECIFIED</EXECUTION-CONTEXT>
+          <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+          <ARGUMENTS>
+            <SW-SERVICE-ARG UUID="a34177a5-96db-4d65-9b68-a5bd4a7c3ae2">
+              <SHORT-NAME>ChIdx</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+            <SW-SERVICE-ARG UUID="1e2828d4-e9b9-4793-8c07-cdea84b974ab">
+              <SHORT-NAME>blResult</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+            </SW-SERVICE-ARG>
+          </ARGUMENTS>
+        </BSW-MODULE-ENTRY>
+        <BSW-MODULE-ENTRY UUID="bb379474-6352-49ad-aaa4-c68a54422f70">
+          <SHORT-NAME>IoHwAb_DigDirIsOutput</SHORT-NAME>
+          <SERVICE-ID>5</SERVICE-ID>
+          <IS-REENTRANT>true</IS-REENTRANT>
+          <IS-SYNCHRONOUS>true</IS-SYNCHRONOUS>
+          <CALL-TYPE>REGULAR</CALL-TYPE>
+          <EXECUTION-CONTEXT>UNSPECIFIED</EXECUTION-CONTEXT>
+          <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+          <ARGUMENTS>
+            <SW-SERVICE-ARG UUID="1fc49828-654c-41a3-beff-91a71b9f6218">
+              <SHORT-NAME>ChIdx</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+            <SW-SERVICE-ARG UUID="43752c86-b2a3-4f82-a79e-5010381362ac">
+              <SHORT-NAME>blResult</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+            </SW-SERVICE-ARG>
+          </ARGUMENTS>
+        </BSW-MODULE-ENTRY>
+        <BSW-MODULE-ENTRY UUID="2e506bcb-0373-46af-b3f9-0a398e0b9f11">
+          <SHORT-NAME>IoHwAb_DigDirReadDirect</SHORT-NAME>
+          <SERVICE-ID>3</SERVICE-ID>
+          <IS-REENTRANT>true</IS-REENTRANT>
+          <IS-SYNCHRONOUS>true</IS-SYNCHRONOUS>
+          <CALL-TYPE>REGULAR</CALL-TYPE>
+          <EXECUTION-CONTEXT>UNSPECIFIED</EXECUTION-CONTEXT>
+          <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+          <ARGUMENTS>
+            <SW-SERVICE-ARG UUID="baceaa25-0800-4a3b-8676-d5b394d0f4d1">
+              <SHORT-NAME>ChIdx</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+            <SW-SERVICE-ARG UUID="b8b5bf19-9901-4224-9fd5-9ea0f3acbc14">
+              <SHORT-NAME>Level</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+            </SW-SERVICE-ARG>
+          </ARGUMENTS>
+        </BSW-MODULE-ENTRY>
+        <BSW-MODULE-ENTRY UUID="aa5a3b2e-a5fb-4688-a091-1960018e2bcd">
+          <SHORT-NAME>IoHwAb_DigDirSetToInput</SHORT-NAME>
+          <SERVICE-ID>1</SERVICE-ID>
+          <IS-REENTRANT>true</IS-REENTRANT>
+          <IS-SYNCHRONOUS>true</IS-SYNCHRONOUS>
+          <CALL-TYPE>REGULAR</CALL-TYPE>
+          <EXECUTION-CONTEXT>UNSPECIFIED</EXECUTION-CONTEXT>
+          <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+          <ARGUMENTS>
+            <SW-SERVICE-ARG UUID="843027f0-f6f0-4aba-83fb-57f198af9d72">
+              <SHORT-NAME>ChIdx</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+          </ARGUMENTS>
+        </BSW-MODULE-ENTRY>
+        <BSW-MODULE-ENTRY UUID="2e44d10f-1fc7-4e48-b6db-ad8ee27dab19">
+          <SHORT-NAME>IoHwAb_DigDirSetToOutput</SHORT-NAME>
+          <SERVICE-ID>2</SERVICE-ID>
+          <IS-REENTRANT>true</IS-REENTRANT>
+          <IS-SYNCHRONOUS>true</IS-SYNCHRONOUS>
+          <CALL-TYPE>REGULAR</CALL-TYPE>
+          <EXECUTION-CONTEXT>UNSPECIFIED</EXECUTION-CONTEXT>
+          <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+          <ARGUMENTS>
+            <SW-SERVICE-ARG UUID="510a2963-c306-415a-b409-5dccba904504">
+              <SHORT-NAME>ChIdx</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+          </ARGUMENTS>
+        </BSW-MODULE-ENTRY>
+        <BSW-MODULE-ENTRY UUID="35a65377-4cc8-4105-a0c4-0f3dd8098f33">
+          <SHORT-NAME>IoHwAb_DigDirWriteDirect</SHORT-NAME>
+          <SERVICE-ID>4</SERVICE-ID>
+          <IS-REENTRANT>true</IS-REENTRANT>
+          <IS-SYNCHRONOUS>true</IS-SYNCHRONOUS>
+          <CALL-TYPE>REGULAR</CALL-TYPE>
+          <EXECUTION-CONTEXT>UNSPECIFIED</EXECUTION-CONTEXT>
+          <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+          <ARGUMENTS>
+            <SW-SERVICE-ARG UUID="51cd534e-dd59-487e-8ba8-d44d3e9b509f">
+              <SHORT-NAME>ChIdx</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+            <SW-SERVICE-ARG UUID="d362f433-e80c-48f9-b5ec-86f4f55000ac">
+              <SHORT-NAME>Level</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+          </ARGUMENTS>
+        </BSW-MODULE-ENTRY>
+        <BSW-MODULE-ENTRY UUID="04f5036e-cd4b-4af6-a59f-0a3ed70e0fb4">
+          <SHORT-NAME>IoHwAb_GptStartTimer</SHORT-NAME>
+          <SERVICE-ID>11</SERVICE-ID>
+          <IS-REENTRANT>true</IS-REENTRANT>
+          <IS-SYNCHRONOUS>true</IS-SYNCHRONOUS>
+          <CALL-TYPE>REGULAR</CALL-TYPE>
+          <EXECUTION-CONTEXT>UNSPECIFIED</EXECUTION-CONTEXT>
+          <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+          <ARGUMENTS>
+            <SW-SERVICE-ARG UUID="a2a44905-8d86-4e8f-be3a-7c23bbf4be12">
+              <SHORT-NAME>ChIdx</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+            <SW-SERVICE-ARG UUID="2e6b307c-e082-4d41-9f05-e18ac01800f5">
+              <SHORT-NAME>Value</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+          </ARGUMENTS>
+        </BSW-MODULE-ENTRY>
+        <BSW-MODULE-ENTRY UUID="489f70a9-0679-4649-8e4a-23e25e6c126a">
+          <SHORT-NAME>IoHwAb_GptStopTimer</SHORT-NAME>
+          <SERVICE-ID>7</SERVICE-ID>
+          <IS-REENTRANT>true</IS-REENTRANT>
+          <IS-SYNCHRONOUS>true</IS-SYNCHRONOUS>
+          <CALL-TYPE>REGULAR</CALL-TYPE>
+          <EXECUTION-CONTEXT>UNSPECIFIED</EXECUTION-CONTEXT>
+          <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+          <ARGUMENTS>
+            <SW-SERVICE-ARG UUID="59ec7a74-fd76-4c2c-a374-c1d8af55c130">
+              <SHORT-NAME>ChIdx</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+            </SW-SERVICE-ARG>
+          </ARGUMENTS>
+        </BSW-MODULE-ENTRY>
+        <BSW-MODULE-ENTRY>
+          <SHORT-NAME>IoHwAb_IOM_10ms</SHORT-NAME>
+          <IS-REENTRANT>false</IS-REENTRANT>
+          <IS-SYNCHRONOUS>false</IS-SYNCHRONOUS>
+          <CALL-TYPE>SCHEDULED</CALL-TYPE>
+          <EXECUTION-CONTEXT>TASK</EXECUTION-CONTEXT>
+          <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+        </BSW-MODULE-ENTRY>
+        <BSW-MODULE-ENTRY>
+          <SHORT-NAME>IoHwAb_IOM_5ms</SHORT-NAME>
+          <IS-REENTRANT>false</IS-REENTRANT>
+          <IS-SYNCHRONOUS>false</IS-SYNCHRONOUS>
+          <CALL-TYPE>SCHEDULED</CALL-TYPE>
+          <EXECUTION-CONTEXT>TASK</EXECUTION-CONTEXT>
+          <SW-SERVICE-IMPL-POLICY>STANDARD</SW-SERVICE-IMPL-POLICY>
+        </BSW-MODULE-ENTRY>
+        <SWC-BSW-MAPPING>
+          <SHORT-NAME>SwcBswMapping_IoHwAb</SHORT-NAME>
+          <BSW-BEHAVIOR-REF DEST="BSW-INTERNAL-BEHAVIOR">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb</BSW-BEHAVIOR-REF>
+          <RUNNABLE-MAPPINGS>
+            <SWC-BSW-RUNNABLE-MAPPING>
+              <BSW-ENTITY-REF DEST="BSW-CALLED-ENTITY">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAb_AnaInDirReadDirect</BSW-ENTITY-REF>
+              <SWC-RUNNABLE-REF DEST="RUNNABLE-ENTITY">/Svc_IoHwAb/EcuAbstractionSwComponentTypes/IoHwAb/IB_IoHwAb/IoHwAb_Re_AnaInDir_ReadDirect</SWC-RUNNABLE-REF>
+            </SWC-BSW-RUNNABLE-MAPPING>
+            <SWC-BSW-RUNNABLE-MAPPING>
+              <BSW-ENTITY-REF DEST="BSW-CALLED-ENTITY">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAb_DigDirSetToInput</BSW-ENTITY-REF>
+              <SWC-RUNNABLE-REF DEST="RUNNABLE-ENTITY">/Svc_IoHwAb/EcuAbstractionSwComponentTypes/IoHwAb/IB_IoHwAb/IoHwAb_Re_DigDir_SetToInput</SWC-RUNNABLE-REF>
+            </SWC-BSW-RUNNABLE-MAPPING>
+            <SWC-BSW-RUNNABLE-MAPPING>
+              <BSW-ENTITY-REF DEST="BSW-CALLED-ENTITY">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAb_DigDirSetToOutput</BSW-ENTITY-REF>
+              <SWC-RUNNABLE-REF DEST="RUNNABLE-ENTITY">/Svc_IoHwAb/EcuAbstractionSwComponentTypes/IoHwAb/IB_IoHwAb/IoHwAb_Re_DigDir_SetToOutput</SWC-RUNNABLE-REF>
+            </SWC-BSW-RUNNABLE-MAPPING>
+            <SWC-BSW-RUNNABLE-MAPPING>
+              <BSW-ENTITY-REF DEST="BSW-CALLED-ENTITY">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAb_DigDirReadDirect</BSW-ENTITY-REF>
+              <SWC-RUNNABLE-REF DEST="RUNNABLE-ENTITY">/Svc_IoHwAb/EcuAbstractionSwComponentTypes/IoHwAb/IB_IoHwAb/IoHwAb_Re_DigDir_ReadDirect</SWC-RUNNABLE-REF>
+            </SWC-BSW-RUNNABLE-MAPPING>
+            <SWC-BSW-RUNNABLE-MAPPING>
+              <BSW-ENTITY-REF DEST="BSW-CALLED-ENTITY">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAb_DigDirWriteDirect</BSW-ENTITY-REF>
+              <SWC-RUNNABLE-REF DEST="RUNNABLE-ENTITY">/Svc_IoHwAb/EcuAbstractionSwComponentTypes/IoHwAb/IB_IoHwAb/IoHwAb_Re_DigDir_WriteDirect</SWC-RUNNABLE-REF>
+            </SWC-BSW-RUNNABLE-MAPPING>
+            <SWC-BSW-RUNNABLE-MAPPING>
+              <BSW-ENTITY-REF DEST="BSW-CALLED-ENTITY">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAb_DigDirIsOutput</BSW-ENTITY-REF>
+              <SWC-RUNNABLE-REF DEST="RUNNABLE-ENTITY">/Svc_IoHwAb/EcuAbstractionSwComponentTypes/IoHwAb/IB_IoHwAb/IoHwAb_Re_DigDir_IsOutput</SWC-RUNNABLE-REF>
+            </SWC-BSW-RUNNABLE-MAPPING>
+            <SWC-BSW-RUNNABLE-MAPPING>
+              <BSW-ENTITY-REF DEST="BSW-CALLED-ENTITY">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAb_DigDirIsInput</BSW-ENTITY-REF>
+              <SWC-RUNNABLE-REF DEST="RUNNABLE-ENTITY">/Svc_IoHwAb/EcuAbstractionSwComponentTypes/IoHwAb/IB_IoHwAb/IoHwAb_Re_DigDir_IsInput</SWC-RUNNABLE-REF>
+            </SWC-BSW-RUNNABLE-MAPPING>
+            <SWC-BSW-RUNNABLE-MAPPING>
+              <BSW-ENTITY-REF DEST="BSW-CALLED-ENTITY">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAb_GptStopTimer</BSW-ENTITY-REF>
+              <SWC-RUNNABLE-REF DEST="RUNNABLE-ENTITY">/Svc_IoHwAb/EcuAbstractionSwComponentTypes/IoHwAb/IB_IoHwAb/IoHwAb_Re_Gpt_StopTimer</SWC-RUNNABLE-REF>
+            </SWC-BSW-RUNNABLE-MAPPING>
+            <SWC-BSW-RUNNABLE-MAPPING>
+              <BSW-ENTITY-REF DEST="BSW-CALLED-ENTITY">/Bsw_IoHwAb/IoHwAb/BswInternalBehavior_IoHwAb/IoHwAb_GptStartTimer</BSW-ENTITY-REF>
+              <SWC-RUNNABLE-REF DEST="RUNNABLE-ENTITY">/Svc_IoHwAb/EcuAbstractionSwComponentTypes/IoHwAb/IB_IoHwAb/IoHwAb_Re_Gpt_StartTimer</SWC-RUNNABLE-REF>
+            </SWC-BSW-RUNNABLE-MAPPING>
+          </RUNNABLE-MAPPINGS>
+          <SWC-BEHAVIOR-REF DEST="SWC-INTERNAL-BEHAVIOR">/Svc_IoHwAb/EcuAbstractionSwComponentTypes/IoHwAb/IB_IoHwAb</SWC-BEHAVIOR-REF>
+        </SWC-BSW-MAPPING>
+      </ELEMENTS>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

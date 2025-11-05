@@ -1,0 +1,138 @@
+2025-10-20 16:26:21,082 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:26:21,086 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [ComXf] Module initialization start
+2025-10-20 16:26:21,095 [INFO] com.autron.odin.generator.core.BswCodeGenModule - BSWMD Template Path: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\ComXf_R44\generator\Bswmdt_ComXf.template
+2025-10-20 16:26:21,095 [INFO] com.autron.odin.generator.core.BswCodeGenModule - SWCD Template Path: >>> Not Configuration!!! <<<
+2025-10-20 16:26:21,099 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 44
+2025-10-20 16:26:21,099 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 
+2025-10-20 16:26:21,099 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is {}
+2025-10-20 16:26:21,099 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,099 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,099 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,102 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,102 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [ComXf] Get Module Bundle
+2025-10-20 16:26:21,102 [INFO] com.autron.odin.generator.core.BswCodeGenModule - >>> Module [ComXf], jar version: [2.0.0.0] found at: 
+[C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\ComXf_R44\generator\com.autron.odin.generator.bsw.comxf_2.0.0.0.jar]
+2025-10-20 16:26:21,102 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,102 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,102 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option GenericValidationPath in YML file. Default value is Build\ruleID.csv
+2025-10-20 16:26:21,102 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [ComXf] Module initialization SUCCESS
+2025-10-20 16:26:43,232 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - ________________________________________________________________________________
+2025-10-20 16:26:43,233 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - [ComXf] Load Input Files start
+2025-10-20 16:26:43,238 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option ComXf in YML file. Default value is {DefaultInputs=[Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]}
+2025-10-20 16:26:43,238 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,238 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,238 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,244 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option ComXf in YML file. Default value is {DefaultInputs=[Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]}
+2025-10-20 16:26:43,245 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,245 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,248 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,258 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option ComXf in YML file. Default value is {DefaultInputs=[Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]}
+2025-10-20 16:26:43,260 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,260 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,263 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Com.arxml, Configuration\Ecu\Ecud_ComXf.arxml, Configuration\System\Bswmd\Bswmd_ComXf.arxml, Configuration\System\Composition\EcuExtract.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\Swcd_App\App_E2EXf.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,267 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total input files: 10
+2025-10-20 16:26:43,267 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Com.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_ComXf.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Bswmd\Bswmd_ComXf.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Composition\EcuExtract.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DBImport\FD_CAN_1.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Swcd_App\App_E2EXf.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Transformer\Transformer.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml
+
+2025-10-20 16:26:43,275 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Bswmd\Bswmd_ComXf.arxml
+2025-10-20 16:26:43,275 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Com.arxml
+2025-10-20 16:26:43,275 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_ComXf.arxml
+2025-10-20 16:26:43,275 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DBImport\FD_CAN_1.arxml
+2025-10-20 16:26:43,275 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Composition\EcuExtract.arxml
+2025-10-20 16:26:43,276 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml
+2025-10-20 16:26:43,276 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Swcd_App\App_E2EXf.arxml
+2025-10-20 16:26:43,279 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Transformer\Transformer.arxml
+2025-10-20 16:26:43,305 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Com_R44\generator\Com_ECU_Configuration_PDF.arxml
+2025-10-20 16:26:43,305 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\ComXf_R44\generator\ComXf_ECU_Configuration_PDF.arxml
+2025-10-20 16:26:43,492 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total Resource Set Size [URI]: 10
+2025-10-20 16:26:43,492 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/Bswmd/Bswmd_ComXf.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_ComXf.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/DataTypes/AUTOSAR_DataTypes.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/Transformer/Transformer.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/ComXf_R44/generator/ComXf_ECU_Configuration_PDF.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/Swcd_App/App_E2EXf.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/Com_R44/generator/Com_ECU_Configuration_PDF.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/Composition/EcuExtract.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_Com.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/DBImport/FD_CAN_1.arxml
+
+2025-10-20 16:26:43,492 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - INF000000: [ComXf] Load Input Files SUCCESS in 260 ms
+2025-10-20 16:26:52,255 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:26:52,255 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [ComXf] Module Generator initialize start
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanSM with version 2.0.0.0
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Det with version 2.0.0.0
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Dcm with version 2.0.1.1
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Fota with version 2.1.2.0
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module IpduM with version 2.0.0.0
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Com with version 2.0.0.0
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanNm with version 2.0.0.0
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanIf with version 2.0.0.0
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module FiM with version 2.0.0.0
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Nm with version 2.0.0.0
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module ComM with version 2.0.1.0
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Dem with version 3.0.1.1
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanTrcv with version 2.0.0.0
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Os with version 2.0.0.1
+2025-10-20 16:26:52,278 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module PduR with version 2.0.0.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module IoHwAb with version 2.0.0.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module KeyM with version 2.0.0.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanCM with version 2.0.0.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Csm with version 2.0.0.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanTp with version 2.0.1.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module WdgIf with version 2.0.0.1
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module NvM with version 2.0.2.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Mem with version 2.0.1.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Crc with version 2.0.0.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module ComXf with version 2.0.0.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CryIf with version 2.0.0.1
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module OsImp with version 1.0.0.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module MemIf with version 2.0.1.0
+2025-10-20 16:26:52,282 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module WdgM with version 2.0.1.1
+2025-10-20 16:26:52,282 [INFO] c.a.o.g.core.module.provider.BswGeneratorRegistry - Get module [ComXf] with version 2.0.0.0
+2025-10-20 16:26:52,295 [INFO] c.autron.odin.generator.core.logging.LogForModule - 
+****************************************************************************************
+*                         HYUNDAI AUTOEVER Corp.                                       *
+*          AUTOSAR ComXf Generation Tool Version 2.0.0.0 [30-Dec-2024]                 *
+*                    AUTOSAR Architecture Version 4.4.0.                               *
+****************************************************************************************
+
+2025-10-20 16:26:52,295 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Executing with FW version: 1.2.6.2
+2025-10-20 16:26:52,295 [INFO] com.autron.odin.generator.core.BswCodeGenModule - INF000000: Execute module: ComXf, version: 2.0.0.0 started at 30-Dec-2024
+2025-10-20 16:26:52,295 [INFO] com.autron.odin.generator.core.BswCodeGenModule - START Module: ComXf, version: 2.0.0.0
+2025-10-20 16:26:52,295 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Module options: 0 
+ {}
+2025-10-20 16:26:52,295 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Code Generator is loading all the required files.
+2025-10-20 16:26:52,331 [INFO] c.autron.odin.generator.core.logging.LogForModule - excuteGenerateFile init
+2025-10-20 16:26:52,331 [INFO] com.autron.odin.generator.core.module.ABaseModule - Start ComXf set ABaseModule FileGenerator Settings
+2025-10-20 16:26:52,447 [INFO] com.autron.odin.generator.core.module.ABaseModule - End ABaseModule FileGenerator Settings...
+2025-10-20 16:26:52,447 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [ComXf] Module Generator initialization SUCCESS
+2025-10-20 16:26:55,664 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - ________________________________________________________________________________
+2025-10-20 16:26:55,664 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - [ComXf] Generate BSWMD File...
+2025-10-20 16:26:55,664 [WARN] com.autron.odin.generator.core.BswCodeGenBswmd - this module has not BSWMD output file
+2025-10-20 16:26:55,664 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - INF000000: [ComXf] BSWMD File Generation SUCCESS in 0 ms
+2025-10-20 16:27:04,409 [INFO] c.autron.odin.generator.core.BswModuleValidation - [ComXf] Module Validation start
+2025-10-20 16:27:04,413 [INFO] c.autron.odin.generator.core.BswModuleValidation - Starting Validation...
+2025-10-20 16:27:04,413 [INFO] com.autron.odin.generator.core.module.ABaseModule - Starting validation for module: ComXf
+2025-10-20 16:27:04,413 [INFO] com.autron.odin.generator.core.module.ABaseModule - [ComXf] Generic Validation start
+2025-10-20 16:27:04,413 [INFO] com.autron.odin.generator.core.module.ABaseModule - [ComXf] Module Specific Validation start
+2025-10-20 16:27:04,421 [INFO] com.autron.odin.generator.core.module.ABaseModule - [ComXf] Generic Validation SUCCESS in 8 ms
+2025-10-20 16:27:04,590 [INFO] com.autron.odin.generator.core.module.ABaseModule - [ComXf] Module Specific Validation SUCCESS in 177 ms
+2025-10-20 16:27:04,590 [INFO] com.autron.odin.generator.core.module.ABaseModule - Validation completed successfully for module 'ComXf' in 177ms
+2025-10-20 16:27:04,590 [INFO] c.autron.odin.generator.core.BswModuleValidation - INF000000: [ComXf] Validation SUCCESS in 181 ms
+2025-10-20 16:27:08,974 [INFO] com.autron.odin.generator.core.BswCodeGenCode - ________________________________________________________________________________
+2025-10-20 16:27:08,976 [INFO] com.autron.odin.generator.core.BswCodeGenCode - [ComXf] Generate CODE File...
+2025-10-20 16:27:09,003 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\src\ComXf_PbCfg.c successfully!
+2025-10-20 16:27:09,022 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\inc\ComXf_PbCfg.h successfully!
+2025-10-20 16:27:09,114 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\inc\ComXf_APIs.h successfully!
+2025-10-20 16:27:09,180 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\src\ComXf_APIs.c successfully!
+2025-10-20 16:27:09,199 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\inc\ComXf_Cfg.h successfully!
+2025-10-20 16:27:09,232 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\src\ComXf_Cfg.c successfully!
+2025-10-20 16:27:09,232 [INFO] com.autron.odin.generator.core.BswCodeGenCode - INF000000: [ComXf] CODE Files Generation SUCCESS in 258 ms

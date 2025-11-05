@@ -1,0 +1,129 @@
+2025-10-20 16:26:21,125 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:26:21,128 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [E2EXf] Module initialization start
+2025-10-20 16:26:21,136 [INFO] com.autron.odin.generator.core.BswCodeGenModule - BSWMD Template Path: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\E2EXf_R44\generator\Bswmdt_E2EXf.template
+2025-10-20 16:26:21,136 [INFO] com.autron.odin.generator.core.BswCodeGenModule - SWCD Template Path: >>> Not Configuration!!! <<<
+2025-10-20 16:26:21,139 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 44
+2025-10-20 16:26:21,143 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 
+2025-10-20 16:26:21,143 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is {}
+2025-10-20 16:26:21,143 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,143 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,143 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,143 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,145 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [E2EXf] Get Module Bundle
+2025-10-20 16:26:21,145 [INFO] com.autron.odin.generator.core.BswCodeGenModule - >>> Module [E2EXf], jar version: [2.0.1.1] found at: 
+[C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\E2EXf_R44\generator\com.autron.odin.generator.bsw.e2exf_2.0.1.1.jar]
+2025-10-20 16:26:21,145 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,145 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:21,145 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option GenericValidationPath in YML file. Default value is Build\ruleID.csv
+2025-10-20 16:26:21,145 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [E2EXf] Module initialization SUCCESS
+2025-10-20 16:26:43,517 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - ________________________________________________________________________________
+2025-10-20 16:26:43,517 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - [E2EXf] Load Input Files start
+2025-10-20 16:26:43,523 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option E2EXf in YML file. Default value is {DefaultInputs=[Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]}
+2025-10-20 16:26:43,523 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,523 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,526 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,530 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option E2EXf in YML file. Default value is {DefaultInputs=[Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]}
+2025-10-20 16:26:43,530 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,530 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,534 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,538 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option E2EXf in YML file. Default value is {DefaultInputs=[Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]}
+2025-10-20 16:26:43,538 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,538 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,538 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Dem.arxml, Configuration\Ecu\Ecud_E2EXf.arxml, Configuration\System\Bswmd\Bswmd_E2EXf.arxml, Configuration\System\DBImport\FD_CAN_1.arxml, Configuration\System\Transformer\Transformer.arxml, Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml, Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:43,541 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total input files: 7
+2025-10-20 16:26:43,541 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Dem.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_E2EXf.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Bswmd\Bswmd_E2EXf.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DBImport\FD_CAN_1.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Transformer\Transformer.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml
+
+2025-10-20 16:26:43,545 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Dem.arxml
+2025-10-20 16:26:43,548 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Transformer\Transformer.arxml
+2025-10-20 16:26:43,548 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_E2EXf.arxml
+2025-10-20 16:26:43,548 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DBImport\FD_CAN_1.arxml
+2025-10-20 16:26:43,548 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Bswmd\Bswmd_E2EXf.arxml
+2025-10-20 16:26:43,548 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Dem_R44\generator\Dem_ECU_Configuration_PDF.arxml
+2025-10-20 16:26:43,548 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\E2EXf_R44\generator\E2EXf_ECU_Configuration_PDF.arxml
+2025-10-20 16:26:43,737 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total Resource Set Size [URI]: 7
+2025-10-20 16:26:43,737 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_E2EXf.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/E2EXf_R44/generator/E2EXf_ECU_Configuration_PDF.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/Bswmd/Bswmd_E2EXf.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/Transformer/Transformer.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/Dem_R44/generator/Dem_ECU_Configuration_PDF.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_Dem.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/DBImport/FD_CAN_1.arxml
+
+2025-10-20 16:26:43,737 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - INF000000: [E2EXf] Load Input Files SUCCESS in 220 ms
+2025-10-20 16:26:52,465 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:26:52,467 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [E2EXf] Module Generator initialize start
+2025-10-20 16:26:52,492 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanSM with version 2.0.0.0
+2025-10-20 16:26:52,492 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Det with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Dcm with version 2.0.1.1
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Fota with version 2.1.2.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module IpduM with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Com with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanNm with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanIf with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module FiM with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Nm with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module ComM with version 2.0.1.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Dem with version 3.0.1.1
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanTrcv with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Os with version 2.0.0.1
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module PduR with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module IoHwAb with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module KeyM with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanCM with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Csm with version 2.0.0.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanTp with version 2.0.1.0
+2025-10-20 16:26:52,495 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module WdgIf with version 2.0.0.1
+2025-10-20 16:26:52,499 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module E2EXf with version 2.0.1.1
+2025-10-20 16:26:52,499 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module NvM with version 2.0.2.0
+2025-10-20 16:26:52,499 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Mem with version 2.0.1.0
+2025-10-20 16:26:52,499 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Crc with version 2.0.0.0
+2025-10-20 16:26:52,499 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module ComXf with version 2.0.0.0
+2025-10-20 16:26:52,499 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CryIf with version 2.0.0.1
+2025-10-20 16:26:52,499 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module OsImp with version 1.0.0.0
+2025-10-20 16:26:52,499 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module MemIf with version 2.0.1.0
+2025-10-20 16:26:52,499 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module WdgM with version 2.0.1.1
+2025-10-20 16:26:52,499 [INFO] c.a.o.g.core.module.provider.BswGeneratorRegistry - Get module [E2EXf] with version 2.0.1.1
+2025-10-20 16:26:52,516 [INFO] c.autron.odin.generator.core.logging.LogForModule - 
+****************************************************************************************
+*                         HYUNDAI AUTOEVER Corp.                                       *
+*          AUTOSAR E2EXf Generation Tool Version 2.0.1.1 [13-Jun-2025]                 *
+*                    AUTOSAR Architecture Version 4.4.0.                               *
+****************************************************************************************
+
+2025-10-20 16:26:52,516 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Executing with FW version: 1.2.6.2
+2025-10-20 16:26:52,516 [INFO] com.autron.odin.generator.core.BswCodeGenModule - INF000000: Execute module: E2EXf, version: 2.0.1.1 started at 13-Jun-2025
+2025-10-20 16:26:52,516 [INFO] com.autron.odin.generator.core.BswCodeGenModule - START Module: E2EXf, version: 2.0.1.1
+2025-10-20 16:26:52,516 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Module options: 0 
+ {}
+2025-10-20 16:26:52,516 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Code Generator is loading all the required files.
+2025-10-20 16:26:52,533 [INFO] c.autron.odin.generator.core.logging.LogForModule - excuteGenerateFile init
+2025-10-20 16:26:52,533 [INFO] com.autron.odin.generator.core.module.ABaseModule - Start E2EXf set ABaseModule FileGenerator Settings
+2025-10-20 16:26:52,615 [INFO] com.autron.odin.generator.core.module.ABaseModule - End ABaseModule FileGenerator Settings...
+2025-10-20 16:26:52,615 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [E2EXf] Module Generator initialization SUCCESS
+2025-10-20 16:26:55,680 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - ________________________________________________________________________________
+2025-10-20 16:26:55,681 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - [E2EXf] Generate BSWMD File...
+2025-10-20 16:26:55,681 [WARN] com.autron.odin.generator.core.BswCodeGenBswmd - this module has not BSWMD output file
+2025-10-20 16:26:55,683 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - INF000000: [E2EXf] BSWMD File Generation SUCCESS in 1 ms
+2025-10-20 16:27:04,607 [INFO] c.autron.odin.generator.core.BswModuleValidation - [E2EXf] Module Validation start
+2025-10-20 16:27:04,610 [INFO] c.autron.odin.generator.core.BswModuleValidation - Starting Validation...
+2025-10-20 16:27:04,610 [INFO] com.autron.odin.generator.core.module.ABaseModule - Starting validation for module: E2EXf
+2025-10-20 16:27:04,610 [INFO] com.autron.odin.generator.core.module.ABaseModule - [E2EXf] Generic Validation start
+2025-10-20 16:27:04,610 [INFO] com.autron.odin.generator.core.module.ABaseModule - [E2EXf] Module Specific Validation start
+2025-10-20 16:27:04,616 [INFO] com.autron.odin.generator.core.module.ABaseModule - [E2EXf] Generic Validation SUCCESS in 6 ms
+2025-10-20 16:27:04,645 [INFO] com.autron.odin.generator.core.module.ABaseModule - [E2EXf] Module Specific Validation SUCCESS in 35 ms
+2025-10-20 16:27:04,650 [INFO] com.autron.odin.generator.core.module.ABaseModule - Validation completed successfully for module 'E2EXf' in 40ms
+2025-10-20 16:27:04,650 [INFO] c.autron.odin.generator.core.BswModuleValidation - INF000000: [E2EXf] Validation SUCCESS in 43 ms
+2025-10-20 16:27:09,249 [INFO] com.autron.odin.generator.core.BswCodeGenCode - ________________________________________________________________________________
+2025-10-20 16:27:09,249 [INFO] com.autron.odin.generator.core.BswCodeGenCode - [E2EXf] Generate CODE File...
+2025-10-20 16:27:09,271 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\inc\E2EXf_Cfg.h successfully!
+2025-10-20 16:27:09,293 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\inc\E2EXf_APIs.h successfully!
+2025-10-20 16:27:09,397 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\src\E2EXf_APIs.c successfully!
+2025-10-20 16:27:09,412 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\inc\E2EXf_PbCfg.h successfully!
+2025-10-20 16:27:09,438 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\src\E2EXf_PbCfg.c successfully!
+2025-10-20 16:27:09,438 [INFO] com.autron.odin.generator.core.BswCodeGenCode - INF000000: [E2EXf] CODE Files Generation SUCCESS in 189 ms

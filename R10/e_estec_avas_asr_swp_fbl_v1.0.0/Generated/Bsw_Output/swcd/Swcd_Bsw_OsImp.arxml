@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00047.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="02137a27-d5b6-43a5-888b-f8397da48e76">
+      <SHORT-NAME>OsImp</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>CompositionSwComponentTypes</SHORT-NAME>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="c6d81824-ee00-461e-92e6-5c4e2f7a2e30">
+          <SHORT-NAME>ServiceSwComponentTypes</SHORT-NAME>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

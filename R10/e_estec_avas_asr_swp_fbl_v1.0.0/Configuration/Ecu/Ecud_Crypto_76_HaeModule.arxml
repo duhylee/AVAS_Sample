@@ -1,0 +1,1475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_4-3-0.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="172676ae-f669-41a4-a35a-d942223ece81">
+      <SHORT-NAME>AUTRON</SHORT-NAME>
+      <ELEMENTS>
+        <ECUC-MODULE-CONFIGURATION-VALUES UUID="b123081a-5417-4415-a33f-b3ad3c2de733">
+          <SHORT-NAME>Crypto_76_HaeModule</SHORT-NAME>
+          <DEFINITION-REF DEST="ECUC-MODULE-DEF">/AUTRON/Crypto</DEFINITION-REF>
+          <ECUC-DEF-EDITION>4.4.7</ECUC-DEF-EDITION>
+          <IMPLEMENTATION-CONFIG-VARIANT>VARIANT-PRE-COMPILE</IMPLEMENTATION-CONFIG-VARIANT>
+          <MODULE-DESCRIPTION-REF DEST="BSW-IMPLEMENTATION">/BSW_Crypto_76_HaeModule/BswImplementation_Crypto_76_HaeModule</MODULE-DESCRIPTION-REF>
+          <CONTAINERS>
+            <ECUC-CONTAINER-VALUE UUID="c218e687-ab07-47ad-a59f-5b9603334fdf">
+              <SHORT-NAME>CryptoDriverObjects</SHORT-NAME>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoDriverObjects</DEFINITION-REF>
+              <SUB-CONTAINERS>
+                <ECUC-CONTAINER-VALUE UUID="a300e6a4-1df4-4b6e-9cbc-6ece5e5ebd23">
+                  <SHORT-NAME>HaeHsm</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2023-10-06T15:04:03Z" GID="CryptoDriverObjectId">0</SD>
+                        <SD T="2023-10-06T15:25:03Z" GID="CryptoQueueSize">10</SD>
+                        <SD T="2024-07-16T14:28:03Z" GID="CryptoPrimitiveRef">/AUTRON/Crypto_76_HaeModule/HaeHsmPrimitives/HaeHsm_Primitive_KeyDerive,/AUTRON/Crypto_76_HaeModule/HaeHsmPrimitives/HaeHsm_Primitive_PseudoRandomGenerate,/AUTRON/Crypto_76_HaeModule/HaeHsmPrimitives/HaeHsm_Primitive_TrueRandomGenerate</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoDriverObjectId</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoQueueSize</DEFINITION-REF>
+                      <VALUE>10</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoPrimitiveRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/HaeHsmPrimitives/HaeHsm_Primitive_KeyDerive</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoPrimitiveRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/HaeHsmPrimitives/HaeHsm_Primitive_PseudoRandomGenerate</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoPrimitiveRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/HaeHsmPrimitives/HaeHsm_Primitive_TrueRandomGenerate</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="a300e6a4-1df4-4b6e-9cbc-6ece5e5ebd23">
+                  <SHORT-NAME>HaeCryptoLib</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2023-10-06T15:25:38Z" GID="CryptoDriverObjectId">1</SD>
+                        <SD T="2023-10-06T15:25:03Z" GID="CryptoQueueSize">10</SD>
+                        <SD T="2024-07-16T14:28:11Z" GID="CryptoPrimitiveRef">/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_AesCmac_Verify,/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_AesCtr_Decrypt,/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_HashDrbgSha256_Generate,/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_HashDrbgSha256_Seed,/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_RsassaPkcs15Sha256_Verify,/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_Sha256</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoDriverObjectId</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoQueueSize</DEFINITION-REF>
+                      <VALUE>10</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoPrimitiveRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_AesCmac_Verify</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoPrimitiveRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_AesCtr_Decrypt</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoPrimitiveRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_HashDrbgSha256_Generate</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoPrimitiveRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_HashDrbgSha256_Seed</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoPrimitiveRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_RsassaPkcs15Sha256_Verify</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoDriverObjects/CryptoDriverObject/CryptoPrimitiveRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/HaeCryptoLibPrimitives/HaeCryptoLib_Primitive_Sha256</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+              </SUB-CONTAINERS>
+            </ECUC-CONTAINER-VALUE>
+            <ECUC-CONTAINER-VALUE UUID="d1e54a29-659e-4395-a0e7-8289c935656d">
+              <SHORT-NAME>CryptoGeneral</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                    <SD GID="CryptoDevErrorDetect">true</SD>
+                    <SD GID="CryptoVersionInfoApi">true</SD>
+                    <SD GID="CryptoInstanceId">1</SD>
+                    <SD T="2023-10-05T16:20:16Z" GID="CryptoMainFunctionPeriod">0.1</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoGeneral</DEFINITION-REF>
+              <PARAMETER-VALUES>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoGeneral/CryptoDevErrorDetect</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoGeneral/CryptoInstanceId</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoGeneral/CryptoVersionInfoApi</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-FLOAT-PARAM-DEF">/AUTRON/Crypto/CryptoGeneral/CryptoMainFunctionPeriod</DEFINITION-REF>
+                  <VALUE>0.1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+              </PARAMETER-VALUES>
+            </ECUC-CONTAINER-VALUE>
+            <ECUC-CONTAINER-VALUE UUID="02bff456-4b0d-4834-a348-726ee79d6b5c">
+              <SHORT-NAME>CryptoKeyElements</SHORT-NAME>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements</DEFINITION-REF>
+              <SUB-CONTAINERS>
+                <ECUC-CONTAINER-VALUE UUID="f66f6e69-4718-4a65-976e-50a3b97ad509">
+                  <SHORT-NAME>CryptoKeyElement_RandomSeed_L1</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2024-03-31T14:14:26Z" GID="CryptoKeyElementAllowPartialAccess">0</SD>
+                        <SD T="2024-03-31T14:14:26Z" GID="CryptoKeyElementPersist">0</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:14:39Z" GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD T="2024-03-31T14:14:43Z" GID="CryptoKeyElementId">0</SD>
+                        <SD T="2024-03-31T14:14:44Z" GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD T="2024-03-31T14:14:45Z" GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                        <SD T="2024-03-31T14:14:48Z" GID="CryptoKeyElementSize">16</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementInitValue</DEFINITION-REF>
+                      <VALUE>01 00 00 00</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>4</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>4</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="883275c0-18ae-4b78-b87c-689cd97a24d8">
+                  <SHORT-NAME>CryptoKeyElement_Hash_Dummy_Fota</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2024-03-31T14:14:26Z" GID="CryptoKeyElementAllowPartialAccess">0</SD>
+                        <SD T="2024-03-31T14:14:26Z" GID="CryptoKeyElementPersist">0</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:15:00Z" GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD T="2024-03-31T14:15:02Z" GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD T="2024-03-31T14:15:03Z" GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                        <SD T="2024-03-31T14:15:07Z" GID="CryptoKeyElementSize">32</SD>
+                        <SD T="2024-03-31T14:15:08Z" GID="CryptoKeyElementId">1</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementInitValue</DEFINITION-REF>
+                      <VALUE>00 00 00 00 00 00 00 00 00 00 00 00 00 00</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>32</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="90831bb3-fa47-4c0d-b9fa-94ecc9250e86">
+                  <SHORT-NAME>CryptoKeyElement_RSASSA_PKCS1_v1_5_Asims_Public_Key</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2024-03-31T14:14:27Z" GID="CryptoKeyElementAllowPartialAccess">0</SD>
+                        <SD T="2024-03-31T14:14:27Z" GID="CryptoKeyElementPersist">0</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:15:17Z" GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD T="2024-03-31T14:15:20Z" GID="CryptoKeyElementId">1</SD>
+                        <SD T="2024-03-31T14:15:22Z" GID="CryptoKeyElementInitValue">30 82 01 22 30 0D 06 09 2A 86 48 86 F7 0D 01 01 01 05 00 03 82 01 0F 00 30 82 01 0A 02 82 01 01 00 B4 D0 84 E9 8C 88 50 7C 20 01 18 37 D8 43 C0 E4 E1 0A 99 C7 52 20 28 3F AB 74 74 CD 87 BA 84 BF C2 E7 AD 2C B4 CC F0 C3 AB 1E 5C EA 14 45 6B 8C DC E7 CE A1 1E 36 D9 E7 FD A4 1A D4 16 82 D3 47 E8 5E DB 9B 6D 00 FD C8 15 14 B3 E8 B4 7E EC 2C FE B7 FD 9F 30 BC 22 80 63 C2 40 7F 55 34 4B 04 65 FF D2 53 EF 89 BE E3 5C CB A8 54 34 D5 B5 AA 92 9A B9 22 2E 67 3A F4 2A 7F 48 A8 E5 88 85 07 16 C4 37 4D C3 51 2F 65 29 39 CE 3C 7B 0B 8C E5 50 15 3E AE EF A3 0B CE 18 F8 00 20 35 C6 37 78 2E A7 5C DA 79 80 B5 B8 09 DF 1E 0F 0F E4 C4 62 A0 4E 6C 33 1C 07 2E 18 06 6E E6 9E 23 89 ED 7A 23 4A C4 A1 A3 F5 11 CA 5D 84 13 9F C2 63 B9 14 FC 75 58 51 52 ED 77 F7 E1 3F 69 C1 72 EB F1 D3 3E 57 51 91 BC 19 13 A5 89 BA 0C 81 14 45 FF 77 32 E3 44 C4 3B F5 50 4C 48 E7 7B F8 B2 A6 B5 9B 02 03 01 00 01</SD>
+                        <SD T="2024-03-31T14:15:24Z" GID="CryptoKeyElementSize">294</SD>
+                        <SD T="2024-03-31T14:15:25Z" GID="CryptoKeyElementWriteAccess">CRYPTO_WA_DENIED</SD>
+                        <SD T="2024-03-31T14:15:28Z" GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_IDENT_PUBLICKEY</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>260</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="22a80cdc-6c98-4905-984e-3fad6d0a36a4">
+                  <SHORT-NAME>CryptoKeyElement_Fota_Decrypt0Cipher</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2024-03-31T14:14:27Z" GID="CryptoKeyElementAllowPartialAccess">0</SD>
+                        <SD T="2024-03-31T14:14:27Z" GID="CryptoKeyElementPersist">0</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:15:37Z" GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD T="2024-03-31T14:15:39Z" GID="CryptoKeyElementId">1</SD>
+                        <SD T="2024-03-31T14:15:40Z" GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD T="2024-03-31T14:15:43Z" GID="CryptoKeyElementSize">16</SD>
+                        <SD T="2024-03-31T14:15:44Z" GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>16</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="db0e228e-3fcd-4831-990e-41630f39f49e">
+                  <SHORT-NAME>CryptoKeyElement_Fota_Decrypt0IV</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2024-03-31T14:14:27Z" GID="CryptoKeyElementAllowPartialAccess">0</SD>
+                        <SD T="2024-03-31T14:14:27Z" GID="CryptoKeyElementPersist">0</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:15:54Z" GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD T="2024-03-31T14:15:59Z" GID="CryptoKeyElementSize">16</SD>
+                        <SD T="2024-03-31T14:16:01Z" GID="CryptoKeyElementId">5</SD>
+                        <SD T="2024-03-31T14:16:02Z" GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD T="2024-03-31T14:16:03Z" GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>16</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>5</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="0c79c16a-c5b1-4146-b16f-fccd85442595">
+                  <SHORT-NAME>CryptoKeyElement_Fota_Mac0Key</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2024-03-31T14:14:28Z" GID="CryptoKeyElementAllowPartialAccess">0</SD>
+                        <SD T="2024-03-31T14:14:28Z" GID="CryptoKeyElementPersist">0</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:16:16Z" GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD T="2024-03-31T14:16:17Z" GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD T="2024-03-31T14:16:18Z" GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                        <SD T="2024-03-31T14:16:21Z" GID="CryptoKeyElementSize">16</SD>
+                        <SD T="2024-03-31T14:16:22Z" GID="CryptoKeyElementId">1</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>16</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="6b7818ba-0e6c-4421-99d4-14a923c3574d">
+                  <SHORT-NAME>CryptoKeyElement_KeyDerivation_Password_PBKDF2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD GID="CryptoKeyElementAllowPartialAccess">true</SD>
+                        <SD GID="CryptoKeyElementPersist">false</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD GID="CryptoKeyElementId">1</SD>
+                        <SD GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD GID="CryptoKeyElementSize">504</SD>
+                        <SD GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                        <SD T="2024-03-22T15:53:37Z" GID="CryptoKeyElementInitValue">15 5a 47 59 c9 d4 5f c8 d3 b8 21 7d 2e a6 44 fc 11 35 fa 15 9c 3b a1 17 07 57 c0 c2 ff eb a5 f7 58 f8 52 c0 18 5d b1 9b 30 0c b1 de a8 fa 73 c0 d2 96 84 ce 43 2f ae 69 b0 8f 72 04 86 15 a1 26 d9 51 d9 15 91 ae 4e 04 5b 5d a5 97 ee 43 83 7f c7 bb 0e 12 32 9b bc 25 f5 4b da 89 4c 35 27 eb 65 b0 39 70 0e 44 f5 67 00 e8 19 a4 3a d6 83 2e 2e 90 36 0d d7 c4 a7 09 c4 cb a9 77 27 1a 0b 91 f6 be b5 a5 91 f7 ce 17 10 6f d6 30 4e 7b e8 d0 60 d9 9b a1 11 9f 61 6c b2 6b 13 a6 79 aa e0 c9 2c bf 28 d2 06 85 11 f7 0b be 16 cd 82 b2 e5 b1 e7 ca 9e 0b 5b 12 2f 7a 63 ea 8a 95 82 b6 85 ea 42 2b 6f 6e a5 27 5d c1 5e 1f ce 4e cf aa 19 89 88 e5 e4 b7 bb eb 31 42 02 1e b4 6e bb 4d 86 9b 6f 6b 3a 05 64 e5 ab 7c cb 59 e7 41 4b a0 3e 89 e2 af 0a 66 46 84 1b fa 17 8e 68 9c a6 e2 59 5d 9d 04 a3 bf 10 2e 59 76 52 b1 25 cd a1 28 dd 69 4f 9a 2f ff 85 dc 9e 25 c1 b8 79 c5 18 3b ba 10 5c 6d c0 8b de bb df b5 b1 ca b3 c0 55 8e 84 44 30 e0 a9 4d 8d 4a d4 a0 4b f6 0d bc c4 63 e5 4d 9f 70 8a 2c 50 92 69 e9 bd 38 40 10 48 fa 8b f1 a2 6d 29 af 40 66 54 94 b0 19 73 bc 9d 74 a1 93 10 7c d2 2c 8b 48 dd b0 ae ce 05 c7 25 86 4a cc 28 a3 48 73 7b 4e a7 0e e9 bc a0 10 57 46 55 94 90 aa a9 31 1e 32 68 a0 62 47 0d 02 05 4d 93 95 7b c8 57 e6 d2 b4 80 bd 80 e3 e7 cd 11 de 77 d1 7b 41 5d 00 e4 19 db 60 b4 49 d1 64 54 3a 5d 06 ad 0e 22 bf 16 d1 8b 78 4e 8d 6e 11 d2 6e 2a 6a ee 31 09 eb 67 b0 db 1b 5c e7 84 3c 0b 4c b1 5e 12 32 85 bb 33 5e 8f 81 49 47 52 af 1e ef 26 4e 37 b4 32 c3 e2 ac 08 5f 39 b1 ef a1 15 8a 9d f5 23 66 8c 72 fe 5a 6b b5</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>504</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementInitValue</DEFINITION-REF>
+                      <VALUE>15 5a 47 59 c9 d4 5f c8 d3 b8 21 7d 2e a6 44 fc 11 35 fa 15 9c 3b a1 17 07 57 c0 c2 ff eb a5 f7 58 f8 52 c0 18 5d b1 9b 30 0c b1 de a8 fa 73 c0 d2 96 84 ce 43 2f ae 69 b0 8f 72 04 86 15 a1 26 d9 51 d9 15 91 ae 4e 04 5b 5d a5 97 ee 43 83 7f c7 bb 0e 12 32 9b bc 25 f5 4b da 89 4c 35 27 eb 65 b0 39 70 0e 44 f5 67 00 e8 19 a4 3a d6 83 2e 2e 90 36 0d d7 c4 a7 09 c4 cb a9 77 27 1a 0b 91 f6 be b5 a5 91 f7 ce 17 10 6f d6 30 4e 7b e8 d0 60 d9 9b a1 11 9f 61 6c b2 6b 13 a6 79 aa e0 c9 2c bf 28 d2 06 85 11 f7 0b be 16 cd 82 b2 e5 b1 e7 ca 9e 0b 5b 12 2f 7a 63 ea 8a 95 82 b6 85 ea 42 2b 6f 6e a5 27 5d c1 5e 1f ce 4e cf aa 19 89 88 e5 e4 b7 bb eb 31 42 02 1e b4 6e bb 4d 86 9b 6f 6b 3a 05 64 e5 ab 7c cb 59 e7 41 4b a0 3e 89 e2 af 0a 66 46 84 1b fa 17 8e 68 9c a6 e2 59 5d 9d 04 a3 bf 10 2e 59 76 52 b1 25 cd a1 28 dd 69 4f 9a 2f ff 85 dc 9e 25 c1 b8 79 c5 18 3b ba 10 5c 6d c0 8b de bb df b5 b1 ca b3 c0 55 8e 84 44 30 e0 a9 4d 8d 4a d4 a0 4b f6 0d bc c4 63 e5 4d 9f 70 8a 2c 50 92 69 e9 bd 38 40 10 48 fa 8b f1 a2 6d 29 af 40 66 54 94 b0 19 73 bc 9d 74 a1 93 10 7c d2 2c 8b 48 dd b0 ae ce 05 c7 25 86 4a cc 28 a3 48 73 7b 4e a7 0e e9 bc a0 10 57 46 55 94 90 aa a9 31 1e 32 68 a0 62 47 0d 02 05 4d 93 95 7b c8 57 e6 d2 b4 80 bd 80 e3 e7 cd 11 de 77 d1 7b 41 5d 00 e4 19 db 60 b4 49 d1 64 54 3a 5d 06 ad 0e 22 bf 16 d1 8b 78 4e 8d 6e 11 d2 6e 2a 6a ee 31 09 eb 67 b0 db 1b 5c e7 84 3c 0b 4c b1 5e 12 32 85 bb 33 5e 8f 81 49 47 52 af 1e ef 26 4e 37 b4 32 c3 e2 ac 08 5f 39 b1 ef a1 15 8a 9d f5 23 66 8c 72 fe 5a 6b b5</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="5546df2a-ee45-453a-bc83-39248726dd68">
+                  <SHORT-NAME>CryptoKeyElement_KeyDerivation_Salt_PBKDF2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD GID="CryptoKeyElementAllowPartialAccess">true</SD>
+                        <SD GID="CryptoKeyElementPersist">false</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD GID="CryptoKeyElementId">13</SD>
+                        <SD GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD GID="CryptoKeyElementSize">504</SD>
+                        <SD GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>13</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>504</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="c5b5c292-5394-4a69-a9d3-79ac43bc68d1">
+                  <SHORT-NAME>CryptoKeyElement_KeyDerivation_Iterations_PBKDF2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD GID="CryptoKeyElementAllowPartialAccess">false</SD>
+                        <SD GID="CryptoKeyElementPersist">false</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD GID="CryptoKeyElementId">14</SD>
+                        <SD GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD GID="CryptoKeyElementSize">4</SD>
+                        <SD GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>14</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>4</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="d7665724-6b44-4856-9b4d-d74a759c7633">
+                  <SHORT-NAME>CryptoKeyElement_KeyDerivation_Algorithm_PBKDF2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD GID="CryptoKeyElementAllowPartialAccess">false</SD>
+                        <SD GID="CryptoKeyElementPersist">false</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD GID="CryptoKeyElementId">15</SD>
+                        <SD GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD T="2024-03-18T14:20:39Z" GID="CryptoKeyElementSize">4</SD>
+                        <SD T="2023-10-12T03:42:15Z" GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                        <SD T="2024-03-18T14:20:46Z" GID="CryptoKeyElementInitValue">81 00 00 00</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>15</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>4</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementInitValue</DEFINITION-REF>
+                      <VALUE>81 00 00 00</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="6b7818ba-0e6c-4421-99d4-14a923c3574d">
+                  <SHORT-NAME>CryptoKeyElement_KeyDerivation_HsmKeyIndex_PBKDF2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD GID="CryptoKeyElementAllowPartialAccess">true</SD>
+                        <SD GID="CryptoKeyElementPersist">false</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD T="2024-03-30T12:48:22Z" GID="CryptoKeyElementId">1001</SD>
+                        <SD GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD T="2024-03-30T12:48:39Z" GID="CryptoKeyElementSize">4</SD>
+                        <SD GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                        <SD T="2024-03-30T12:48:07Z" GID="CryptoKeyElementInitValue"/>
+                        <SD T="2024-03-31T07:36:33Z" GID="CryptoKeyElementHsmKeyIndex"/>
+                        <SD T="2024-03-31T07:36:36Z" GID="CryptoKeyElementHsmKeyType"/>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>1001</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>4</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="32fedfbe-61d8-4a51-87f6-6891098fa876">
+                  <SHORT-NAME>CryptoKeyElement_KeyDerivation_TargetKey_PBKDF2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2024-03-18T21:15:29Z" GID="CryptoKeyElementAllowPartialAccess">0</SD>
+                        <SD T="2024-03-18T21:15:29Z" GID="CryptoKeyElementPersist">0</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-18T21:15:51Z" GID="CryptoKeyElementAllowPartialAccess">1</SD>
+                        <SD T="2024-03-18T21:15:58Z" GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD T="2024-03-18T21:16:02Z" GID="CryptoKeyElementId">1</SD>
+                        <SD T="2024-03-18T21:16:10Z" GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD T="2024-03-18T21:16:15Z" GID="CryptoKeyElementSize">32</SD>
+                        <SD T="2024-03-18T21:16:17Z" GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>32</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="c087d15f-756c-4271-8228-01eac2e88625">
+                  <SHORT-NAME>CryptoKeyElement_Dummy</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                        <SD T="2024-02-07T18:35:02Z" GID="CryptoKeyElementAllowPartialAccess">0</SD>
+                        <SD T="2024-02-07T18:35:02Z" GID="CryptoKeyElementPersist">0</SD>
+                      </SDG>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-02-07T18:35:22Z" GID="CryptoKeyElementFormat">CRYPTO_KE_FORMAT_BIN_OCTET</SD>
+                        <SD T="2024-02-07T18:36:08Z" GID="CryptoKeyElementId">1</SD>
+                        <SD T="2024-02-07T18:36:13Z" GID="CryptoKeyElementInitValue">00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</SD>
+                        <SD T="2024-02-07T18:36:40Z" GID="CryptoKeyElementReadAccess">CRYPTO_RA_ALLOWED</SD>
+                        <SD T="2024-02-07T18:36:36Z" GID="CryptoKeyElementSize">32</SD>
+                        <SD T="2024-02-07T18:37:38Z" GID="CryptoKeyElementWriteAccess">CRYPTO_WA_ALLOWED</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementAllowPartialAccess</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementPersist</DEFINITION-REF>
+                      <VALUE>0</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementFormat</DEFINITION-REF>
+                      <VALUE>CRYPTO_KE_FORMAT_BIN_OCTET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementId</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-STRING-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementInitValue</DEFINITION-REF>
+                      <VALUE>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementReadAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_RA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementSize</DEFINITION-REF>
+                      <VALUE>32</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoKeyElements/CryptoKeyElement/CryptoKeyElementWriteAccess</DEFINITION-REF>
+                      <VALUE>CRYPTO_WA_ALLOWED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+              </SUB-CONTAINERS>
+            </ECUC-CONTAINER-VALUE>
+            <ECUC-CONTAINER-VALUE UUID="416843ff-8ae7-4c7d-9743-166c7bcbf45b">
+              <SHORT-NAME>CryptoKeyTypes</SHORT-NAME>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyTypes</DEFINITION-REF>
+              <SUB-CONTAINERS>
+                <ECUC-CONTAINER-VALUE UUID="83decbe1-230a-4761-b12d-a0665e393c4c">
+                  <SHORT-NAME>CryptoKeyType_RandomSeed_L1</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:16:44Z" GID="CryptoKeyElementRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_RandomSeed_L9</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType</DEFINITION-REF>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_RandomSeed_L1</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="1b29a937-dda3-40fc-8507-ea96f9708cc5">
+                  <SHORT-NAME>CryptoKeyType_PBKDF2_KeyDerivation_Key_Fota</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-04-09T22:39:40Z" GID="CryptoKeyElementRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_Algorithm_PBKDF2,/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_HsmKeyIndex_PBKDF2,/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_Iterations_PBKDF2,/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_Password_PBKDF2,/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_Salt_PBKDF2</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType</DEFINITION-REF>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_Algorithm_PBKDF2</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_HsmKeyIndex_PBKDF2</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_Iterations_PBKDF2</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_Password_PBKDF2</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_Salt_PBKDF2</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="8970427d-fe6b-438b-bc7d-3a387f8cc325">
+                  <SHORT-NAME>CryptoKeyType_KeyDerivation_TargetKey_PBKDF2</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-04-09T22:41:32Z" GID="CryptoKeyElementRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_TargetKey_PBKDF2</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType</DEFINITION-REF>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_KeyDerivation_TargetKey_PBKDF2</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="2c3e1959-aa1f-4837-9610-6a3e18b38250">
+                  <SHORT-NAME>CryptoKeyType_Hash_Dummy_Fota</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:16:55Z" GID="CryptoKeyElementRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_Hash_Dummy_Fota</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType</DEFINITION-REF>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_Hash_Dummy_Fota</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="f0c92f6d-a22b-49a5-bfae-ed810e1c2816">
+                  <SHORT-NAME>CryptoKeyType_RSASSA_PKCS1_v1_5_Asims_Public_Key</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:20:26Z" GID="CryptoKeyElementRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_RSASSA_PKCS1_v1_5_Asims_Public_Key</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType</DEFINITION-REF>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_RSASSA_PKCS1_v1_5_Asims_Public_Key</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="c0d8c6a2-9195-4d4b-9d63-69d791d4ad0b">
+                  <SHORT-NAME>CryptoKeyType_Fota_Decrypt0Key_Type</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:20:40Z" GID="CryptoKeyElementRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_Fota_Decrypt0Cipher,/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_Fota_Decrypt0IV</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType</DEFINITION-REF>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_Fota_Decrypt0Cipher</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_Fota_Decrypt0IV</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="4e5f29ec-cb75-49a7-8315-a9ca6ac4f13a">
+                  <SHORT-NAME>CryptoKeyType_Fota_MacVerify0Key_Type</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:20:54Z" GID="CryptoKeyElementRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_Fota_Mac0Key</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType</DEFINITION-REF>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_Fota_Mac0Key</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="b2da7469-b0ef-4e15-80ce-e43e87c41480">
+                  <SHORT-NAME>CryptoKeyType_Dummy</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-02-07T18:40:16Z" GID="CryptoKeyElementRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_Dummy</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType</DEFINITION-REF>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeyTypes/CryptoKeyType/CryptoKeyElementRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyElements/CryptoKeyElement_Dummy</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+              </SUB-CONTAINERS>
+            </ECUC-CONTAINER-VALUE>
+            <ECUC-CONTAINER-VALUE UUID="e64dd8d0-2e8b-4bbc-9682-55abc9264e9a">
+              <SHORT-NAME>CryptoKeys</SHORT-NAME>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeys</DEFINITION-REF>
+              <SUB-CONTAINERS>
+                <ECUC-CONTAINER-VALUE UUID="42fa45d2-a7a3-4e32-9b13-ffc5707e37cb">
+                  <SHORT-NAME>CryptoKey_RandomSeed_L1</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-09-20T09:12:26Z" GID="CryptoKeyId">1</SD>
+                        <SD T="2024-03-31T14:23:02Z" GID="CryptoKeyTypeRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_RandomSeed_L9</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyId</DEFINITION-REF>
+                      <VALUE>1</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyTypeRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_RandomSeed_L1</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="7612dfb4-a7bc-4e29-bea8-1e245bb1ee93">
+                  <SHORT-NAME>CryptoKey_PBKDF2_KeyDerivation_Key_Fota</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-09-20T09:12:27Z" GID="CryptoKeyId">2</SD>
+                        <SD T="2024-03-31T14:14:01Z" GID="CryptoKeyTypeRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_PBKDF2_KeyDerivation_Key_Fota</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyId</DEFINITION-REF>
+                      <VALUE>2</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyTypeRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_PBKDF2_KeyDerivation_Key_Fota</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="2ec213b5-38a9-4d88-9f89-ef71e4b31bab">
+                  <SHORT-NAME>CryptoKey_PBKDF2_KeyDerivation_TargetKey_Fota</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-09-20T09:12:28Z" GID="CryptoKeyId">3</SD>
+                        <SD T="2024-03-31T14:14:12Z" GID="CryptoKeyTypeRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_PBKDF2_KeyDerivation_TargetKey_Fota</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyId</DEFINITION-REF>
+                      <VALUE>3</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyTypeRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_KeyDerivation_TargetKey_PBKDF2</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="77384a19-0db2-47e2-a018-8f8ca2adcbbf">
+                  <SHORT-NAME>CryptoKey_Hash_Dummy_Fota</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:21:06Z" GID="CryptoKeyId">4</SD>
+                        <SD T="2024-03-31T14:23:13Z" GID="CryptoKeyTypeRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_Hash_Dummy_Fota</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyId</DEFINITION-REF>
+                      <VALUE>4</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyTypeRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_Hash_Dummy_Fota</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="2cd1edee-a911-459b-ad8d-317f626cefd2">
+                  <SHORT-NAME>CryptoKey_RSASSA_PKCS1_v1_5_Asims_Public_Key</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:21:07Z" GID="CryptoKeyId">5</SD>
+                        <SD T="2024-03-31T14:23:27Z" GID="CryptoKeyTypeRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_RSASSA_PKCS1_v1_5_Asims_Public_Key</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyId</DEFINITION-REF>
+                      <VALUE>5</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyTypeRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_RSASSA_PKCS1_v1_5_Asims_Public_Key</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="88687497-c67b-47e3-bb28-fa239071765b">
+                  <SHORT-NAME>CryptoKey_Fota_Decrypt0Key</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:21:07Z" GID="CryptoKeyId">6</SD>
+                        <SD T="2024-03-31T14:23:37Z" GID="CryptoKeyTypeRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_Fota_Decrypt0Key_Type</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyId</DEFINITION-REF>
+                      <VALUE>6</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyTypeRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_Fota_Decrypt0Key_Type</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="057bc3d1-a665-4456-aa1d-aa7dfeb86e68">
+                  <SHORT-NAME>CryptoKey_Fota_MacVerify0Key</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2024-03-31T14:21:08Z" GID="CryptoKeyId">7</SD>
+                        <SD T="2024-03-31T14:24:24Z" GID="CryptoKeyTypeRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_Fota_MacVerify0Key_Type</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyId</DEFINITION-REF>
+                      <VALUE>7</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyTypeRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_Fota_MacVerify0Key_Type</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="4ed85c53-96bf-400c-84d0-26c960f5d0c8">
+                  <SHORT-NAME>CryptoKey_Dummy</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2025-09-20T09:12:34Z" GID="CryptoKeyId">8</SD>
+                        <SD T="2024-02-07T18:40:01Z" GID="CryptoKeyTypeRef">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_Dummy</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyId</DEFINITION-REF>
+                      <VALUE>8</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <REFERENCE-VALUES>
+                    <ECUC-REFERENCE-VALUE>
+                      <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Crypto/CryptoKeys/CryptoKey/CryptoKeyTypeRef</DEFINITION-REF>
+                      <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Crypto_76_HaeModule/CryptoKeyTypes/CryptoKeyType_Dummy</VALUE-REF>
+                    </ECUC-REFERENCE-VALUE>
+                  </REFERENCE-VALUES>
+                </ECUC-CONTAINER-VALUE>
+              </SUB-CONTAINERS>
+            </ECUC-CONTAINER-VALUE>
+            <ECUC-CONTAINER-VALUE UUID="5269441c-5bf4-4d3e-8854-277d4cdc016c">
+              <SHORT-NAME>HaeHsmPrimitives</SHORT-NAME>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoPrimitives</DEFINITION-REF>
+              <SUB-CONTAINERS>
+                <ECUC-CONTAINER-VALUE UUID="c66138b8-200f-41ce-86ed-301e6e872e52">
+                  <SHORT-NAME>HaeHsm_Primitive_PseudoRandomGenerate</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD GID="CryptoPrimitiveAlgorithmFamily">CRYPTO_ALGOFAM_RNG</SD>
+                        <SD GID="CryptoPrimitiveAlgorithmMode">CRYPTO_ALGOMODE_NOT_SET</SD>
+                        <SD GID="CryptoPrimitiveAlgorithmSecondaryFamily">CRYPTO_ALGOFAM_NOT_SET</SD>
+                        <SD GID="CryptoPrimitiveService">RANDOM</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_RNG</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmMode</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOMODE_NOT_SET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmSecondaryFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_NOT_SET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveService</DEFINITION-REF>
+                      <VALUE>RANDOM</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="15832ee7-9d6c-46c3-9320-55b6abae34aa">
+                  <SHORT-NAME>HaeHsm_Primitive_TrueRandomGenerate</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD GID="CryptoPrimitiveAlgorithmFamily">CRYPTO_ALGOFAM_RNG</SD>
+                        <SD GID="CryptoPrimitiveAlgorithmMode">CRYPTO_ALGOMODE_CUSTOM</SD>
+                        <SD GID="CryptoPrimitiveAlgorithmSecondaryFamily">CRYPTO_ALGOFAM_NOT_SET</SD>
+                        <SD GID="CryptoPrimitiveService">RANDOM</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_RNG</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmMode</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOMODE_CUSTOM</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmSecondaryFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_NOT_SET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveService</DEFINITION-REF>
+                      <VALUE>RANDOM</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="8ec93665-7313-4b0f-9664-b1e944a459c3">
+                  <SHORT-NAME>HaeHsm_Primitive_KeyDerive</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD GID="CryptoPrimitiveAlgorithmFamily">CRYPTO_ALGOFAM_PBKDF2</SD>
+                        <SD T="2024-04-10T13:58:41Z" GID="CryptoPrimitiveAlgorithmMode">CRYPTO_ALGOMODE_HMAC</SD>
+                        <SD T="2024-04-10T13:58:51Z" GID="CryptoPrimitiveAlgorithmSecondaryFamily">CRYPTO_ALGOFAM_SHA2_256</SD>
+                        <SD GID="CryptoPrimitiveService">KEY_DERIVE</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_PBKDF2</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmMode</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOMODE_HMAC</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmSecondaryFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_SHA2_256</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveService</DEFINITION-REF>
+                      <VALUE>KEY_DERIVE</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+              </SUB-CONTAINERS>
+            </ECUC-CONTAINER-VALUE>
+            <ECUC-CONTAINER-VALUE UUID="7d752bd7-5c61-4ecc-b3d8-0658ac901eaf">
+              <SHORT-NAME>HaeCryptoLibPrimitives</SHORT-NAME>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoPrimitives</DEFINITION-REF>
+              <SUB-CONTAINERS>
+                <ECUC-CONTAINER-VALUE UUID="1c22275e-64aa-49be-ac0c-091c277b7560">
+                  <SHORT-NAME>HaeCryptoLib_Primitive_Sha256</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2023-10-16T18:33:32Z" GID="CryptoPrimitiveAlgorithmFamily">CRYPTO_ALGOFAM_SHA2_256</SD>
+                        <SD T="2023-10-16T18:35:32Z" GID="CryptoPrimitiveAlgorithmMode">CRYPTO_ALGOMODE_NOT_SET</SD>
+                        <SD T="2023-10-16T18:36:40Z" GID="CryptoPrimitiveAlgorithmSecondaryFamily">CRYPTO_ALGOFAM_NOT_SET</SD>
+                        <SD T="2023-10-16T18:37:45Z" GID="CryptoPrimitiveService">HASH</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_SHA2_256</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmMode</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOMODE_NOT_SET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmSecondaryFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_NOT_SET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveService</DEFINITION-REF>
+                      <VALUE>HASH</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="9fb78586-a358-4878-a5cc-a25b8ca07bd7">
+                  <SHORT-NAME>HaeCryptoLib_Primitive_AesCtr_Decrypt</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2023-10-17T21:03:21Z" GID="CryptoPrimitiveAlgorithmFamily">CRYPTO_ALGOFAM_AES</SD>
+                        <SD T="2023-10-17T21:04:34Z" GID="CryptoPrimitiveAlgorithmMode">CRYPTO_ALGOMODE_CTR</SD>
+                        <SD T="2023-10-17T21:06:20Z" GID="CryptoPrimitiveAlgorithmSecondaryFamily">CRYPTO_ALGOFAM_NOT_SET</SD>
+                        <SD T="2023-10-17T21:07:27Z" GID="CryptoPrimitiveService">DECRYPT</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_AES</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmMode</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOMODE_CTR</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmSecondaryFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_NOT_SET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveService</DEFINITION-REF>
+                      <VALUE>DECRYPT</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="4e70a766-c718-436a-9b0a-df5949c4e1f3">
+                  <SHORT-NAME>HaeCryptoLib_Primitive_AesCmac_Verify</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2023-10-17T21:03:42Z" GID="CryptoPrimitiveAlgorithmFamily">CRYPTO_ALGOFAM_AES</SD>
+                        <SD T="2023-10-17T21:05:04Z" GID="CryptoPrimitiveAlgorithmMode">CRYPTO_ALGOMODE_CMAC</SD>
+                        <SD T="2023-10-17T21:06:36Z" GID="CryptoPrimitiveAlgorithmSecondaryFamily">CRYPTO_ALGOFAM_NOT_SET</SD>
+                        <SD T="2023-10-17T21:08:07Z" GID="CryptoPrimitiveService">MAC_VERIFY</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_AES</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmMode</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOMODE_CMAC</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmSecondaryFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_NOT_SET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveService</DEFINITION-REF>
+                      <VALUE>MAC_VERIFY</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="15847527-11cb-4936-807b-b9293656e283">
+                  <SHORT-NAME>HaeCryptoLib_Primitive_RsassaPkcs15Sha256_Verify</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2023-10-18T18:27:08Z" GID="CryptoPrimitiveAlgorithmMode">CRYPTO_ALGOMODE_RSASSA_PKCS1_v1_5</SD>
+                        <SD T="2023-10-18T18:29:47Z" GID="CryptoPrimitiveAlgorithmFamily">CRYPTO_ALGOFAM_RSA</SD>
+                        <SD T="2023-11-23T10:48:06Z" GID="CryptoPrimitiveAlgorithmSecondaryFamily">CRYPTO_ALGOFAM_SHA2_256</SD>
+                        <SD T="2023-10-18T18:31:51Z" GID="CryptoPrimitiveService">SIGNATURE_VERIFY</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmMode</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOMODE_RSASSA_PKCS1_v1_5</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_RSA</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmSecondaryFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_SHA2_256</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveService</DEFINITION-REF>
+                      <VALUE>SIGNATURE_VERIFY</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="43526de4-8c08-46e2-a4a2-cf71cea77783">
+                  <SHORT-NAME>HaeCryptoLib_Primitive_HashDrbgSha256_Generate</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2023-11-24T15:02:58Z" GID="CryptoPrimitiveService">RANDOM</SD>
+                        <SD T="2024-04-09T18:22:06Z" GID="CryptoPrimitiveAlgorithmFamily">CRYPTO_ALGOFAM_RNG</SD>
+                        <SD T="2023-11-24T15:17:25Z" GID="CryptoPrimitiveAlgorithmMode">CRYPTO_ALGOMODE_NOT_SET</SD>
+                        <SD T="2024-04-09T18:22:36Z" GID="CryptoPrimitiveAlgorithmSecondaryFamily">CRYPTO_ALGOFAM_NOT_SET</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveService</DEFINITION-REF>
+                      <VALUE>RANDOM</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_RNG</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmMode</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOMODE_NOT_SET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmSecondaryFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_NOT_SET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+                <ECUC-CONTAINER-VALUE UUID="2f4f6e5a-7392-4dd9-83ee-beb8d74c4436">
+                  <SHORT-NAME>HaeCryptoLib_Primitive_HashDrbgSha256_Seed</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2023-11-27T20:00:24Z" GID="CryptoPrimitiveAlgorithmFamily">CRYPTO_ALGOFAM_DRBG</SD>
+                        <SD T="2023-11-27T20:00:32Z" GID="CryptoPrimitiveAlgorithmMode">CRYPTO_ALGOMODE_NOT_SET</SD>
+                        <SD T="2023-11-27T20:00:38Z" GID="CryptoPrimitiveAlgorithmSecondaryFamily">CRYPTO_ALGOFAM_SHA2_256</SD>
+                        <SD T="2023-11-27T20:00:45Z" GID="CryptoPrimitiveService">RANDOMSEED</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_DRBG</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmMode</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOMODE_NOT_SET</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveAlgorithmSecondaryFamily</DEFINITION-REF>
+                      <VALUE>CRYPTO_ALGOFAM_SHA2_256</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                    <ECUC-TEXTUAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Crypto/CryptoPrimitives/CryptoPrimitive/CryptoPrimitiveService</DEFINITION-REF>
+                      <VALUE>RANDOMSEED</VALUE>
+                    </ECUC-TEXTUAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                </ECUC-CONTAINER-VALUE>
+              </SUB-CONTAINERS>
+            </ECUC-CONTAINER-VALUE>
+          </CONTAINERS>
+        </ECUC-MODULE-CONFIGURATION-VALUES>
+      </ELEMENTS>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>
+

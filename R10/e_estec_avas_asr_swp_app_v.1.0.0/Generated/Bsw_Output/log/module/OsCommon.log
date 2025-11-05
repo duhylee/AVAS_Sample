@@ -1,0 +1,108 @@
+2025-10-20 16:29:30,079 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:29:30,079 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [OsCommon] Module initialization start
+2025-10-20 16:29:30,094 [INFO] com.autron.odin.generator.core.BswCodeGenModule - BSWMD Template Path: >>> Not Configuration!!! <<<
+2025-10-20 16:29:30,094 [INFO] com.autron.odin.generator.core.BswCodeGenModule - SWCD Template Path: >>> Not Configuration!!! <<<
+2025-10-20 16:29:30,211 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 44
+2025-10-20 16:29:30,211 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 
+2025-10-20 16:29:30,214 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option ModuleOptions in YML file. Default value is {msnAlias=Os, ORTI=null}
+2025-10-20 16:29:30,214 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option msnAlias in YML file. Default value is Os
+2025-10-20 16:29:30,214 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Found module OsCommon option msnAlias Os in YML file
+2025-10-20 16:29:30,214 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option DependenceInputs in YML file. Default value is 
+2025-10-20 16:29:30,214 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option Mcu in YML file. Default value is 
+2025-10-20 16:29:30,214 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option AutosarVersion in YML file. Default value is 
+2025-10-20 16:29:30,238 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [OsCommon] Get Module Bundle
+2025-10-20 16:29:30,979 [INFO] com.autron.odin.generator.core.BswCodeGenModule - >>> Module [OsCommon], jar version: [2.1.0.0] found at: 
+[C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Os_CYTXXX_R44\generator\com.autron.odin.generator.bsw.oscommon_2.1.0.0.jar]
+2025-10-20 16:29:30,979 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option SwcdTemplate in YML file. Default value is 
+2025-10-20 16:29:30,979 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option BswmdTemplate in YML file. Default value is 
+2025-10-20 16:29:30,982 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option GenericValidationPath in YML file. Default value is Build\ruleID.csv
+2025-10-20 16:29:30,982 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [OsCommon] Module initialization SUCCESS
+2025-10-20 16:29:31,015 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - ________________________________________________________________________________
+2025-10-20 16:29:31,016 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - [OsCommon] Load Input Files start
+2025-10-20 16:29:31,047 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option OsCommon in YML file. Default value is {ModuleOptions={msnAlias=Os, ORTI=null}, DefaultInputs=[Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]}
+2025-10-20 16:29:31,049 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]
+2025-10-20 16:29:31,049 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]
+2025-10-20 16:29:31,049 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]
+2025-10-20 16:29:31,069 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option OsCommon in YML file. Default value is {ModuleOptions={msnAlias=Os, ORTI=null}, DefaultInputs=[Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]}
+2025-10-20 16:29:31,069 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]
+2025-10-20 16:29:31,069 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]
+2025-10-20 16:29:31,073 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]
+2025-10-20 16:29:31,090 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option OsCommon in YML file. Default value is {ModuleOptions={msnAlias=Os, ORTI=null}, DefaultInputs=[Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]}
+2025-10-20 16:29:31,090 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]
+2025-10-20 16:29:31,090 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]
+2025-10-20 16:29:31,093 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\ECUConfigurationParameters.arxml, Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml, Configuration\Ecu\Ecud_EcuC.arxml, Configuration\Ecu\Ecud_Os.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_Os.arxml, Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml, Generated\Bsw_Output\xml\os_ioc.arxml]
+2025-10-20 16:29:31,099 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total input files: 8
+2025-10-20 16:29:31,099 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Definition\ECUConfigurationParameters.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_EcuC.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Os.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\bswmd\Bswmd_Os.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\xml\os_ioc.arxml
+
+2025-10-20 16:29:31,120 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_EcuC.arxml
+2025-10-20 16:29:31,124 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Os.arxml
+2025-10-20 16:29:31,124 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml
+2025-10-20 16:29:31,120 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml
+2025-10-20 16:29:31,120 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Definition\ECUConfigurationParameters.arxml
+2025-10-20 16:29:31,128 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\bswmd\Bswmd_Os.arxml
+2025-10-20 16:29:31,128 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml
+2025-10-20 16:29:31,132 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\xml\os_ioc.arxml
+2025-10-20 16:29:36,691 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total Resource Set Size [URI]: 8
+2025-10-20 16:29:36,691 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Generated/Bsw_Output/bswmd/Bswmd_Os.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Generated/Bsw_Output/swcd/Swcd_Bsw_Os.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Generated/Bsw_Output/xml/os_ioc.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/DataTypes/AUTOSAR_DataTypes.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Definition/Os_ECU_Configuration_PDF_CYT3BB.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_EcuC.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_Os.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Definition/ECUConfigurationParameters.arxml
+
+2025-10-20 16:29:36,691 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - INF000000: [OsCommon] Load Input Files SUCCESS in 5676 ms
+2025-10-20 16:29:36,734 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:29:36,734 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [OsCommon] Module Generator initialize start
+2025-10-20 16:29:37,037 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module OsCommon with version 2.1.0.0
+2025-10-20 16:29:37,037 [INFO] c.a.o.g.core.module.provider.BswGeneratorRegistry - Get module [OsCommon] with version 2.1.0.0
+2025-10-20 16:29:37,104 [INFO] c.autron.odin.generator.core.logging.LogForModule - 
+****************************************************************************************
+*                         HYUNDAI AUTOEVER Corp.                                       *
+*          AUTOSAR OsCommon Generation Tool Version 2.1.0.0 [30-Jun-2025]              *
+*                    AUTOSAR Architecture Version 4.4.0.                               *
+****************************************************************************************
+
+2025-10-20 16:29:37,104 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Executing with FW version: 1.2.6.2
+2025-10-20 16:29:37,104 [INFO] com.autron.odin.generator.core.BswCodeGenModule - INF000000: Execute module: OsCommon, version: 2.1.0.0 started at 30-Jun-2025
+2025-10-20 16:29:37,107 [INFO] com.autron.odin.generator.core.BswCodeGenModule - START Module: OsCommon, version: 2.1.0.0
+2025-10-20 16:29:37,107 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Module options: 2 
+ {msnAlias=Os, ORTI=null}
+2025-10-20 16:29:37,107 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Code Generator is loading all the required files.
+2025-10-20 16:29:37,350 [INFO] c.autron.odin.generator.core.logging.LogForModule - excuteGenerateFile init
+2025-10-20 16:29:37,351 [INFO] com.autron.odin.generator.core.module.ABaseModule - Start Os set ABaseModule FileGenerator Settings
+2025-10-20 16:29:37,863 [INFO] com.autron.odin.generator.core.module.ABaseModule - End ABaseModule FileGenerator Settings...
+2025-10-20 16:29:37,863 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [OsCommon] Module Generator initialization SUCCESS
+2025-10-20 16:29:37,961 [INFO] c.autron.odin.generator.core.BswModuleValidation - [OsCommon] Module Validation start
+2025-10-20 16:29:37,964 [INFO] c.autron.odin.generator.core.BswModuleValidation - Starting Validation...
+2025-10-20 16:29:37,964 [INFO] com.autron.odin.generator.core.module.ABaseModule - Starting validation for module: Os
+2025-10-20 16:29:37,969 [INFO] com.autron.odin.generator.core.module.ABaseModule - [OsCommon] Module Specific Validation start
+2025-10-20 16:29:37,969 [INFO] com.autron.odin.generator.core.module.ABaseModule - [OsCommon] Generic Validation start
+2025-10-20 16:29:38,389 [INFO] com.autron.odin.generator.core.module.ABaseModule - [OsCommon] Generic Validation SUCCESS in 420 ms
+2025-10-20 16:29:38,511 [WARN] c.autron.odin.generator.core.logging.LogForModule - WRN001061: Resource is not referred from atleast 2 Task's or 2 ISR's or Task's and ISR's. Tool is ignoring the resource
+2025-10-20 16:29:38,514 [WARN] c.autron.odin.generator.core.logging.LogForModule - WRN001061: Resource is not referred from atleast 2 Task's or 2 ISR's or Task's and ISR's. Tool is ignoring the resource
+2025-10-20 16:29:38,517 [INFO] c.autron.odin.generator.core.logging.LogForModule - INF001062: Reference configured for OsResourceLinkedResourceRef parameter is ignored. Since the value configured for OsResourceProperty parameter is <INTERNAL> in OsResource container
+2025-10-20 16:29:38,520 [INFO] c.autron.odin.generator.core.logging.LogForModule - INF001062: Reference configured for OsResourceLinkedResourceRef parameter is ignored. Since the value configured for OsResourceProperty parameter is <INTERNAL> in OsResource container
+2025-10-20 16:29:38,523 [INFO] c.autron.odin.generator.core.logging.LogForModule - INF001062: Reference configured for OsResourceLinkedResourceRef parameter is ignored. Since the value configured for OsResourceProperty parameter is <INTERNAL> in OsResource container
+2025-10-20 16:29:38,533 [INFO] c.autron.odin.generator.core.logging.LogForModule - INF001062: Reference configured for OsResourceLinkedResourceRef parameter is ignored. Since the value configured for OsResourceProperty parameter is <STANDARD> in OsResource container
+2025-10-20 16:29:38,533 [WARN] c.autron.odin.generator.core.logging.LogForModule - WRN001063: Spinlocks need not be configured for a single Core application.
+2025-10-20 16:29:38,533 [INFO] com.autron.odin.generator.core.module.ABaseModule - [OsCommon] Module Specific Validation SUCCESS in 564 ms
+2025-10-20 16:29:38,533 [INFO] com.autron.odin.generator.core.module.ABaseModule - Validation completed successfully for module 'Os' in 569ms
+2025-10-20 16:29:38,533 [INFO] c.autron.odin.generator.core.BswModuleValidation - INF000000: [OsCommon] Validation SUCCESS in 572 ms
+2025-10-20 16:29:38,563 [INFO] com.autron.odin.generator.core.BswCodeGenCode - ________________________________________________________________________________
+2025-10-20 16:29:38,563 [INFO] com.autron.odin.generator.core.BswCodeGenCode - [OsCommon] Generate CODE File...
+2025-10-20 16:29:38,690 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\inc\Os_Cfg.h successfully!
+2025-10-20 16:29:38,756 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\src\Os_Cfg.c successfully!
+2025-10-20 16:29:38,783 [INFO] com.autron.odin.generator.core.BswCodeGenCode - INF000000: [OsCommon] CODE Files Generation SUCCESS in 220 ms
+2025-10-20 16:29:38,783 [INFO] c.autron.odin.generator.core.logging.LogForModule - INF000006: Execution completed successfully with 3 warnings.
+2025-10-20 16:29:38,783 [INFO] c.autron.odin.generator.core.logging.LogForModule - All Module Generation END!!! 9016ms
+2025-10-20 16:29:38,786 [INFO] c.autron.odin.generator.core.logging.LogForModule - ================================================================================
+2025-10-20 16:29:38,802 [INFO] c.autron.odin.generator.core.logging.LogForModule - Return code = 0

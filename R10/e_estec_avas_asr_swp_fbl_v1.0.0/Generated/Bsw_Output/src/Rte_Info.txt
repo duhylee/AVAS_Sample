@@ -1,0 +1,519 @@
+/*******************************************************************************
+**                           HYUNDAI AUTOEVER Corp.                           **
+********************************************************************************
+** (C) 2021 HYUNDAI AUTOEVER Corp.                                            **
+** Confidential Proprietary Information. Distribution Limited.                **
+** This source code is permitted to be used only in projects contracted       **
+** with Hyundai Autoever, and any other use is prohibited.                    **
+** If you use it for other purposes or change the source code,                **
+** you may take legal responsibility.                                         **
+** In this case, There is no warranty and technical support.                  **
+********************************************************************************
+**  Module Name : RTE                                                         **
+**                                                                            **
+**  File Name : Rte_Info.txt                                                  **
+**                                                                            **
+**  Generated On : The time-stamp is removed
+**                                                                            **
+**  Generated from :                                                          **
+**  Configuration\Definition\ECUConfigurationParameters.arxml                 **
+**  Configuration\Definition\Os_ECU_Configuration_PDF_CYT3BB.arxml            **
+**  Configuration\Ecu\ECUCD_EcucValueCollection.arxml                         **
+**  Configuration\Ecu\Ecud_BswM.arxml                                         **
+**  Configuration\Ecu\Ecud_CanIf.arxml                                        **
+**  Configuration\Ecu\Ecud_CanSM.arxml                                        **
+**  Configuration\Ecu\Ecud_CanTp.arxml                                        **
+**  Configuration\Ecu\Ecud_CanTrcv.arxml                                      **
+**  Configuration\Ecu\Ecud_Com.arxml                                          **
+**  Configuration\Ecu\Ecud_ComM.arxml                                         **
+**  Configuration\Ecu\Ecud_Crc.arxml                                          **
+**  Configuration\Ecu\Ecud_CryIf.arxml                                        **
+**  Configuration\Ecu\Ecud_Crypto_76_HaeModule.arxml                          **
+**  Configuration\Ecu\Ecud_Csm.arxml                                          **
+**  Configuration\Ecu\Ecud_Dcm.arxml                                          **
+**  Configuration\Ecu\Ecud_Det.arxml                                          **
+**  Configuration\Ecu\Ecud_EcuC.arxml                                         **
+**  Configuration\Ecu\Ecud_EcuM.arxml                                         **
+**  Configuration\Ecu\Ecud_Fota.arxml                                         **
+**  Configuration\Ecu\Ecud_HwResource.arxml                                   **
+**  Configuration\Ecu\Ecud_KeyM.arxml                                         **
+**  Configuration\Ecu\Ecud_Mem_76_Pfls.arxml                                  **
+**  Configuration\Ecu\Ecud_Os.arxml                                           **
+**  Configuration\Ecu\Ecud_OsImp.arxml                                        **
+**  Configuration\Ecu\Ecud_PduR.arxml                                         **
+**  Configuration\Ecu\Ecud_Rte.arxml                                          **
+**  Configuration\Ecu\Ecud_WdgIf.arxml                                        **
+**  Configuration\Ecu\Ecud_WdgM.arxml                                         **
+**  Configuration\Ecu\Mcal\Ecud_Can.arxml                                     **
+**  Configuration\Ecu\Mcal\Ecud_Dio.arxml                                     **
+**  Configuration\Ecu\Mcal\Ecud_Gpt.arxml                                     **
+**  Configuration\Ecu\Mcal\Ecud_Mcu.arxml                                     **
+**  Configuration\Ecu\Mcal\Ecud_Port.arxml                                    **
+**  Configuration\Ecu\Mcal\Ecud_Resource.arxml                                **
+**  Configuration\Ecu\Mcal\Ecud_Spi.arxml                                     **
+**  Configuration\Ecu\Mcal\Ecud_Wdg.arxml                                     **
+**  Configuration\System\Bswmd\Bswmd_Adc.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_BswM.arxml                               **
+**  Configuration\System\Bswmd\Bswmd_Can.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_Dio.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_Gpt.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_Mcu.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_Port.arxml                               **
+**  Configuration\System\Bswmd\Bswmd_Spi.arxml                                **
+**  Configuration\System\Bswmd\Bswmd_Wdg.arxml                                **
+**  Configuration\System\Composition\EcuExtract.arxml                         **
+**  Configuration\System\DBImport\FD_CAN_1.arxml                              **
+**  Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml                    **
+**  Configuration\System\DataTypes\CanStack_DataTypes.arxml                   **
+**  Configuration\System\DataTypes\ComStack_DataTypes.arxml                   **
+**  Configuration\System\Swcd_App\App_Dcm.arxml                               **
+**  Configuration\System\Swcd_App\App_Mode.arxml                              **
+**  Configuration\System\Swcd_App\App_WdgM.arxml                              **
+**  Configuration\System\Swcd_Bsw\MODE_PortInterfaces.arxml                   **
+**  Configuration\System\Swcd_Bsw\Swcd_Bsw_BswM.arxml                         **
+**  Generated\Bsw_Output\bswmd\Bswmd_CanIf.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_CanSM.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_CanTp.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml                            **
+**  Generated\Bsw_Output\bswmd\Bswmd_ComM.arxml                               **
+**  Generated\Bsw_Output\bswmd\Bswmd_Crc.arxml                                **
+**  Generated\Bsw_Output\bswmd\Bswmd_CryIf.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_Crypto_76_HaeModule.arxml                **
+**  Generated\Bsw_Output\bswmd\Bswmd_Csm.arxml                                **
+**  Generated\Bsw_Output\bswmd\Bswmd_Dcm.arxml                                **
+**  Generated\Bsw_Output\bswmd\Bswmd_Det.arxml                                **
+**  Generated\Bsw_Output\bswmd\Bswmd_EcuM.arxml                               **
+**  Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml                               **
+**  Generated\Bsw_Output\bswmd\Bswmd_KeyM.arxml                               **
+**  Generated\Bsw_Output\bswmd\Bswmd_Mem_76_Pfls.arxml                        **
+**  Generated\Bsw_Output\bswmd\Bswmd_Os.arxml                                 **
+**  Generated\Bsw_Output\bswmd\Bswmd_OsImp.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_PduR.arxml                               **
+**  Generated\Bsw_Output\bswmd\Bswmd_WdgIf.arxml                              **
+**  Generated\Bsw_Output\bswmd\Bswmd_WdgM.arxml                               **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_ComM.arxml                             **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_Csm.arxml                              **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_Dcm.arxml                              **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_Det.arxml                              **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_EcuM.arxml                             **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_Fota.arxml                             **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_KeyM.arxml                             **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_Os.arxml                               **
+**  Generated\Bsw_Output\swcd\Swcd_Bsw_WdgM.arxml                             **
+**  Static_Code\Modules\EcuM_R44\generator\EcuM_PortInterface.arxml           **
+**                                                                            **
+**  Generator version : 1.10.1.0                                              **
+**                                                                            **
+**  NOTE: This is a generated file, Please DO NOT EDIT manually!              **
+**                                                                           **/
+
+/******************************************************************************/
+/* Description : This file provides supporting information regarding the generated RTE.  */
+/******************************************************************************/
+------------                                                   -----------
+LIST OF HASH                                                   INPUT NAMES
+------------                                                   -----------
+1. 9875488ee60faa24 :                                          SWC_AppMode,
+                                                               modeNotificationPort_ComMMode_FD_CAN_1,
+                                                               ComMMode_FD_CAN_1
+
+2. fff192428562eb42 :                                          EcuM,
+                                                               ReleasePOST_RUN
+
+3. 1703ec207e038526 :                                          SWC_DiagnosticService,
+                                                               CallbackDCMRequestServices_StopProtocol
+
+4. 000f23db67971382 :                                          EcuM,
+                                                               GetLastShutdownTarget
+
+5. 000b25766339c570 :                                          EcuM,
+                                                               RequestSleep
+
+6. fff6d636aba927fe :                                          WdgM,
+                                                               CheckpointReached
+
+7. 0003532849521c9a :                                          BswM,
+                                                               modeNotificationPort_DcmEcuReset
+
+8. 000b234547d1d6c0 :                                          EcuM,
+                                                               RequestReset
+
+9. 129a759d547ea270 :                                          SWC_DiagnosticService,
+                                                               DcmDsdServiceRequestManufacturerNotification0_Indication
+
+10. 00007273458233a0 :                                         Dcm,
+                                                               GetSesCtrlType
+
+11. 14da342e51ee37b2 :                                         SWC_DiagnosticService,
+                                                               CallbackDCMRequestServices_StartProtocol
+
+12. ecf08878a9ed51de :                                         SWC_DiagnosticService,
+                                                               UploadDownloadServices_ProcessRequestUpload
+
+13. 000bed9f4360c1a2 :                                         EcuM,
+                                                               SelectShutdownTarget
+
+14. eeb8b904ae9c5d40 :                                         SWC_AppMode,
+                                                               modeNotificationPort_currentMode,
+                                                               currentMode
+
+15. 000f8ac1239ef8e8 :                                         EcuM,
+                                                               RequestRUN
+
+16. 7f1476f35eb57c90 :                                         SWC_AppMode,
+                                                               modeNotificationPort_CanSMBORState_FD_CAN_1,
+                                                               CanSMBORState_FD_CAN_1
+
+17. 54e83aba74aff75a :                                         BswM_Partition_Main,
+                                                               modeRequestPort_ComMMode_FD_CAN_1,
+                                                               ComMMode_FD_CAN_1
+
+18. 0000647b1d784284 :                                         Dcm,
+                                                               GetSecurityLevel
+
+19. 15d30c580ec79fa4 :                                         SWC_AppMode,
+                                                               modeNotificationPort_InitState,
+                                                               InitState
+
+20. 000b8f4416982e14 :                                         BswM,
+                                                               modeNotificationPort_DcmDiagnosticSessionControl
+
+21. fffe2f5decd8ae6c :                                         EcuM,
+                                                               GetWakeupTime
+
+22. ffffb4b0f0d8e431 :                                         WdgM,
+                                                               GetGlobalStatus
+
+23. ffff911df199c0d2 :                                         Dcm,
+                                                               ResetToDefaultSession
+
+24. 16ad811c1c7a75c2 :                                         SWC_DiagnosticService,
+                                                               L1_SetSecurityAttemptCounter
+
+25. 000fde5005ce7a56 :                                         Fota,
+                                                               Fota_ServiceRequest_SupplierNotification_Confirmation
+
+26. 000f8abff8291b00 :                                         EcuM,
+                                                               RequestOff
+
+27. 00041f83eccac5ec :                                         Fota,
+                                                               Fota_SupplierNotification_ServiceRequest_Indication
+
+28. fff8082d16294fe0 :                                         EcuM,
+                                                               GetCurrentTime
+
+29. fff003761e250406 :                                         EcuM,
+                                                               GetBootTarget
+
+30. c5d478a01163f838 :                                         currentMode,
+                                                               globalMode,
+                                                               WdgM
+
+31. fffd99202f764ac4 :                                         BswM,
+                                                               modeNotificationPort_DcmControlDTCSetting
+
+32. fff14091374d8bdd :                                         BswM,
+                                                               modeNotificationPort_DcmCommunicationControl_FD_CAN_1
+
+33. 00091ac1c5f9d28a :                                         EcuM,
+                                                               SelectBootTarget
+
+34. fff9d3fd410fc53f :                                         WdgM,
+                                                               SetMode
+
+35. f7bcb049494e7b4e :                                         SWC_DiagnosticService,
+                                                               DcmDsdServiceRequestManufacturerNotification0_Confirmation
+
+36. 26da7acb9df0a91a :                                         SWC_DiagnosticService,
+                                                               L1_GetSecurityAttemptCounter
+
+37. 00001c58babb1098 :                                         Dcm,
+                                                               GetActiveProtocol
+
+38. ffefad46475ed51e :                                         EcuM,
+                                                               GetShutdownTarget
+
+39. e16ed87555c9b65c :                                         SWC_DiagnosticService,
+                                                               UploadDownloadServices_ProcessTransferDataRead
+
+40. 000a88e4ab1848c8 :                                         WdgM,
+                                                               GetFirstExpiredSEID
+
+41. 0ebcda5ca6f789f6 :                                         SWC_DiagnosticService,
+                                                               L1_GetSeed
+
+42. e6e07fe07c74ce40 :                                         SWC_DiagnosticService,
+                                                               UploadDownloadServices_ProcessRequestDownload
+
+43. fff69c666875aff2 :                                         EcuM,
+                                                               RequestPOST_RUN
+
+44. 28f05390be549a0a :                                         SWC_DiagnosticService,
+                                                               UploadDownloadServices_ProcessTransferDataWrite
+
+45. 0003a5538c8deb98 :                                         EcuM,
+                                                               ReleaseRUN
+
+46. e6fb9bc06f3b750e :                                         SWC_DiagnosticService,
+                                                               UploadDownloadServices_ProcessRequestTransferExit
+
+47. 10553bef98ae4e58 :                                         SWC_DiagnosticService,
+                                                               L1_CompareKey
+
+48. dc75964e5a776406 :                                         SWC_DiagnosticService,
+                                                               modeNotificationPort_SessionControl,
+                                                               Dcm_DiagnosticSessionControlModeSwitchInterface
+
+-------------------------------                                
+LIST OF CODE MEMCLASS FOR SWCs                                 
+(To be defined in Compiler_Cfg.h)                            
+-------------------------------                                
+#define SWC_AppMode_CODE
+#define Fota_CODE
+#define Csm_CODE
+#define Os_Master_CODE
+#define EcuM_CODE
+#define ComM_CODE
+#define SWC_WdgMTest_CODE
+#define DET_CODE
+#define WdgM_CODE
+#define Dcm_CODE
+#define KeyM_CODE
+#define SWC_DiagnosticService_CODE
+#define BswM_Partition_Main_CODE
+
+-------------------------------                                
+LIST OF CODE MEMCLASS FOR BSW Modules                          
+(To be defined in Compiler_Cfg.h)                            
+-------------------------------                                
+#define CRYPTO_76_HAEMODULE_CODE
+#define DET_CODE
+#define BSWM_CODE
+#define FOTA_CODE
+#define WDG_66_IA_CODE
+#define KEYM_CODE
+#define COMM_CODE
+#define ECUM_CODE
+#define MEM_76_PFLS_CODE
+#define DIO_CODE
+#define WDGM_CODE
+#define CAN_CODE
+#define CANTP_CODE
+#define PDUR_CODE
+#define DCM_CODE
+#define GPT_CODE
+#define CANSM_CODE
+#define PORT_CODE
+#define CSM_CODE
+#define CANIF_CODE
+#define SPI_CODE
+#define MCU_CODE
+#define CANTRCV_CODE
+#define OSIMP_CODE
+
+----------------------------------------------                 
+LIST OF LINKER MEMORY SECTIONS EXPECTED BY RTE                 
+----------------------------------------------                 
+=> Common Memory Sections
+
+  => VAR_POWER_ON_CLEARED
+    RTE_VAR_POWER_ON_CLEARED_16
+    RTE_VAR_POWER_ON_CLEARED_32
+    RTE_VAR_POWER_ON_CLEARED_8
+    RTE_VAR_POWER_ON_CLEARED_BOOLEAN
+    RTE_VAR_POWER_ON_CLEARED_UNSPECIFIED
+
+  => VAR_FAST_INIT
+    RTE_VAR_FAST_INIT_16
+    RTE_VAR_FAST_INIT_32
+    RTE_VAR_FAST_INIT_8
+    RTE_VAR_FAST_INIT_BOOLEAN
+    RTE_VAR_FAST_INIT_UNSPECIFIED
+
+  => VAR_FAST_POWER_ON_CLEARED
+    RTE_VAR_FAST_POWER_ON_CLEARED_16
+    RTE_VAR_FAST_POWER_ON_CLEARED_32
+    RTE_VAR_FAST_POWER_ON_CLEARED_8
+    RTE_VAR_FAST_POWER_ON_CLEARED_BOOLEAN
+    RTE_VAR_FAST_POWER_ON_CLEARED_UNSPECIFIED
+
+  => VAR_FAST_NO_INIT
+    RTE_VAR_FAST_NO_INIT_16
+    RTE_VAR_FAST_NO_INIT_32
+    RTE_VAR_FAST_NO_INIT_8
+    RTE_VAR_FAST_NO_INIT_BOOLEAN
+    RTE_VAR_FAST_NO_INIT_UNSPECIFIED
+
+  => VAR_SLOW_CLEARED
+    RTE_VAR_SLOW_CLEARED_16
+    RTE_VAR_SLOW_CLEARED_32
+    RTE_VAR_SLOW_CLEARED_8
+    RTE_VAR_SLOW_CLEARED_BOOLEAN
+    RTE_VAR_SLOW_CLEARED_UNSPECIFIED
+
+  => INTERNAL_VAR_NO_INIT
+    RTE_INTERNAL_VAR_NO_INIT_16
+    RTE_INTERNAL_VAR_NO_INIT_32
+    RTE_INTERNAL_VAR_NO_INIT_8
+    RTE_INTERNAL_VAR_NO_INIT_BOOLEAN
+    RTE_INTERNAL_VAR_NO_INIT_UNSPECIFIED
+
+  => VAR_FAST_POWER_ON_INIT
+    RTE_VAR_FAST_POWER_ON_INIT_16
+    RTE_VAR_FAST_POWER_ON_INIT_32
+    RTE_VAR_FAST_POWER_ON_INIT_8
+    RTE_VAR_FAST_POWER_ON_INIT_BOOLEAN
+    RTE_VAR_FAST_POWER_ON_INIT_UNSPECIFIED
+
+  => CONST
+    RTE_ROM_CONST_16
+    RTE_ROM_CONST_32
+    RTE_ROM_CONST_8
+    RTE_ROM_CONST_BOOLEAN
+    RTE_ROM_CONST_UNSPECIFIED
+
+  => CONFIG_DATA
+    RTE_ROM_CONFIG_DATA_16
+    RTE_ROM_CONFIG_DATA_32
+    RTE_ROM_CONFIG_DATA_8
+    RTE_ROM_CONFIG_DATA_BOOLEAN
+    RTE_ROM_CONFIG_DATA_UNSPECIFIED
+
+  => VAR_SLOW_NO_INIT
+    RTE_VAR_SLOW_NO_INIT_16
+    RTE_VAR_SLOW_NO_INIT_32
+    RTE_VAR_SLOW_NO_INIT_8
+    RTE_VAR_SLOW_NO_INIT_BOOLEAN
+    RTE_VAR_SLOW_NO_INIT_UNSPECIFIED
+
+  => VAR_SLOW_POWER_ON_INIT
+    RTE_VAR_SLOW_POWER_ON_INIT_16
+    RTE_VAR_SLOW_POWER_ON_INIT_32
+    RTE_VAR_SLOW_POWER_ON_INIT_8
+    RTE_VAR_SLOW_POWER_ON_INIT_BOOLEAN
+    RTE_VAR_SLOW_POWER_ON_INIT_UNSPECIFIED
+
+  => VAR_SAVED_ZONE
+    RTE_VAR_SAVED_ZONE_16
+    RTE_VAR_SAVED_ZONE_32
+    RTE_VAR_SAVED_ZONE_8
+    RTE_VAR_SAVED_ZONE_BOOLEAN
+    RTE_VAR_SAVED_ZONE_UNSPECIFIED
+
+  => VAR_POWER_ON_INIT
+    RTE_VAR_POWER_ON_INIT_16
+    RTE_VAR_POWER_ON_INIT_32
+    RTE_VAR_POWER_ON_INIT_8
+    RTE_VAR_POWER_ON_INIT_BOOLEAN
+    RTE_VAR_POWER_ON_INIT_UNSPECIFIED
+
+  => VAR_SLOW_INIT
+    RTE_VAR_SLOW_INIT_16
+    RTE_VAR_SLOW_INIT_32
+    RTE_VAR_SLOW_INIT_8
+    RTE_VAR_SLOW_INIT_BOOLEAN
+    RTE_VAR_SLOW_INIT_UNSPECIFIED
+
+  => VAR_INIT
+    RTE_VAR_INIT_16
+    RTE_VAR_INIT_32
+    RTE_VAR_INIT_8
+    RTE_VAR_INIT_BOOLEAN
+    RTE_VAR_INIT_UNSPECIFIED
+
+  => CARTO
+    RTE_CARTO_16
+    RTE_CARTO_32
+    RTE_CARTO_8
+    RTE_CARTO_BOOLEAN
+    RTE_CARTO_UNSPECIFIED
+
+  => INTERNAL_VAR_POWER_ON_CLEARED
+    RTE_INTERNAL_VAR_POWER_ON_CLEARED_16
+    RTE_INTERNAL_VAR_POWER_ON_CLEARED_32
+    RTE_INTERNAL_VAR_POWER_ON_CLEARED_8
+    RTE_INTERNAL_VAR_POWER_ON_CLEARED_BOOLEAN
+    RTE_INTERNAL_VAR_POWER_ON_CLEARED_UNSPECIFIED
+
+  => VAR_FAST_CLEARED
+    RTE_VAR_FAST_CLEARED_16
+    RTE_VAR_FAST_CLEARED_32
+    RTE_VAR_FAST_CLEARED_8
+    RTE_VAR_FAST_CLEARED_BOOLEAN
+    RTE_VAR_FAST_CLEARED_UNSPECIFIED
+
+  => INTERNAL_VAR_INIT
+    RTE_INTERNAL_VAR_INIT_16
+    RTE_INTERNAL_VAR_INIT_32
+    RTE_INTERNAL_VAR_INIT_8
+    RTE_INTERNAL_VAR_INIT_BOOLEAN
+    RTE_INTERNAL_VAR_INIT_UNSPECIFIED
+
+  => CONST_SAVED_RECOVERY_ZONE
+    RTE_ROM_CONST_SAVED_RECOVERY_ZONE_16
+    RTE_ROM_CONST_SAVED_RECOVERY_ZONE_32
+    RTE_ROM_CONST_SAVED_RECOVERY_ZONE_8
+    RTE_ROM_CONST_SAVED_RECOVERY_ZONE_BOOLEAN
+    RTE_ROM_CONST_SAVED_RECOVERY_ZONE_UNSPECIFIED
+
+  => INTERNAL_VAR_POWER_ON_INIT
+    RTE_INTERNAL_VAR_POWER_ON_INIT_16
+    RTE_INTERNAL_VAR_POWER_ON_INIT_32
+    RTE_INTERNAL_VAR_POWER_ON_INIT_8
+    RTE_INTERNAL_VAR_POWER_ON_INIT_BOOLEAN
+    RTE_INTERNAL_VAR_POWER_ON_INIT_UNSPECIFIED
+
+  => INTERNAL_VAR_CLEARED
+    RTE_INTERNAL_VAR_CLEARED_16
+    RTE_INTERNAL_VAR_CLEARED_32
+    RTE_INTERNAL_VAR_CLEARED_8
+    RTE_INTERNAL_VAR_CLEARED_BOOLEAN
+    RTE_INTERNAL_VAR_CLEARED_UNSPECIFIED
+
+  => VAR_NO_INIT
+    RTE_VAR_NO_INIT_16
+    RTE_VAR_NO_INIT_32
+    RTE_VAR_NO_INIT_8
+    RTE_VAR_NO_INIT_BOOLEAN
+    RTE_VAR_NO_INIT_UNSPECIFIED
+
+  => VAR_SLOW_POWER_ON_CLEARED
+    RTE_VAR_SLOW_POWER_ON_CLEARED_16
+    RTE_VAR_SLOW_POWER_ON_CLEARED_32
+    RTE_VAR_SLOW_POWER_ON_CLEARED_8
+    RTE_VAR_SLOW_POWER_ON_CLEARED_BOOLEAN
+    RTE_VAR_SLOW_POWER_ON_CLEARED_UNSPECIFIED
+
+  => CODE
+    RTE_
+
+  => CALIB
+    RTE_ROM_CALIB_16
+    RTE_ROM_CALIB_32
+    RTE_ROM_CALIB_8
+    RTE_ROM_CALIB_BOOLEAN
+    RTE_ROM_CALIB_UNSPECIFIED
+
+  => CODE_FAST
+    RTE_CODE_FAST
+
+  => VAR_CLEARED
+    RTE_VAR_CLEARED_16
+    RTE_VAR_CLEARED_32
+    RTE_VAR_CLEARED_8
+    RTE_VAR_CLEARED_BOOLEAN
+    RTE_VAR_CLEARED_UNSPECIFIED
+
+  => CODE_SLOW
+    RTE_CODE_SLOW
+
+  => CALLOUT_CODE
+    RTE_CALLOUT_CODE
+
+=> Memory Sections for Partition: COMMON
+
+  => CODE
+    COMMON_
+
+  => VAR_CLEARED
+    COMMON_VAR_CLEARED_8

@@ -1,0 +1,152 @@
+2025-10-20 16:26:20,164 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:26:20,164 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [Fota] Module initialization start
+2025-10-20 16:26:20,173 [INFO] com.autron.odin.generator.core.BswCodeGenModule - BSWMD Template Path: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Fota_R44\generator\Bswmdt_Fota.template
+2025-10-20 16:26:20,173 [INFO] com.autron.odin.generator.core.BswCodeGenModule - SWCD Template Path: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Fota_R44\generator\Swcd_Fota.template
+2025-10-20 16:26:20,180 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 44
+2025-10-20 16:26:20,180 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 
+2025-10-20 16:26:20,180 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is {}
+2025-10-20 16:26:20,180 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:20,180 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:20,180 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:20,180 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:20,183 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [Fota] Get Module Bundle
+2025-10-20 16:26:20,183 [INFO] com.autron.odin.generator.core.BswCodeGenModule - >>> Module [Fota], jar version: [2.1.2.0] found at: 
+[C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Fota_R44\generator\com.autron.odin.generator.bsw.fota_2.1.2.0.jar]
+2025-10-20 16:26:20,183 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:20,183 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:20,183 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option GenericValidationPath in YML file. Default value is Build\ruleID.csv
+2025-10-20 16:26:20,186 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [Fota] Module initialization SUCCESS
+2025-10-20 16:26:40,658 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - ________________________________________________________________________________
+2025-10-20 16:26:40,659 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - [Fota] Load Input Files start
+2025-10-20 16:26:40,664 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option Fota in YML file. Default value is {DefaultInputs=[Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml], CodeInputs=[Configuration\Ecu\Ecud_CryIf.arxml, Configuration\Ecu\Ecud_Crypto_76_HaeModule.arxml, Configuration\Ecu\Ecud_Csm.arxml, Configuration\Ecu\Ecud_Dcm.arxml, Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_CryIf.arxml, Generated\Bsw_Output\bswmd\Bswmd_Crypto_76_HaeModule.arxml, Generated\Bsw_Output\bswmd\Bswmd_Csm.arxml, Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml, Static_Code\Modules\CryIf_R44\generator\CryIf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Crypto_76_HaeModule_R44\generator\AUTOSAR_Crypto_76_HaeModule_ECU_Configuration_PDF.arxml, Static_Code\Modules\Csm_R44\generator\Csm_ECU_Configuration_PDF.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml], SwcdInputs=[Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml]}
+2025-10-20 16:26:40,665 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,665 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,665 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CodeInputs in YML file. Default value is [Configuration\Ecu\Ecud_CryIf.arxml, Configuration\Ecu\Ecud_Crypto_76_HaeModule.arxml, Configuration\Ecu\Ecud_Csm.arxml, Configuration\Ecu\Ecud_Dcm.arxml, Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_CryIf.arxml, Generated\Bsw_Output\bswmd\Bswmd_Crypto_76_HaeModule.arxml, Generated\Bsw_Output\bswmd\Bswmd_Csm.arxml, Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml, Static_Code\Modules\CryIf_R44\generator\CryIf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Crypto_76_HaeModule_R44\generator\AUTOSAR_Crypto_76_HaeModule_ECU_Configuration_PDF.arxml, Static_Code\Modules\Csm_R44\generator\Csm_ECU_Configuration_PDF.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,665 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option SwcdInputs in YML file. Default value is [Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml]
+2025-10-20 16:26:40,669 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,673 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option Fota in YML file. Default value is {DefaultInputs=[Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml], CodeInputs=[Configuration\Ecu\Ecud_CryIf.arxml, Configuration\Ecu\Ecud_Crypto_76_HaeModule.arxml, Configuration\Ecu\Ecud_Csm.arxml, Configuration\Ecu\Ecud_Dcm.arxml, Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_CryIf.arxml, Generated\Bsw_Output\bswmd\Bswmd_Crypto_76_HaeModule.arxml, Generated\Bsw_Output\bswmd\Bswmd_Csm.arxml, Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml, Static_Code\Modules\CryIf_R44\generator\CryIf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Crypto_76_HaeModule_R44\generator\AUTOSAR_Crypto_76_HaeModule_ECU_Configuration_PDF.arxml, Static_Code\Modules\Csm_R44\generator\Csm_ECU_Configuration_PDF.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml], SwcdInputs=[Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml]}
+2025-10-20 16:26:40,674 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,674 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,674 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CodeInputs in YML file. Default value is [Configuration\Ecu\Ecud_CryIf.arxml, Configuration\Ecu\Ecud_Crypto_76_HaeModule.arxml, Configuration\Ecu\Ecud_Csm.arxml, Configuration\Ecu\Ecud_Dcm.arxml, Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_CryIf.arxml, Generated\Bsw_Output\bswmd\Bswmd_Crypto_76_HaeModule.arxml, Generated\Bsw_Output\bswmd\Bswmd_Csm.arxml, Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml, Static_Code\Modules\CryIf_R44\generator\CryIf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Crypto_76_HaeModule_R44\generator\AUTOSAR_Crypto_76_HaeModule_ECU_Configuration_PDF.arxml, Static_Code\Modules\Csm_R44\generator\Csm_ECU_Configuration_PDF.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,674 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option SwcdInputs in YML file. Default value is [Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml]
+2025-10-20 16:26:40,679 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,685 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option Fota in YML file. Default value is {DefaultInputs=[Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml], CodeInputs=[Configuration\Ecu\Ecud_CryIf.arxml, Configuration\Ecu\Ecud_Crypto_76_HaeModule.arxml, Configuration\Ecu\Ecud_Csm.arxml, Configuration\Ecu\Ecud_Dcm.arxml, Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_CryIf.arxml, Generated\Bsw_Output\bswmd\Bswmd_Crypto_76_HaeModule.arxml, Generated\Bsw_Output\bswmd\Bswmd_Csm.arxml, Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml, Static_Code\Modules\CryIf_R44\generator\CryIf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Crypto_76_HaeModule_R44\generator\AUTOSAR_Crypto_76_HaeModule_ECU_Configuration_PDF.arxml, Static_Code\Modules\Csm_R44\generator\Csm_ECU_Configuration_PDF.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml], SwcdInputs=[Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml]}
+2025-10-20 16:26:40,685 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,687 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,687 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CodeInputs in YML file. Default value is [Configuration\Ecu\Ecud_CryIf.arxml, Configuration\Ecu\Ecud_Crypto_76_HaeModule.arxml, Configuration\Ecu\Ecud_Csm.arxml, Configuration\Ecu\Ecud_Dcm.arxml, Configuration\Ecu\Ecud_Mem_76_Pfls.arxml, Generated\Bsw_Output\bswmd\Bswmd_CryIf.arxml, Generated\Bsw_Output\bswmd\Bswmd_Crypto_76_HaeModule.arxml, Generated\Bsw_Output\bswmd\Bswmd_Csm.arxml, Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml, Static_Code\Modules\CryIf_R44\generator\CryIf_ECU_Configuration_PDF.arxml, Static_Code\Modules\Crypto_76_HaeModule_R44\generator\AUTOSAR_Crypto_76_HaeModule_ECU_Configuration_PDF.arxml, Static_Code\Modules\Csm_R44\generator\Csm_ECU_Configuration_PDF.arxml, Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,687 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option SwcdInputs in YML file. Default value is [Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml]
+2025-10-20 16:26:40,691 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Ecu\Ecud_Fota.arxml, Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:40,693 [WARN] c.autron.odin.generator.core.logging.LogForModule - WRN000011: The input files below may be ignored as not found: 
+Generated\Bsw_Output\bswmd\Bswmd_CryIf.arxml, 
+Generated\Bsw_Output\bswmd\Bswmd_Csm.arxml, 
+Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml
+2025-10-20 16:26:40,693 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total input files: 12
+2025-10-20 16:26:40,693 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Fota.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_CryIf.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Crypto_76_HaeModule.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Csm.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Dcm.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Mem_76_Pfls.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\bswmd\Bswmd_Crypto_76_HaeModule.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\CryIf_R44\generator\CryIf_ECU_Configuration_PDF.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Crypto_76_HaeModule_R44\generator\AUTOSAR_Crypto_76_HaeModule_ECU_Configuration_PDF.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Csm_R44\generator\Csm_ECU_Configuration_PDF.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml
+
+2025-10-20 16:26:40,700 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Fota.arxml
+2025-10-20 16:26:40,702 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Fota_R44\generator\Fota_ECU_Configuration_PDF.arxml
+2025-10-20 16:26:40,702 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_CryIf.arxml
+2025-10-20 16:26:40,702 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Crypto_76_HaeModule.arxml
+2025-10-20 16:26:40,702 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Dcm.arxml
+2025-10-20 16:26:40,702 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Csm.arxml
+2025-10-20 16:26:40,702 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\bswmd\Bswmd_Crypto_76_HaeModule.arxml
+2025-10-20 16:26:40,702 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_Mem_76_Pfls.arxml
+2025-10-20 16:26:40,720 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\CryIf_R44\generator\CryIf_ECU_Configuration_PDF.arxml
+2025-10-20 16:26:40,720 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Crypto_76_HaeModule_R44\generator\AUTOSAR_Crypto_76_HaeModule_ECU_Configuration_PDF.arxml
+2025-10-20 16:26:40,733 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Mem_R44\generator\Mem_76_Pfls_ECU_Configuration_PDF.arxml
+2025-10-20 16:26:40,733 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\Csm_R44\generator\Csm_ECU_Configuration_PDF.arxml
+2025-10-20 16:26:40,766 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total Resource Set Size [URI]: 12
+2025-10-20 16:26:40,766 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/Fota_R44/generator/Fota_ECU_Configuration_PDF.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_CryIf.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_Fota.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_Csm.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_Crypto_76_HaeModule.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Generated/Bsw_Output/bswmd/Bswmd_Crypto_76_HaeModule.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/CryIf_R44/generator/CryIf_ECU_Configuration_PDF.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_Mem_76_Pfls.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/Crypto_76_HaeModule_R44/generator/AUTOSAR_Crypto_76_HaeModule_ECU_Configuration_PDF.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_Dcm.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/Mem_R44/generator/Mem_76_Pfls_ECU_Configuration_PDF.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/Csm_R44/generator/Csm_ECU_Configuration_PDF.arxml
+
+2025-10-20 16:26:40,769 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - INF000000: [Fota] Load Input Files SUCCESS in 111 ms
+2025-10-20 16:26:50,851 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:26:50,851 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [Fota] Module Generator initialize start
+2025-10-20 16:26:50,878 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Dem with version 3.0.1.1
+2025-10-20 16:26:50,879 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanTrcv with version 2.0.0.0
+2025-10-20 16:26:50,879 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanSM with version 2.0.0.0
+2025-10-20 16:26:50,879 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Os with version 2.0.0.1
+2025-10-20 16:26:50,879 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module PduR with version 2.0.0.0
+2025-10-20 16:26:50,879 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Det with version 2.0.0.0
+2025-10-20 16:26:50,879 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module IoHwAb with version 2.0.0.0
+2025-10-20 16:26:50,879 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Dcm with version 2.0.1.1
+2025-10-20 16:26:50,883 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Fota with version 2.1.2.0
+2025-10-20 16:26:50,883 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanCM with version 2.0.0.0
+2025-10-20 16:26:50,883 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Csm with version 2.0.0.0
+2025-10-20 16:26:50,883 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanTp with version 2.0.1.0
+2025-10-20 16:26:50,883 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module WdgIf with version 2.0.0.1
+2025-10-20 16:26:50,883 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Com with version 2.0.0.0
+2025-10-20 16:26:50,885 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module NvM with version 2.0.2.0
+2025-10-20 16:26:50,885 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Crc with version 2.0.0.0
+2025-10-20 16:26:50,886 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanIf with version 2.0.0.0
+2025-10-20 16:26:50,886 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module FiM with version 2.0.0.0
+2025-10-20 16:26:50,886 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CryIf with version 2.0.0.1
+2025-10-20 16:26:50,886 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Nm with version 2.0.0.0
+2025-10-20 16:26:50,886 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module MemIf with version 2.0.1.0
+2025-10-20 16:26:50,886 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module ComM with version 2.0.1.0
+2025-10-20 16:26:50,886 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module WdgM with version 2.0.1.1
+2025-10-20 16:26:50,886 [INFO] c.a.o.g.core.module.provider.BswGeneratorRegistry - Get module [Fota] with version 2.1.2.0
+2025-10-20 16:26:50,898 [INFO] c.autron.odin.generator.core.logging.LogForModule - 
+****************************************************************************************
+*                         HYUNDAI AUTOEVER Corp.                                       *
+*          AUTOSAR Fota Generation Tool Version 2.1.2.0 [30-Jun-2025]                  *
+*                    AUTOSAR Architecture Version 4.4.0.                               *
+****************************************************************************************
+
+2025-10-20 16:26:50,899 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Executing with FW version: 1.2.6.2
+2025-10-20 16:26:50,899 [INFO] com.autron.odin.generator.core.BswCodeGenModule - INF000000: Execute module: Fota, version: 2.1.2.0 started at 30-Jun-2025
+2025-10-20 16:26:50,899 [INFO] com.autron.odin.generator.core.BswCodeGenModule - START Module: Fota, version: 2.1.2.0
+2025-10-20 16:26:50,899 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Module options: 0 
+ {}
+2025-10-20 16:26:50,899 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Code Generator is loading all the required files.
+2025-10-20 16:26:50,908 [INFO] c.autron.odin.generator.core.logging.LogForModule - excuteGenerateFile init
+2025-10-20 16:26:50,908 [INFO] com.autron.odin.generator.core.module.ABaseModule - Start Fota set ABaseModule FileGenerator Settings
+2025-10-20 16:26:50,967 [INFO] com.autron.odin.generator.core.module.ABaseModule - End ABaseModule FileGenerator Settings...
+2025-10-20 16:26:50,967 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [Fota] Module Generator initialization SUCCESS
+2025-10-20 16:26:55,179 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - ________________________________________________________________________________
+2025-10-20 16:26:55,179 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - [Fota] Generate BSWMD File...
+2025-10-20 16:26:55,179 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - Starting BSWMD generation...
+2025-10-20 16:26:55,204 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\bswmd\Bswmd_Fota.arxml successfully!
+2025-10-20 16:26:55,216 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - Generate BSWMD has FINISHED.
+2025-10-20 16:26:55,216 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - INF000000: [Fota] BSWMD File Generation SUCCESS in 37 ms
+2025-10-20 16:27:01,123 [INFO] com.autron.odin.generator.core.BswCodeGenSwcd - ________________________________________________________________________________
+2025-10-20 16:27:01,125 [INFO] com.autron.odin.generator.core.BswCodeGenSwcd - [Fota] Generate SWCD File...
+2025-10-20 16:27:01,125 [INFO] com.autron.odin.generator.core.BswCodeGenSwcd - Starting SWCD generation...
+2025-10-20 16:27:01,138 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\swcd\Swcd_Bsw_Fota.arxml successfully!
+2025-10-20 16:27:01,138 [INFO] com.autron.odin.generator.core.BswCodeGenSwcd - Generate SWCD has FINISHED.
+2025-10-20 16:27:01,138 [INFO] com.autron.odin.generator.core.BswCodeGenSwcd - INF000000: [Fota] SWCD File Generation SUCCESS in 15 ms
+2025-10-20 16:27:04,135 [INFO] c.autron.odin.generator.core.BswModuleValidation - [Fota] Module Validation start
+2025-10-20 16:27:04,135 [INFO] c.autron.odin.generator.core.BswModuleValidation - Starting Validation...
+2025-10-20 16:27:04,135 [INFO] com.autron.odin.generator.core.module.ABaseModule - Starting validation for module: Fota
+2025-10-20 16:27:04,135 [INFO] com.autron.odin.generator.core.module.ABaseModule - [Fota] Generic Validation start
+2025-10-20 16:27:04,135 [INFO] com.autron.odin.generator.core.module.ABaseModule - [Fota] Module Specific Validation start
+2025-10-20 16:27:04,146 [INFO] com.autron.odin.generator.core.module.ABaseModule - [Fota] Generic Validation SUCCESS in 11 ms
+2025-10-20 16:27:04,149 [INFO] com.autron.odin.generator.core.module.ABaseModule - [Fota] Module Specific Validation SUCCESS in 14 ms
+2025-10-20 16:27:04,149 [INFO] com.autron.odin.generator.core.module.ABaseModule - Validation completed successfully for module 'Fota' in 14ms
+2025-10-20 16:27:04,149 [INFO] c.autron.odin.generator.core.BswModuleValidation - INF000000: [Fota] Validation SUCCESS in 14 ms
+2025-10-20 16:27:08,526 [INFO] com.autron.odin.generator.core.BswCodeGenCode - ________________________________________________________________________________
+2025-10-20 16:27:08,526 [INFO] com.autron.odin.generator.core.BswCodeGenCode - [Fota] Generate CODE File...
+2025-10-20 16:27:08,564 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\src\Fota_Cfg.c successfully!
+2025-10-20 16:27:08,592 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\inc\Fota_Cfg.h successfully!
+2025-10-20 16:27:08,592 [INFO] com.autron.odin.generator.core.BswCodeGenCode - INF000000: [Fota] CODE Files Generation SUCCESS in 66 ms

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00047.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="bae9fa0d-6b69-4474-9ffb-3e5a00ba6f8a">
+      <SHORT-NAME>DataTransformation</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="897256e5-73dc-432d-b10c-aa3fd4f68497">
+          <SHORT-NAME>XF_FD_CAN_1</SHORT-NAME>
+          <ADMIN-DATA>
+            <LANGUAGE>FOR-ALL</LANGUAGE>
+            <SDGS>
+              <SDG GID="DB_File">
+                <SD GID="DB_File">\e_estec_avas_asr_swp_app\Configuration\System\DBImport\FD_CAN_1.arxml</SD>
+              </SDG>
+            </SDGS>
+          </ADMIN-DATA>
+          <ELEMENTS>
+            <DATA-TRANSFORMATION-SET UUID="cc34de53-fd81-484d-a479-8df6ce98a857">
+              <SHORT-NAME>XfSetRx_FD_CAN_1_P5_Length_32</SHORT-NAME>
+              <DATA-TRANSFORMATIONS>
+                <DATA-TRANSFORMATION UUID="30e65c48-9e09-4639-a9a3-7d80b2c06d27">
+                  <SHORT-NAME>XfRx_FD_CAN_1_P5_Length_32</SHORT-NAME>
+                  <EXECUTE-DESPITE-DATA-UNAVAILABILITY>true</EXECUTE-DESPITE-DATA-UNAVAILABILITY>
+                  <TRANSFORMER-CHAIN-REFS>
+                    <TRANSFORMER-CHAIN-REF DEST="TRANSFORMATION-TECHNOLOGY">/DataTransformation/XF_FD_CAN_1/XfSetRx_FD_CAN_1_P5_Length_32/XfTechRx_E2EXf_P5_Length_32</TRANSFORMER-CHAIN-REF>
+                    <TRANSFORMER-CHAIN-REF DEST="TRANSFORMATION-TECHNOLOGY">/DataTransformation/XF_FD_CAN_1/XfSetRx_FD_CAN_1_P5_Length_32/XfTechRx_ComXf_P5_Length_32</TRANSFORMER-CHAIN-REF>
+                  </TRANSFORMER-CHAIN-REFS>
+                </DATA-TRANSFORMATION>
+              </DATA-TRANSFORMATIONS>
+              <TRANSFORMATION-TECHNOLOGYS>
+                <TRANSFORMATION-TECHNOLOGY UUID="2e0b855a-1761-4c12-b094-dd90c4b6caa0">
+                  <SHORT-NAME>XfTechRx_ComXf_P5_Length_32</SHORT-NAME>
+                  <BUFFER-PROPERTIES>
+                    <BUFFER-COMPUTATION>
+                      <COMPU-RATIONAL-COEFFS>
+                        <COMPU-NUMERATOR>
+                          <V>32</V>
+                          <V>0</V>
+                        </COMPU-NUMERATOR>
+                        <COMPU-DENOMINATOR>
+                          <V>1</V>
+                        </COMPU-DENOMINATOR>
+                      </COMPU-RATIONAL-COEFFS>
+                    </BUFFER-COMPUTATION>
+                    <HEADER-LENGTH>0</HEADER-LENGTH>
+                    <IN-PLACE>false</IN-PLACE>
+                  </BUFFER-PROPERTIES>
+                  <HAS-INTERNAL-STATE>true</HAS-INTERNAL-STATE>
+                  <NEEDS-ORIGINAL-DATA>false</NEEDS-ORIGINAL-DATA>
+                  <PROTOCOL>COMBased</PROTOCOL>
+                  <TRANSFORMER-CLASS>SERIALIZER</TRANSFORMER-CLASS>
+                  <VERSION>1.0.0</VERSION>
+                </TRANSFORMATION-TECHNOLOGY>
+                <TRANSFORMATION-TECHNOLOGY UUID="48d377ca-fe05-4959-89e3-67dd9a54d37c">
+                  <SHORT-NAME>XfTechRx_E2EXf_P5_Length_32</SHORT-NAME>
+                  <BUFFER-PROPERTIES>
+                    <BUFFER-COMPUTATION>
+                      <COMPU-RATIONAL-COEFFS>
+                        <COMPU-NUMERATOR>
+                          <V>0</V>
+                          <V>1</V>
+                        </COMPU-NUMERATOR>
+                        <COMPU-DENOMINATOR>
+                          <V>1</V>
+                        </COMPU-DENOMINATOR>
+                      </COMPU-RATIONAL-COEFFS>
+                    </BUFFER-COMPUTATION>
+                    <HEADER-LENGTH>0</HEADER-LENGTH>
+                    <IN-PLACE>false</IN-PLACE>
+                  </BUFFER-PROPERTIES>
+                  <HAS-INTERNAL-STATE>true</HAS-INTERNAL-STATE>
+                  <NEEDS-ORIGINAL-DATA>false</NEEDS-ORIGINAL-DATA>
+                  <PROTOCOL>E2E</PROTOCOL>
+                  <TRANSFORMATION-DESCRIPTIONS>
+                    <END-TO-END-TRANSFORMATION-DESCRIPTION>
+                      <MAX-DELTA-COUNTER>10</MAX-DELTA-COUNTER>
+                      <MAX-ERROR-STATE-INIT>0</MAX-ERROR-STATE-INIT>
+                      <MAX-ERROR-STATE-INVALID>0</MAX-ERROR-STATE-INVALID>
+                      <MAX-ERROR-STATE-VALID>0</MAX-ERROR-STATE-VALID>
+                      <MIN-OK-STATE-INIT>1</MIN-OK-STATE-INIT>
+                      <MIN-OK-STATE-INVALID>1</MIN-OK-STATE-INVALID>
+                      <MIN-OK-STATE-VALID>1</MIN-OK-STATE-VALID>
+                      <OFFSET>0</OFFSET>
+                      <PROFILE-NAME>PROFILE_05</PROFILE-NAME>
+                      <UPPER-HEADER-BITS-TO-SHIFT>0</UPPER-HEADER-BITS-TO-SHIFT>
+                      <WINDOW-SIZE>1</WINDOW-SIZE>
+                    </END-TO-END-TRANSFORMATION-DESCRIPTION>
+                  </TRANSFORMATION-DESCRIPTIONS>
+                  <TRANSFORMER-CLASS>SAFETY</TRANSFORMER-CLASS>
+                  <VERSION>1.0.0</VERSION>
+                </TRANSFORMATION-TECHNOLOGY>
+              </TRANSFORMATION-TECHNOLOGYS>
+            </DATA-TRANSFORMATION-SET>
+            <DATA-TRANSFORMATION-SET UUID="61658b11-4a38-4a7c-95b6-0fc5ec91a498">
+              <SHORT-NAME>XfSetTx_FD_CAN_1_P5_Length_16</SHORT-NAME>
+              <DATA-TRANSFORMATIONS>
+                <DATA-TRANSFORMATION UUID="e9d110ad-e895-4161-b988-9185307fc445">
+                  <SHORT-NAME>XfTx_FD_CAN_1_P5_Length_16</SHORT-NAME>
+                  <EXECUTE-DESPITE-DATA-UNAVAILABILITY>true</EXECUTE-DESPITE-DATA-UNAVAILABILITY>
+                  <TRANSFORMER-CHAIN-REFS>
+                    <TRANSFORMER-CHAIN-REF DEST="TRANSFORMATION-TECHNOLOGY">/DataTransformation/XF_FD_CAN_1/XfSetTx_FD_CAN_1_P5_Length_16/XfTechTx_ComXf_P5_Length_16</TRANSFORMER-CHAIN-REF>
+                    <TRANSFORMER-CHAIN-REF DEST="TRANSFORMATION-TECHNOLOGY">/DataTransformation/XF_FD_CAN_1/XfSetTx_FD_CAN_1_P5_Length_16/XfTechTx_E2EXf_P5_Length_16</TRANSFORMER-CHAIN-REF>
+                  </TRANSFORMER-CHAIN-REFS>
+                </DATA-TRANSFORMATION>
+              </DATA-TRANSFORMATIONS>
+              <TRANSFORMATION-TECHNOLOGYS>
+                <TRANSFORMATION-TECHNOLOGY UUID="dba8f083-7cc8-45d9-a758-fe033029bba7">
+                  <SHORT-NAME>XfTechTx_ComXf_P5_Length_16</SHORT-NAME>
+                  <BUFFER-PROPERTIES>
+                    <BUFFER-COMPUTATION>
+                      <COMPU-RATIONAL-COEFFS>
+                        <COMPU-NUMERATOR>
+                          <V>16</V>
+                          <V>0</V>
+                        </COMPU-NUMERATOR>
+                        <COMPU-DENOMINATOR>
+                          <V>1</V>
+                        </COMPU-DENOMINATOR>
+                      </COMPU-RATIONAL-COEFFS>
+                    </BUFFER-COMPUTATION>
+                    <HEADER-LENGTH>0</HEADER-LENGTH>
+                    <IN-PLACE>false</IN-PLACE>
+                  </BUFFER-PROPERTIES>
+                  <HAS-INTERNAL-STATE>true</HAS-INTERNAL-STATE>
+                  <NEEDS-ORIGINAL-DATA>false</NEEDS-ORIGINAL-DATA>
+                  <PROTOCOL>COMBased</PROTOCOL>
+                  <TRANSFORMER-CLASS>SERIALIZER</TRANSFORMER-CLASS>
+                  <VERSION>1.0.0</VERSION>
+                </TRANSFORMATION-TECHNOLOGY>
+                <TRANSFORMATION-TECHNOLOGY UUID="cc2e4daf-67cb-4776-9a2f-79b72381a242">
+                  <SHORT-NAME>XfTechTx_E2EXf_P5_Length_16</SHORT-NAME>
+                  <BUFFER-PROPERTIES>
+                    <BUFFER-COMPUTATION>
+                      <COMPU-RATIONAL-COEFFS>
+                        <COMPU-NUMERATOR>
+                          <V>0</V>
+                          <V>1</V>
+                        </COMPU-NUMERATOR>
+                        <COMPU-DENOMINATOR>
+                          <V>1</V>
+                        </COMPU-DENOMINATOR>
+                      </COMPU-RATIONAL-COEFFS>
+                    </BUFFER-COMPUTATION>
+                    <HEADER-LENGTH>0</HEADER-LENGTH>
+                    <IN-PLACE>false</IN-PLACE>
+                  </BUFFER-PROPERTIES>
+                  <HAS-INTERNAL-STATE>true</HAS-INTERNAL-STATE>
+                  <NEEDS-ORIGINAL-DATA>false</NEEDS-ORIGINAL-DATA>
+                  <PROTOCOL>E2E</PROTOCOL>
+                  <TRANSFORMATION-DESCRIPTIONS>
+                    <END-TO-END-TRANSFORMATION-DESCRIPTION>
+                      <MAX-DELTA-COUNTER>10</MAX-DELTA-COUNTER>
+                      <MAX-ERROR-STATE-INIT>0</MAX-ERROR-STATE-INIT>
+                      <MAX-ERROR-STATE-INVALID>0</MAX-ERROR-STATE-INVALID>
+                      <MAX-ERROR-STATE-VALID>0</MAX-ERROR-STATE-VALID>
+                      <MIN-OK-STATE-INIT>1</MIN-OK-STATE-INIT>
+                      <MIN-OK-STATE-INVALID>1</MIN-OK-STATE-INVALID>
+                      <MIN-OK-STATE-VALID>1</MIN-OK-STATE-VALID>
+                      <OFFSET>0</OFFSET>
+                      <PROFILE-NAME>PROFILE_05</PROFILE-NAME>
+                      <UPPER-HEADER-BITS-TO-SHIFT>0</UPPER-HEADER-BITS-TO-SHIFT>
+                      <WINDOW-SIZE>1</WINDOW-SIZE>
+                    </END-TO-END-TRANSFORMATION-DESCRIPTION>
+                  </TRANSFORMATION-DESCRIPTIONS>
+                  <TRANSFORMER-CLASS>SAFETY</TRANSFORMER-CLASS>
+                  <VERSION>1.0.0</VERSION>
+                </TRANSFORMATION-TECHNOLOGY>
+              </TRANSFORMATION-TECHNOLOGYS>
+            </DATA-TRANSFORMATION-SET>
+          </ELEMENTS>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>
+

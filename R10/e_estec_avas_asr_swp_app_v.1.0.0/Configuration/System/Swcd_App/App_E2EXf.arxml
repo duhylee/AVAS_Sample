@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00047.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="6016d021-6f21-441f-81c5-e1f74e84ef3d">
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="48e50eb9-c85e-469b-9e87-47d660985ce7">
+          <SHORT-NAME>ApComponents</SHORT-NAME>
+          <ELEMENTS>
+            <APPLICATION-SW-COMPONENT-TYPE UUID="fbf1dad0-a95f-49cb-93a4-c746b6066b9a">
+              <SHORT-NAME>SWC_E2EXf</SHORT-NAME>
+              <PORTS>
+                <P-PORT-PROTOTYPE UUID="bb0f8f6c-ce68-4311-b6a6-416e1e36cbe8">
+                  <SHORT-NAME>Gr_MsgGr_E2E_FD_CAN_1_VESS_01_1000ms</SHORT-NAME>
+                  <PROVIDED-COM-SPECS>
+                    <NONQUEUED-SENDER-COM-SPEC>
+                      <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/DBCImport/INTERFACES/Gr_MsgGr_E2E_FD_CAN_1_VESS_01_1000ms/MsgGr_E2E_FD_CAN_1_VESS_01_1000ms</DATA-ELEMENT-REF>
+                      <USES-END-TO-END-PROTECTION>true</USES-END-TO-END-PROTECTION>
+                    </NONQUEUED-SENDER-COM-SPEC>
+                  </PROVIDED-COM-SPECS>
+                  <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/DBCImport/INTERFACES/Gr_MsgGr_E2E_FD_CAN_1_VESS_01_1000ms</PROVIDED-INTERFACE-TREF>
+                </P-PORT-PROTOTYPE>
+                <P-PORT-PROTOTYPE UUID="afd8d0bd-eb9a-4708-ab45-0958f282dad5">
+                  <SHORT-NAME>Gr_MsgGr_E2E_FD_CAN_1_VESS_02_200ms</SHORT-NAME>
+                  <PROVIDED-COM-SPECS>
+                    <NONQUEUED-SENDER-COM-SPEC>
+                      <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/DBCImport/INTERFACES/Gr_MsgGr_E2E_FD_CAN_1_VESS_02_200ms/MsgGr_E2E_FD_CAN_1_VESS_02_200ms</DATA-ELEMENT-REF>
+                      <USES-END-TO-END-PROTECTION>true</USES-END-TO-END-PROTECTION>
+                    </NONQUEUED-SENDER-COM-SPEC>
+                  </PROVIDED-COM-SPECS>
+                  <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/DBCImport/INTERFACES/Gr_MsgGr_E2E_FD_CAN_1_VESS_02_200ms</PROVIDED-INTERFACE-TREF>
+                </P-PORT-PROTOTYPE>
+                <R-PORT-PROTOTYPE UUID="25d2ca8b-4c69-4286-a551-c35327785147">
+                  <SHORT-NAME>Gr_MsgGr_E2E_FD_CAN_1_PDC_FD_15_300ms</SHORT-NAME>
+                  <REQUIRED-COM-SPECS>
+                    <NONQUEUED-RECEIVER-COM-SPEC>
+                      <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/DBCImport/INTERFACES/Gr_MsgGr_E2E_FD_CAN_1_PDC_FD_15_300ms/MsgGr_E2E_FD_CAN_1_PDC_FD_15_300ms</DATA-ELEMENT-REF>
+                    </NONQUEUED-RECEIVER-COM-SPEC>
+                  </REQUIRED-COM-SPECS>
+                  <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/DBCImport/INTERFACES/Gr_MsgGr_E2E_FD_CAN_1_PDC_FD_15_300ms</REQUIRED-INTERFACE-TREF>
+                </R-PORT-PROTOTYPE>
+              </PORTS>
+              <INTERNAL-BEHAVIORS>
+                <SWC-INTERNAL-BEHAVIOR UUID="8e0993bd-d188-4df5-afeb-3ab05b587ab4">
+                  <SHORT-NAME>InternalBehavior</SHORT-NAME>
+                  <EVENTS>
+                    <TIMING-EVENT UUID="d2ca24cf-cb6c-4eaf-b15b-ce67fa80576b">
+                      <SHORT-NAME>TE_Test_No1_runnable</SHORT-NAME>
+                      <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/AUTOSAR/ApComponents/SWC_E2EXf/InternalBehavior/Test_No1_runnable</START-ON-EVENT-REF>
+                      <PERIOD>0.1</PERIOD>
+                    </TIMING-EVENT>
+                  </EVENTS>
+                  <HANDLE-TERMINATION-AND-RESTART>NO-SUPPORT</HANDLE-TERMINATION-AND-RESTART>
+                  <RUNNABLES>
+                    <RUNNABLE-ENTITY UUID="522913b0-2fd8-422c-aef5-75518b722100">
+                      <SHORT-NAME>Test_No1_runnable</SHORT-NAME>
+                      <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                      <CAN-BE-INVOKED-CONCURRENTLY>false</CAN-BE-INVOKED-CONCURRENTLY>
+                      <DATA-SEND-POINTS>
+                        <VARIABLE-ACCESS UUID="ee0d7966-8700-4e00-96cd-9da1e44e3848">
+                          <SHORT-NAME>DSP_Test_No1_runnable_Gr_MsgGr_E2E_FD_CAN_1_VESS_01_1000ms_MsgGr_E2E_FD_CAN_1_VESS_01_1000ms</SHORT-NAME>
+                          <ACCESSED-VARIABLE>
+                            <AUTOSAR-VARIABLE-IREF>
+                              <PORT-PROTOTYPE-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/ApComponents/SWC_E2EXf/Gr_MsgGr_E2E_FD_CAN_1_VESS_01_1000ms</PORT-PROTOTYPE-REF>
+                              <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/DBCImport/INTERFACES/Gr_MsgGr_E2E_FD_CAN_1_VESS_01_1000ms/MsgGr_E2E_FD_CAN_1_VESS_01_1000ms</TARGET-DATA-PROTOTYPE-REF>
+                            </AUTOSAR-VARIABLE-IREF>
+                          </ACCESSED-VARIABLE>
+                          <SCOPE>COMMUNICATION-INTER-ECU</SCOPE>
+                        </VARIABLE-ACCESS>
+                      </DATA-SEND-POINTS>
+                      <SYMBOL>Test_No1_runnable</SYMBOL>
+                    </RUNNABLE-ENTITY>
+                  </RUNNABLES>
+                  <SUPPORTS-MULTIPLE-INSTANTIATION>false</SUPPORTS-MULTIPLE-INSTANTIATION>
+                </SWC-INTERNAL-BEHAVIOR>
+              </INTERNAL-BEHAVIORS>
+            </APPLICATION-SW-COMPONENT-TYPE>
+          </ELEMENTS>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>
+

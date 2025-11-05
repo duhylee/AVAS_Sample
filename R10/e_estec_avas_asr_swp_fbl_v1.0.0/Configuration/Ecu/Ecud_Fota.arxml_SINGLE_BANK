@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00047.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="a71105cd-57b1-4f7b-b410-3b454f2f67d1">
+      <SHORT-NAME>EcucModules</SHORT-NAME>
+      <ELEMENTS>
+        <ECUC-MODULE-CONFIGURATION-VALUES UUID="36e3f051-52b8-4bc4-9f31-9ae80510821f">
+          <SHORT-NAME>Fota</SHORT-NAME>
+          <DEFINITION-REF DEST="ECUC-MODULE-DEF">/AUTRON/Fota</DEFINITION-REF>
+          <IMPLEMENTATION-CONFIG-VARIANT>VARIANT-PRE-COMPILE</IMPLEMENTATION-CONFIG-VARIANT>
+          <MODULE-DESCRIPTION-REF DEST="BSW-IMPLEMENTATION">/Bsw_Fota/BswImplementation_Fota</MODULE-DESCRIPTION-REF>
+          <POST-BUILD-VARIANT-USED>false</POST-BUILD-VARIANT-USED>
+          <CONTAINERS>
+            <ECUC-CONTAINER-VALUE UUID="06e275a8-480b-489a-818c-72c9892bb763">
+              <SHORT-NAME>FotaGeneral</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                    <SD T="2022-05-31T17:34:28Z" GID="FotaDevErrorDetect">1</SD>
+                    <SD T="2023-09-20T11:30:56Z" GID="FotaUserIncludeFiles"/>
+                    <SD T="2023-03-30T15:56:54Z" GID="FotaMainfunctionPeriod">0.005</SD>
+                    <SD T="2022-12-30T11:03:35Z" GID="FotaMode">FBL_MODE</SD>
+                    <SD T="2022-11-18T15:38:45Z" GID="StartUpCommandAddress">0x7003BFF0</SD>
+                    <SD T="2022-11-18T15:38:51Z" GID="StartUpCommandValue">0xA5430911</SD>
+                    <SD T="2022-12-08T16:15:47Z" GID="FotaPartitionFlagSecurityValue">0x90482442</SD>
+                    <SD T="2023-02-28T12:43:09Z" GID="FotaCommonRAMAddress">0x2800A010</SD>
+                    <SD T="2025-09-26T18:13:05Z" GID="FotaTpBlockLength">514</SD>
+                    <SD T="2023-02-28T12:42:53Z" GID="FotaStartUpCommandAddress">0x2800A000</SD>
+                    <SD T="2022-12-29T13:07:56Z" GID="FotaVersionInfoAPI">0</SD>
+                    <SD T="2022-12-30T11:03:30Z" GID="FotaARMArchitectureEcu">1</SD>
+                    <SD T="2023-04-06T17:10:50Z" GID="FotaBootManagerEnable">1</SD>
+                    <SD T="2023-10-30T02:12:01Z" GID="FotaSoftwareVersionCheckEnable">0</SD>
+                    <SD T="2023-08-03T18:43:02Z" GID="FotaCpdKeyValue">0x19801217</SD>
+                    <SD T="2023-09-22T16:27:02Z" GID="FotaDownGradeProtection">0</SD>
+                    <SD T="2025-10-17T10:52:45Z" GID="FotaMcuMemoryAccessType">FOTA_SINGLE_TYPE</SD>
+                    <SD T="2025-09-26T18:07:07Z" GID="FotaStandardSupport">FOTA_OTA_ES98765_01</SD>
+                    <SD T="2023-10-11T20:07:18Z" GID="FotaVersionLengthMaximum">0x7F</SD>
+                    <SD T="2023-10-30T00:12:14Z" GID="FotaLargeSector">0</SD>
+                    <SD T="2025-07-14T17:02:20Z" GID="FotaLzmaUsed">0</SD>
+                    <SD T="2025-07-14T17:02:27Z" GID="DcmDslConnection">/AUTRON/Dcm/DcmConfigSet/DcmDsl/Dcm_DiagCom_Protocol/UDS_ON_CAN</SD>
+                    <SD T="2025-07-14T17:02:34Z" GID="FotaDowngradeProtection">0</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Fota/FotaGeneral</DEFINITION-REF>
+              <PARAMETER-VALUES>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaDevErrorDetect</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-FLOAT-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaMainfunctionPeriod</DEFINITION-REF>
+                  <VALUE>0.005</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-TEXTUAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaMode</DEFINITION-REF>
+                  <VALUE>FBL_MODE</VALUE>
+                </ECUC-TEXTUAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaStartUpCommandAddress</DEFINITION-REF>
+                  <VALUE>0x2800A000</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaStartUpCommandValue</DEFINITION-REF>
+                  <VALUE>0xA5430911</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaPartitionFlagSecurityValue</DEFINITION-REF>
+                  <VALUE>0x90482442</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaCommonRAMAddress</DEFINITION-REF>
+                  <VALUE>0x2800A010</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaTpBlockLength</DEFINITION-REF>
+                  <VALUE>514</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaVersionInfoAPI</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaARMArchitectureEcu</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaBootManagerEnable</DEFINITION-REF>
+                  <VALUE>1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaCpdKeyValue</DEFINITION-REF>
+                  <VALUE>0x19801217</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-TEXTUAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaMcuMemoryAccessType</DEFINITION-REF>
+                  <VALUE>FOTA_SINGLE_TYPE</VALUE>
+                </ECUC-TEXTUAL-PARAM-VALUE>
+                <ECUC-TEXTUAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaStandardSupport</DEFINITION-REF>
+                  <VALUE>FOTA_OTA_ES98765_01</VALUE>
+                </ECUC-TEXTUAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaVersionLengthMaximum</DEFINITION-REF>
+                  <VALUE>0x7F</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaLargeSector</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaLzmaUsed</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Fota/FotaGeneral/FotaDowngradeProtection</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+              </PARAMETER-VALUES>
+              <REFERENCE-VALUES>
+                <ECUC-REFERENCE-VALUE>
+                  <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Fota/FotaGeneral/DcmDslConnection</DEFINITION-REF>
+                  <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/AUTRON/Dcm/DcmConfigSet/DcmDsl/Dcm_DiagCom_Protocol/UDS_ON_CAN</VALUE-REF>
+                </ECUC-REFERENCE-VALUE>
+              </REFERENCE-VALUES>
+            </ECUC-CONTAINER-VALUE>
+            <ECUC-CONTAINER-VALUE UUID="afd3a659-c043-4ea1-9514-9731e98c0379">
+              <SHORT-NAME>FotaSwUnit_RTSW</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="ODIN_WRITER_TYPE:DEFAULT_CONFIGURED">
+                    <SD T="2022-10-20T22:16:50Z" GID="FotaUnitId">0</SD>
+                  </SDG>
+                  <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                    <SD T="2023-09-21T23:38:03Z" GID="FotaEcuSwUnit">0xF1B1</SD>
+                    <SD T="2023-03-20T13:34:52Z" GID="FotaSoftwareType">FOTA_RTSW_TYPE</SD>
+                    <SD T="2023-08-01T15:26:59Z" GID="FotaMemDriverRef">/EcucModules/Mem_76_Pfls/MemInstance0</SD>
+                    <SD T="2023-09-21T23:37:53Z" GID="FotaSwUnitIndex">0</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Fota/FotaSwUnit</DEFINITION-REF>
+              <PARAMETER-VALUES>
+                <ECUC-TEXTUAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaSoftwareType</DEFINITION-REF>
+                  <VALUE>FOTA_RTSW_TYPE</VALUE>
+                </ECUC-TEXTUAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaSwUnitIndex</DEFINITION-REF>
+                  <VALUE>0</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+                <ECUC-NUMERICAL-PARAM-VALUE>
+                  <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaEcuSwUnit</DEFINITION-REF>
+                  <VALUE>0xF1B1</VALUE>
+                </ECUC-NUMERICAL-PARAM-VALUE>
+              </PARAMETER-VALUES>
+              <REFERENCE-VALUES>
+                <ECUC-REFERENCE-VALUE>
+                  <DEFINITION-REF DEST="ECUC-CHOICE-REFERENCE-DEF">/AUTRON/Fota/FotaSwUnit/FotaMemDriverRef</DEFINITION-REF>
+                  <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/EcucModules/Mem_76_Pfls/MemInstance0</VALUE-REF>
+                </ECUC-REFERENCE-VALUE>
+              </REFERENCE-VALUES>
+              <SUB-CONTAINERS>
+                <ECUC-CONTAINER-VALUE UUID="71765c99-6722-4819-aa5b-ce172660fa19">
+                  <SHORT-NAME>FotaBlockInfo</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                        <SD T="2023-09-21T23:38:54Z" GID="ModuleInfoAddress">0x10058800</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo</DEFINITION-REF>
+                  <PARAMETER-VALUES>
+                    <ECUC-NUMERICAL-PARAM-VALUE>
+                      <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/ModuleInfoAddress</DEFINITION-REF>
+                      <VALUE>0x10058800</VALUE>
+                    </ECUC-NUMERICAL-PARAM-VALUE>
+                  </PARAMETER-VALUES>
+                  <SUB-CONTAINERS>
+                    <ECUC-CONTAINER-VALUE UUID="3e438d84-5e62-4c2f-9284-1e51d8c1475a">
+                      <SHORT-NAME>FotaBlock0_Fw0</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2022-11-17T11:16:05Z" GID="BlockType">FIRMWARE</SD>
+                            <SD T="2025-10-17T10:14:14Z" GID="BlockIndex">0</SD>
+                            <SD T="2023-03-14T16:33:12Z" GID="BlockStartAddress">0x10058000</SD>
+                            <SD T="2023-10-30T00:12:36Z" GID="BlockEndAddress">0x100588FF</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockType</DEFINITION-REF>
+                          <VALUE>FIRMWARE</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockIndex</DEFINITION-REF>
+                          <VALUE>0</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockStartAddress</DEFINITION-REF>
+                          <VALUE>0x10058000</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockEndAddress</DEFINITION-REF>
+                          <VALUE>0x100588FF</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                      <SUB-CONTAINERS>
+                        <ECUC-CONTAINER-VALUE UUID="abd1835b-00ea-47bc-a9c9-fe3a64483218">
+                          <SHORT-NAME>BlockProcessing</SHORT-NAME>
+                          <ADMIN-DATA>
+                            <SDGS>
+                              <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                                <SD T="2025-10-17T10:12:38Z" GID="IsEncrypted">0</SD>
+                                <SD T="2025-10-17T10:12:55Z" GID="CsmDecryptionAlgo"/>
+                              </SDG>
+                            </SDGS>
+                          </ADMIN-DATA>
+                          <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockProcessing</DEFINITION-REF>
+                          <PARAMETER-VALUES>
+                            <ECUC-NUMERICAL-PARAM-VALUE>
+                              <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockProcessing/IsEncrypted</DEFINITION-REF>
+                              <VALUE>0</VALUE>
+                            </ECUC-NUMERICAL-PARAM-VALUE>
+                          </PARAMETER-VALUES>
+                        </ECUC-CONTAINER-VALUE>
+                      </SUB-CONTAINERS>
+                    </ECUC-CONTAINER-VALUE>
+                    <ECUC-CONTAINER-VALUE UUID="77d36c1f-77a2-4df2-95a3-6952d465c304">
+                      <SHORT-NAME>FotaBlock0_Fw1</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2022-11-17T11:16:07Z" GID="BlockType">FIRMWARE</SD>
+                            <SD T="2025-10-17T10:14:19Z" GID="BlockIndex">1</SD>
+                            <SD T="2023-03-14T16:34:14Z" GID="BlockStartAddress">0x10058C00</SD>
+                            <SD T="2024-04-03T19:00:33Z" GID="BlockEndAddress">0x101F7FFF</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockType</DEFINITION-REF>
+                          <VALUE>FIRMWARE</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockIndex</DEFINITION-REF>
+                          <VALUE>1</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockStartAddress</DEFINITION-REF>
+                          <VALUE>0x10058C00</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockEndAddress</DEFINITION-REF>
+                          <VALUE>0x101F7FFF</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                      <SUB-CONTAINERS>
+                        <ECUC-CONTAINER-VALUE UUID="3dc1b27c-cb68-42e9-b779-1127591cf3a0">
+                          <SHORT-NAME>BlockProcessing</SHORT-NAME>
+                          <ADMIN-DATA>
+                            <SDGS>
+                              <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                                <SD T="2025-10-17T10:12:46Z" GID="IsEncrypted">0</SD>
+                                <SD T="2025-10-17T10:12:50Z" GID="CsmDecryptionAlgo"/>
+                              </SDG>
+                            </SDGS>
+                          </ADMIN-DATA>
+                          <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockProcessing</DEFINITION-REF>
+                          <PARAMETER-VALUES>
+                            <ECUC-NUMERICAL-PARAM-VALUE>
+                              <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockProcessing/IsEncrypted</DEFINITION-REF>
+                              <VALUE>0</VALUE>
+                            </ECUC-NUMERICAL-PARAM-VALUE>
+                          </PARAMETER-VALUES>
+                        </ECUC-CONTAINER-VALUE>
+                      </SUB-CONTAINERS>
+                    </ECUC-CONTAINER-VALUE>
+                    <ECUC-CONTAINER-VALUE UUID="dedc6a5e-dc2f-46fb-b45b-a073e8c5533f">
+                      <SHORT-NAME>FotaBlock_Partition</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2022-11-17T11:17:03Z" GID="BlockType">PARTITION_FLAG</SD>
+                            <SD T="2025-10-17T10:14:23Z" GID="BlockIndex">3</SD>
+                            <SD T="2023-03-17T10:54:28Z" GID="BlockStartAddress">0x10058B00</SD>
+                            <SD T="2023-09-20T11:31:15Z" GID="BlockEndAddress">0x10058BFF</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockType</DEFINITION-REF>
+                          <VALUE>PARTITION_FLAG</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockIndex</DEFINITION-REF>
+                          <VALUE>3</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockStartAddress</DEFINITION-REF>
+                          <VALUE>0x10058B00</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockEndAddress</DEFINITION-REF>
+                          <VALUE>0x10058BFF</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                    </ECUC-CONTAINER-VALUE>
+                    <ECUC-CONTAINER-VALUE UUID="5aec1a44-5f2b-4014-97c9-6c665b7ad357">
+                      <SHORT-NAME>FotaBlock_CRC</SHORT-NAME>
+                      <ADMIN-DATA>
+                        <SDGS>
+                          <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                            <SD T="2025-10-17T10:14:02Z" GID="BlockType">CRC</SD>
+                            <SD T="2025-10-17T10:14:21Z" GID="BlockIndex">2</SD>
+                            <SD T="2025-10-17T10:17:15Z" GID="BlockStartAddress">0x10058810</SD>
+                            <SD T="2025-10-17T10:18:55Z" GID="BlockEndAddress">0x100588FF</SD>
+                          </SDG>
+                        </SDGS>
+                      </ADMIN-DATA>
+                      <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock</DEFINITION-REF>
+                      <PARAMETER-VALUES>
+                        <ECUC-TEXTUAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockType</DEFINITION-REF>
+                          <VALUE>CRC</VALUE>
+                        </ECUC-TEXTUAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockIndex</DEFINITION-REF>
+                          <VALUE>2</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockStartAddress</DEFINITION-REF>
+                          <VALUE>0x10058810</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                        <ECUC-NUMERICAL-PARAM-VALUE>
+                          <DEFINITION-REF DEST="ECUC-INTEGER-PARAM-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/BlockEndAddress</DEFINITION-REF>
+                          <VALUE>0x100588FF</VALUE>
+                        </ECUC-NUMERICAL-PARAM-VALUE>
+                      </PARAMETER-VALUES>
+                      <SUB-CONTAINERS>
+                        <ECUC-CONTAINER-VALUE UUID="0ba71437-9ee2-4dda-9da4-5f5c0ed557ac">
+                          <SHORT-NAME>VerificationInfo</SHORT-NAME>
+                          <ADMIN-DATA>
+                            <SDGS>
+                              <SDG GID="ODIN_WRITER_TYPE:USER_CONFIGURED">
+                                <SD T="2025-10-17T10:15:03Z" GID="TargetBlock">/EcucModules/Fota/FotaSwUnit_RTSW/FotaBlockInfo/FotaBlock0_Fw0,/EcucModules/Fota/FotaSwUnit_RTSW/FotaBlockInfo/FotaBlock0_Fw1</SD>
+                              </SDG>
+                            </SDGS>
+                          </ADMIN-DATA>
+                          <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/VerificationInfo</DEFINITION-REF>
+                          <REFERENCE-VALUES>
+                            <ECUC-REFERENCE-VALUE>
+                              <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/VerificationInfo/TargetBlock</DEFINITION-REF>
+                              <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/EcucModules/Fota/FotaSwUnit_RTSW/FotaBlockInfo/FotaBlock0_Fw0</VALUE-REF>
+                            </ECUC-REFERENCE-VALUE>
+                            <ECUC-REFERENCE-VALUE>
+                              <DEFINITION-REF DEST="ECUC-REFERENCE-DEF">/AUTRON/Fota/FotaSwUnit/FotaBlockInfo/FotaBlock/VerificationInfo/TargetBlock</DEFINITION-REF>
+                              <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/EcucModules/Fota/FotaSwUnit_RTSW/FotaBlockInfo/FotaBlock0_Fw1</VALUE-REF>
+                            </ECUC-REFERENCE-VALUE>
+                          </REFERENCE-VALUES>
+                        </ECUC-CONTAINER-VALUE>
+                      </SUB-CONTAINERS>
+                    </ECUC-CONTAINER-VALUE>
+                  </SUB-CONTAINERS>
+                </ECUC-CONTAINER-VALUE>
+              </SUB-CONTAINERS>
+            </ECUC-CONTAINER-VALUE>
+          </CONTAINERS>
+        </ECUC-MODULE-CONFIGURATION-VALUES>
+      </ELEMENTS>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>
+

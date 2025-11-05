@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00047.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>DBCImport</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="0962a5cf-1971-4570-b95e-7f48b217e6f1">
+          <SHORT-NAME>CANTP</SHORT-NAME>
+          <ELEMENTS>
+            <CAN-TP-CONFIG UUID="f43ae53e-a209-4323-b0fd-1386010c8f32">
+              <SHORT-NAME>CanTpConfig_FD_CAN_1</SHORT-NAME>
+              <COMMUNICATION-CLUSTER-REF DEST="CAN-CLUSTER">/DBCImport/CLUSTERS/FD_CAN_1</COMMUNICATION-CLUSTER-REF>
+              <TP-ADDRESSS>
+                <CAN-TP-ADDRESS UUID="80418dcf-c591-48a1-ad7c-730918f46cfa">
+                  <SHORT-NAME>CanTpAddress0</SHORT-NAME>
+                  <TP-ADDRESS>1846</TP-ADDRESS>
+                </CAN-TP-ADDRESS>
+              </TP-ADDRESSS>
+              <TP-CHANNELS>
+                <CAN-TP-CHANNEL UUID="68b0128e-83b0-4b4a-9ab8-e3990f441666">
+                  <SHORT-NAME>CanTpChannel0</SHORT-NAME>
+                  <CHANNEL-ID>0</CHANNEL-ID>
+                  <CHANNEL-MODE>HALF-DUPLEX-MODE</CHANNEL-MODE>
+                </CAN-TP-CHANNEL>
+                <CAN-TP-CHANNEL UUID="e895d306-9c35-42e3-b7a5-58b8e59d9cf5">
+                  <SHORT-NAME>CanTpChannel1</SHORT-NAME>
+                  <CHANNEL-ID>1</CHANNEL-ID>
+                  <CHANNEL-MODE>HALF-DUPLEX-MODE</CHANNEL-MODE>
+                </CAN-TP-CHANNEL>
+              </TP-CHANNELS>
+              <TP-CONNECTIONS>
+                <CAN-TP-CONNECTION>
+                  <ADDRESSING-FORMAT>STANDARD</ADDRESSING-FORMAT>
+                  <CAN-TP-CHANNEL-REF DEST="CAN-TP-CHANNEL">/DBCImport/CANTP/CanTpConfig_FD_CAN_1/CanTpChannel0</CAN-TP-CHANNEL-REF>
+                  <DATA-PDU-REF DEST="N-PDU">/DBCImport/PDUS/NPdu_FD_CAN_1_VESS_GST</DATA-PDU-REF>
+                  <FLOW-CONTROL-PDU-REF DEST="N-PDU">/DBCImport/PDUS/NPdu_FD_CAN_1_GST_VESS</FLOW-CONTROL-PDU-REF>
+                  <MAX-BLOCK-SIZE>0</MAX-BLOCK-SIZE>
+                  <PADDING-ACTIVATION>true</PADDING-ACTIVATION>
+                  <TA-TYPE>PHYSICAL-CAN-FD</TA-TYPE>
+                  <TP-SDU-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_VESS_GST</TP-SDU-REF>
+                </CAN-TP-CONNECTION>
+                <CAN-TP-CONNECTION>
+                  <ADDRESSING-FORMAT>STANDARD</ADDRESSING-FORMAT>
+                  <CAN-TP-CHANNEL-REF DEST="CAN-TP-CHANNEL">/DBCImport/CANTP/CanTpConfig_FD_CAN_1/CanTpChannel0</CAN-TP-CHANNEL-REF>
+                  <DATA-PDU-REF DEST="N-PDU">/DBCImport/PDUS/NPdu_FD_CAN_1_GST_VESS</DATA-PDU-REF>
+                  <FLOW-CONTROL-PDU-REF DEST="N-PDU">/DBCImport/PDUS/NPdu_FD_CAN_1_VESS_GST</FLOW-CONTROL-PDU-REF>
+                  <MAX-BLOCK-SIZE>0</MAX-BLOCK-SIZE>
+                  <PADDING-ACTIVATION>true</PADDING-ACTIVATION>
+                  <TA-TYPE>PHYSICAL-CAN-FD</TA-TYPE>
+                  <TP-SDU-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_GST_VESS</TP-SDU-REF>
+                </CAN-TP-CONNECTION>
+                <CAN-TP-CONNECTION>
+                  <ADDRESSING-FORMAT>STANDARD</ADDRESSING-FORMAT>
+                  <CAN-TP-CHANNEL-REF DEST="CAN-TP-CHANNEL">/DBCImport/CANTP/CanTpConfig_FD_CAN_1/CanTpChannel1</CAN-TP-CHANNEL-REF>
+                  <DATA-PDU-REF DEST="N-PDU">/DBCImport/PDUS/NPdu_FD_CAN_1_GST_ALL</DATA-PDU-REF>
+                  <MAX-BLOCK-SIZE>0</MAX-BLOCK-SIZE>
+                  <PADDING-ACTIVATION>true</PADDING-ACTIVATION>
+                  <TA-TYPE>FUNCTIONAL-CAN-FD</TA-TYPE>
+                  <TP-SDU-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_GST_ALL</TP-SDU-REF>
+                </CAN-TP-CONNECTION>
+              </TP-CONNECTIONS>
+              <TP-ECUS>
+                <CAN-TP-ECU>
+                  <ECU-INSTANCE-REF DEST="ECU-INSTANCE">/ECU_EXTRACT/FBL</ECU-INSTANCE-REF>
+                </CAN-TP-ECU>
+              </TP-ECUS>
+              <TP-NODES>
+                <CAN-TP-NODE UUID="564ec67f-a272-4c26-a51c-7e8296d76ba9">
+                  <SHORT-NAME>FBL</SHORT-NAME>
+                  <CONNECTOR-REF DEST="CAN-COMMUNICATION-CONNECTOR">/ECU_EXTRACT/FBL/Conn_FBL_FD_CAN_1</CONNECTOR-REF>
+                </CAN-TP-NODE>
+              </TP-NODES>
+            </CAN-TP-CONFIG>
+          </ELEMENTS>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="683eeb79-df77-4e96-968d-93baa0bd33fd">
+          <SHORT-NAME>SWCComposition</SHORT-NAME>
+          <ELEMENTS>
+            <COMPOSITION-SW-COMPONENT-TYPE UUID="ccdcc7a5-4cbf-48ac-a3f7-e3475d4a162f">
+              <SHORT-NAME>DBC_Example_FD_CAN_1_FBL</SHORT-NAME>
+            </COMPOSITION-SW-COMPONENT-TYPE>
+          </ELEMENTS>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="f9ec9f40-5b3f-4fbe-af6d-0090949c60e9">
+          <SHORT-NAME>CLUSTERS</SHORT-NAME>
+          <ELEMENTS>
+            <CAN-CLUSTER UUID="5bbb13b6-bb59-405f-ac6d-2476322b4534">
+              <SHORT-NAME>FD_CAN_1</SHORT-NAME>
+              <ADMIN-DATA>
+                <LANGUAGE>FOR-ALL</LANGUAGE>
+                <SDGS>
+                  <SDG GID="Option">
+                    <SD GID="GeneratePortAndServiceNeeds">true</SD>
+                    <SD GID="PNC"/>
+                    <SD GID="PncWakeupDataMask">0</SD>
+                    <SD GID="CanFdDiag">true</SD>
+                    <SD GID="PnWakeupSupport">false</SD>
+                    <SD GID="PncVectorLength">0</SD>
+                  </SDG>
+                  <SDG GID="MULTIPLE_CAN_DRIVER_SUPPORT">
+                    <SD GID="CAN_DRIVER_TYPE">CAN</SD>
+                  </SDG>
+                  <SDG GID="ECU">
+                    <SDG-CAPTION>
+                      <SHORT-NAME>FBL</SHORT-NAME>
+                    </SDG-CAPTION>
+                    <SDG-CAPTION-REF DEST="SDG-CAPTION">/DBCImport/CLUSTERS/FD_CAN_1/FBL</SDG-CAPTION-REF>
+                    <SDXF>
+                      <REFERRABLE-REF DEST="ECU-INSTANCE">/ECU_EXTRACT/FBL</REFERRABLE-REF>
+                    </SDXF>
+                    <SDG GID="Controller">
+                      <SDG-CAPTION>
+                        <SHORT-NAME>FBL_FD_CAN_1</SHORT-NAME>
+                      </SDG-CAPTION>
+                      <SDG-CAPTION-REF DEST="SDG-CAPTION">/DBCImport/CLUSTERS/FD_CAN_1/FBL_FD_CAN_1</SDG-CAPTION-REF>
+                      <SDG GID="ControllerAttribute">
+                        <SDG-CAPTION>
+                          <SHORT-NAME>attribute</SHORT-NAME>
+                        </SDG-CAPTION>
+                        <SDG-CAPTION-REF DEST="SDG-CAPTION">/DBCImport/CLUSTERS/FD_CAN_1/attribute</SDG-CAPTION-REF>
+                        <SD GID="PropSeg">0</SD>
+                        <SD GID="SyncJumpWidth">0</SD>
+                        <SD GID="TimeSeg1">0</SD>
+                        <SD GID="TimeSeg2">0</SD>
+                        <SDF GID="PropSeg">
+                          <VALUE>0</VALUE>
+                        </SDF>
+                        <SDF GID="SyncJumpWidth">
+                          <VALUE>0</VALUE>
+                        </SDF>
+                        <SDF GID="TimeSeg1">
+                          <VALUE>0</VALUE>
+                        </SDF>
+                        <SDF GID="TimeSeg2">
+                          <VALUE>0</VALUE>
+                        </SDF>
+                      </SDG>
+                    </SDG>
+                    <SDG GID="Connector">
+                      <SDG-CAPTION>
+                        <SHORT-NAME>Conn_FBL_FD_CAN_1</SHORT-NAME>
+                      </SDG-CAPTION>
+                      <SDG-CAPTION-REF DEST="SDG-CAPTION">/DBCImport/CLUSTERS/FD_CAN_1/Conn_FBL_FD_CAN_1</SDG-CAPTION-REF>
+                      <SDXF>
+                        <REFERRABLE-REF DEST="CAN-COMMUNICATION-CONTROLLER">/ECU_EXTRACT/FBL/FBL_FD_CAN_1</REFERRABLE-REF>
+                      </SDXF>
+                      <SDG GID="FP_FBL_FD_CAN_1_GST_ALL_IN">
+                        <SDG-CAPTION>
+                          <SHORT-NAME>IN</SHORT-NAME>
+                        </SDG-CAPTION>
+                        <SDG-CAPTION-REF DEST="SDG-CAPTION">/DBCImport/CLUSTERS/FD_CAN_1/IN</SDG-CAPTION-REF>
+                        <SD GID="CommunicationDirection">IN</SD>
+                      </SDG>
+                      <SDG GID="FP_FBL_FD_CAN_1_GST_VESS_IN">
+                        <SDG-CAPTION>
+                          <SHORT-NAME>IN</SHORT-NAME>
+                        </SDG-CAPTION>
+                        <SDG-CAPTION-REF DEST="SDG-CAPTION">/DBCImport/CLUSTERS/FD_CAN_1/IN</SDG-CAPTION-REF>
+                        <SD GID="CommunicationDirection">IN</SD>
+                      </SDG>
+                      <SDG GID="FP_FBL_FD_CAN_1_VESS_GST_OUT">
+                        <SDG-CAPTION>
+                          <SHORT-NAME>OUT</SHORT-NAME>
+                        </SDG-CAPTION>
+                        <SDG-CAPTION-REF DEST="SDG-CAPTION">/DBCImport/CLUSTERS/FD_CAN_1/OUT</SDG-CAPTION-REF>
+                        <SD GID="CommunicationDirection">OUT</SD>
+                      </SDG>
+                      <SDG GID="PP_FBL_FD_CAN_1_GST_ALL_IN">
+                        <SDG-CAPTION>
+                          <SHORT-NAME>IN</SHORT-NAME>
+                        </SDG-CAPTION>
+                        <SDG-CAPTION-REF DEST="SDG-CAPTION">/DBCImport/CLUSTERS/FD_CAN_1/IN</SDG-CAPTION-REF>
+                        <SD GID="CommunicationDirection">IN</SD>
+                      </SDG>
+                      <SDG GID="PP_FBL_FD_CAN_1_GST_VESS_IN">
+                        <SDG-CAPTION>
+                          <SHORT-NAME>IN</SHORT-NAME>
+                        </SDG-CAPTION>
+                        <SDG-CAPTION-REF DEST="SDG-CAPTION">/DBCImport/CLUSTERS/FD_CAN_1/IN</SDG-CAPTION-REF>
+                        <SD GID="CommunicationDirection">IN</SD>
+                      </SDG>
+                      <SDG GID="PP_FBL_FD_CAN_1_VESS_GST_OUT">
+                        <SDG-CAPTION>
+                          <SHORT-NAME>OUT</SHORT-NAME>
+                        </SDG-CAPTION>
+                        <SDG-CAPTION-REF DEST="SDG-CAPTION">/DBCImport/CLUSTERS/FD_CAN_1/OUT</SDG-CAPTION-REF>
+                        <SD GID="CommunicationDirection">OUT</SD>
+                      </SDG>
+                    </SDG>
+                    <SD GID="Node">VESS_FD</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <CAN-CLUSTER-VARIANTS>
+                <CAN-CLUSTER-CONDITIONAL>
+                  <BAUDRATE>500000</BAUDRATE>
+                  <PHYSICAL-CHANNELS>
+                    <CAN-PHYSICAL-CHANNEL UUID="cb1755a3-5855-4ac3-a3ba-d535664cdcc0">
+                      <SHORT-NAME>FD_CAN_1</SHORT-NAME>
+                      <COMM-CONNECTORS>
+                        <COMMUNICATION-CONNECTOR-REF-CONDITIONAL S="ConnRef_FBL">
+                          <COMMUNICATION-CONNECTOR-REF DEST="CAN-COMMUNICATION-CONNECTOR">/ECU_EXTRACT/FBL/Conn_FBL_FD_CAN_1</COMMUNICATION-CONNECTOR-REF>
+                        </COMMUNICATION-CONNECTOR-REF-CONDITIONAL>
+                      </COMM-CONNECTORS>
+                      <FRAME-TRIGGERINGS>
+                        <CAN-FRAME-TRIGGERING UUID="7ac4e772-111d-473e-9061-891016dd257f">
+                          <SHORT-NAME>FT_FD_CAN_1_VESS_GST</SHORT-NAME>
+                          <SHORT-NAME-FRAGMENTS>
+                            <SHORT-NAME-FRAGMENT>
+                              <ROLE>MessageName</ROLE>
+                              <FRAGMENT>VESS_GST</FRAGMENT>
+                            </SHORT-NAME-FRAGMENT>
+                          </SHORT-NAME-FRAGMENTS>
+                          <FRAME-PORT-REFS>
+                            <FRAME-PORT-REF DEST="FRAME-PORT">/ECU_EXTRACT/FBL/Conn_FBL_FD_CAN_1/FP_FBL_FD_CAN_1_VESS_GST_OUT</FRAME-PORT-REF>
+                          </FRAME-PORT-REFS>
+                          <FRAME-REF DEST="CAN-FRAME">/DBCImport/FRAMES/CanFrame_FD_CAN_1_VESS_GST</FRAME-REF>
+                          <PDU-TRIGGERINGS>
+                            <PDU-TRIGGERING-REF-CONDITIONAL>
+                              <PDU-TRIGGERING-REF DEST="PDU-TRIGGERING">/DBCImport/CLUSTERS/FD_CAN_1/FD_CAN_1/PT_FD_CAN_1_VESS_GST</PDU-TRIGGERING-REF>
+                            </PDU-TRIGGERING-REF-CONDITIONAL>
+                          </PDU-TRIGGERINGS>
+                          <CAN-ADDRESSING-MODE>STANDARD</CAN-ADDRESSING-MODE>
+                          <CAN-FD-FRAME-SUPPORT>true</CAN-FD-FRAME-SUPPORT>
+                          <IDENTIFIER>1854</IDENTIFIER>
+                        </CAN-FRAME-TRIGGERING>
+                        <CAN-FRAME-TRIGGERING UUID="51bdeb77-3e24-4b8d-8c52-28b2d201a263">
+                          <SHORT-NAME>FT_FD_CAN_1_GST_VESS</SHORT-NAME>
+                          <SHORT-NAME-FRAGMENTS>
+                            <SHORT-NAME-FRAGMENT>
+                              <ROLE>MessageName</ROLE>
+                              <FRAGMENT>GST_VESS</FRAGMENT>
+                            </SHORT-NAME-FRAGMENT>
+                          </SHORT-NAME-FRAGMENTS>
+                          <FRAME-PORT-REFS>
+                            <FRAME-PORT-REF DEST="FRAME-PORT">/ECU_EXTRACT/FBL/Conn_FBL_FD_CAN_1/FP_FBL_FD_CAN_1_GST_VESS_IN</FRAME-PORT-REF>
+                          </FRAME-PORT-REFS>
+                          <FRAME-REF DEST="CAN-FRAME">/DBCImport/FRAMES/CanFrame_FD_CAN_1_GST_VESS</FRAME-REF>
+                          <PDU-TRIGGERINGS>
+                            <PDU-TRIGGERING-REF-CONDITIONAL>
+                              <PDU-TRIGGERING-REF DEST="PDU-TRIGGERING">/DBCImport/CLUSTERS/FD_CAN_1/FD_CAN_1/PT_FD_CAN_1_GST_VESS</PDU-TRIGGERING-REF>
+                            </PDU-TRIGGERING-REF-CONDITIONAL>
+                          </PDU-TRIGGERINGS>
+                          <CAN-ADDRESSING-MODE>STANDARD</CAN-ADDRESSING-MODE>
+                          <CAN-FD-FRAME-SUPPORT>true</CAN-FD-FRAME-SUPPORT>
+                          <IDENTIFIER>1846</IDENTIFIER>
+                        </CAN-FRAME-TRIGGERING>
+                        <CAN-FRAME-TRIGGERING UUID="e801ac75-0458-47dc-9af0-ed9aefc692cf">
+                          <SHORT-NAME>FT_FD_CAN_1_GST_ALL</SHORT-NAME>
+                          <SHORT-NAME-FRAGMENTS>
+                            <SHORT-NAME-FRAGMENT>
+                              <ROLE>MessageName</ROLE>
+                              <FRAGMENT>GST_ALL</FRAGMENT>
+                            </SHORT-NAME-FRAGMENT>
+                          </SHORT-NAME-FRAGMENTS>
+                          <FRAME-PORT-REFS>
+                            <FRAME-PORT-REF DEST="FRAME-PORT">/ECU_EXTRACT/FBL/Conn_FBL_FD_CAN_1/FP_FBL_FD_CAN_1_GST_ALL_IN</FRAME-PORT-REF>
+                          </FRAME-PORT-REFS>
+                          <FRAME-REF DEST="CAN-FRAME">/DBCImport/FRAMES/CanFrame_FD_CAN_1_GST_ALL</FRAME-REF>
+                          <PDU-TRIGGERINGS>
+                            <PDU-TRIGGERING-REF-CONDITIONAL>
+                              <PDU-TRIGGERING-REF DEST="PDU-TRIGGERING">/DBCImport/CLUSTERS/FD_CAN_1/FD_CAN_1/PT_FD_CAN_1_GST_ALL</PDU-TRIGGERING-REF>
+                            </PDU-TRIGGERING-REF-CONDITIONAL>
+                          </PDU-TRIGGERINGS>
+                          <CAN-ADDRESSING-MODE>STANDARD</CAN-ADDRESSING-MODE>
+                          <CAN-FD-FRAME-SUPPORT>true</CAN-FD-FRAME-SUPPORT>
+                          <IDENTIFIER>2015</IDENTIFIER>
+                        </CAN-FRAME-TRIGGERING>
+                      </FRAME-TRIGGERINGS>
+                      <PDU-TRIGGERINGS>
+                        <PDU-TRIGGERING UUID="4abfa613-c13e-4275-a1b1-a4100b7f7cb3">
+                          <SHORT-NAME>PT_FD_CAN_1_VESS_GST</SHORT-NAME>
+                          <SHORT-NAME-FRAGMENTS>
+                            <SHORT-NAME-FRAGMENT>
+                              <ROLE>MessageName</ROLE>
+                              <FRAGMENT>VESS_GST</FRAGMENT>
+                            </SHORT-NAME-FRAGMENT>
+                          </SHORT-NAME-FRAGMENTS>
+                          <I-PDU-PORT-REFS>
+                            <I-PDU-PORT-REF DEST="I-PDU-PORT">/ECU_EXTRACT/FBL/Conn_FBL_FD_CAN_1/PP_FBL_FD_CAN_1_VESS_GST_OUT</I-PDU-PORT-REF>
+                          </I-PDU-PORT-REFS>
+                          <I-PDU-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_VESS_GST</I-PDU-REF>
+                        </PDU-TRIGGERING>
+                        <PDU-TRIGGERING UUID="7dd9d086-d344-4f51-8988-19b239807688">
+                          <SHORT-NAME>PT_FD_CAN_1_GST_VESS</SHORT-NAME>
+                          <SHORT-NAME-FRAGMENTS>
+                            <SHORT-NAME-FRAGMENT>
+                              <ROLE>MessageName</ROLE>
+                              <FRAGMENT>GST_VESS</FRAGMENT>
+                            </SHORT-NAME-FRAGMENT>
+                          </SHORT-NAME-FRAGMENTS>
+                          <I-PDU-PORT-REFS>
+                            <I-PDU-PORT-REF DEST="I-PDU-PORT">/ECU_EXTRACT/FBL/Conn_FBL_FD_CAN_1/PP_FBL_FD_CAN_1_GST_VESS_IN</I-PDU-PORT-REF>
+                          </I-PDU-PORT-REFS>
+                          <I-PDU-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_GST_VESS</I-PDU-REF>
+                        </PDU-TRIGGERING>
+                        <PDU-TRIGGERING UUID="da51c688-cedd-4015-a688-1e160bbf13f9">
+                          <SHORT-NAME>PT_FD_CAN_1_GST_ALL</SHORT-NAME>
+                          <SHORT-NAME-FRAGMENTS>
+                            <SHORT-NAME-FRAGMENT>
+                              <ROLE>MessageName</ROLE>
+                              <FRAGMENT>GST_ALL</FRAGMENT>
+                            </SHORT-NAME-FRAGMENT>
+                          </SHORT-NAME-FRAGMENTS>
+                          <I-PDU-PORT-REFS>
+                            <I-PDU-PORT-REF DEST="I-PDU-PORT">/ECU_EXTRACT/FBL/Conn_FBL_FD_CAN_1/PP_FBL_FD_CAN_1_GST_ALL_IN</I-PDU-PORT-REF>
+                          </I-PDU-PORT-REFS>
+                          <I-PDU-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_GST_ALL</I-PDU-REF>
+                        </PDU-TRIGGERING>
+                      </PDU-TRIGGERINGS>
+                    </CAN-PHYSICAL-CHANNEL>
+                  </PHYSICAL-CHANNELS>
+                  <PROTOCOL-NAME>CAN</PROTOCOL-NAME>
+                  <SPEED>500</SPEED>
+                </CAN-CLUSTER-CONDITIONAL>
+              </CAN-CLUSTER-VARIANTS>
+            </CAN-CLUSTER>
+          </ELEMENTS>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="65059bae-50d9-4cd3-83cf-45236d1ee5d4">
+          <SHORT-NAME>COMPUMETHODS</SHORT-NAME>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="f3c2d287-9f34-4467-b258-cac547eaa0b7">
+          <SHORT-NAME>ECUINSTANCES</SHORT-NAME>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="46252d9f-e75a-4c2c-9c0b-40451dd14514">
+          <SHORT-NAME>FRAMES</SHORT-NAME>
+          <ELEMENTS>
+            <CAN-FRAME UUID="85d366ff-6532-40be-913c-b4c7f5e93c81">
+              <SHORT-NAME>CanFrame_FD_CAN_1_GST_ALL</SHORT-NAME>
+              <FRAME-LENGTH>8</FRAME-LENGTH>
+              <PDU-TO-FRAME-MAPPINGS>
+                <PDU-TO-FRAME-MAPPING UUID="f8ad5d18-db58-48e7-9fd8-ffcf7a05676e">
+                  <SHORT-NAME>PduToFrame_FD_CAN_1_GST_ALL</SHORT-NAME>
+                  <PDU-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_GST_ALL</PDU-REF>
+                </PDU-TO-FRAME-MAPPING>
+                <PDU-TO-FRAME-MAPPING UUID="6e2aef7c-2c59-4b6f-83a8-8697ab7f853b">
+                  <SHORT-NAME>MapNPdu_FD_CAN_1_GST_ALL</SHORT-NAME>
+                  <PDU-REF DEST="N-PDU">/DBCImport/PDUS/NPdu_FD_CAN_1_GST_ALL</PDU-REF>
+                </PDU-TO-FRAME-MAPPING>
+              </PDU-TO-FRAME-MAPPINGS>
+            </CAN-FRAME>
+            <CAN-FRAME UUID="a27b0705-c519-465d-92cd-b855300230fb">
+              <SHORT-NAME>CanFrame_FD_CAN_1_GST_VESS</SHORT-NAME>
+              <FRAME-LENGTH>8</FRAME-LENGTH>
+              <PDU-TO-FRAME-MAPPINGS>
+                <PDU-TO-FRAME-MAPPING UUID="d4962a8e-2a6c-44f3-ba0d-191f05c2ca9c">
+                  <SHORT-NAME>PduToFrame_FD_CAN_1_GST_VESS</SHORT-NAME>
+                  <PDU-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_GST_VESS</PDU-REF>
+                </PDU-TO-FRAME-MAPPING>
+                <PDU-TO-FRAME-MAPPING UUID="f5f3ea23-4ecb-429b-b753-05234efb1894">
+                  <SHORT-NAME>MapNPdu_FD_CAN_1_GST_VESS</SHORT-NAME>
+                  <PDU-REF DEST="N-PDU">/DBCImport/PDUS/NPdu_FD_CAN_1_GST_VESS</PDU-REF>
+                </PDU-TO-FRAME-MAPPING>
+              </PDU-TO-FRAME-MAPPINGS>
+            </CAN-FRAME>
+            <CAN-FRAME UUID="d1ccc34b-1be1-4014-a22d-eaf6a5657cc2">
+              <SHORT-NAME>CanFrame_FD_CAN_1_VESS_GST</SHORT-NAME>
+              <FRAME-LENGTH>8</FRAME-LENGTH>
+              <PDU-TO-FRAME-MAPPINGS>
+                <PDU-TO-FRAME-MAPPING UUID="2b0de261-e131-4d1a-a0d2-6b39213486bb">
+                  <SHORT-NAME>PduToFrame_FD_CAN_1_VESS_GST</SHORT-NAME>
+                  <PDU-REF DEST="DCM-I-PDU">/DBCImport/PDUS/DcmIPdu_FD_CAN_1_VESS_GST</PDU-REF>
+                </PDU-TO-FRAME-MAPPING>
+                <PDU-TO-FRAME-MAPPING UUID="d9cc0591-3367-4695-87d8-2fbcd6fe5be9">
+                  <SHORT-NAME>MapNPdu_FD_CAN_1_VESS_GST</SHORT-NAME>
+                  <PDU-REF DEST="N-PDU">/DBCImport/PDUS/NPdu_FD_CAN_1_VESS_GST</PDU-REF>
+                </PDU-TO-FRAME-MAPPING>
+              </PDU-TO-FRAME-MAPPINGS>
+            </CAN-FRAME>
+          </ELEMENTS>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="13ea1179-1710-4a50-a34e-544332fcfdf2">
+          <SHORT-NAME>IPDUGROUPS</SHORT-NAME>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="529ceb83-2264-437f-b619-a84d8a42d2c8">
+          <SHORT-NAME>INTERFACES</SHORT-NAME>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="639d04ab-6105-47a7-96f8-63a6e54ae22c">
+          <SHORT-NAME>ISIGNALS</SHORT-NAME>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="9b5d9125-4c2d-400d-92dc-fd564e905964">
+          <SHORT-NAME>PDUS</SHORT-NAME>
+          <ELEMENTS>
+            <N-PDU UUID="114dcac9-db16-47cc-a472-605206e6801e">
+              <SHORT-NAME>NPdu_FD_CAN_1_GST_ALL</SHORT-NAME>
+              <SHORT-NAME-FRAGMENTS>
+                <SHORT-NAME-FRAGMENT>
+                  <ROLE>MessageName</ROLE>
+                  <FRAGMENT>GST_ALL</FRAGMENT>
+                </SHORT-NAME-FRAGMENT>
+              </SHORT-NAME-FRAGMENTS>
+              <LENGTH>8</LENGTH>
+              <META-DATA-LENGTH>0</META-DATA-LENGTH>
+            </N-PDU>
+            <N-PDU UUID="adbbe7a7-3b01-4aa7-997d-d7a064c367dc">
+              <SHORT-NAME>NPdu_FD_CAN_1_GST_VESS</SHORT-NAME>
+              <SHORT-NAME-FRAGMENTS>
+                <SHORT-NAME-FRAGMENT>
+                  <ROLE>MessageName</ROLE>
+                  <FRAGMENT>GST_VESS</FRAGMENT>
+                </SHORT-NAME-FRAGMENT>
+              </SHORT-NAME-FRAGMENTS>
+              <LENGTH>8</LENGTH>
+              <META-DATA-LENGTH>0</META-DATA-LENGTH>
+            </N-PDU>
+            <N-PDU UUID="102bdef2-b550-4c82-a352-fa05c0d00415">
+              <SHORT-NAME>NPdu_FD_CAN_1_VESS_GST</SHORT-NAME>
+              <SHORT-NAME-FRAGMENTS>
+                <SHORT-NAME-FRAGMENT>
+                  <ROLE>MessageName</ROLE>
+                  <FRAGMENT>VESS_GST</FRAGMENT>
+                </SHORT-NAME-FRAGMENT>
+              </SHORT-NAME-FRAGMENTS>
+              <LENGTH>8</LENGTH>
+              <META-DATA-LENGTH>0</META-DATA-LENGTH>
+            </N-PDU>
+            <DCM-I-PDU UUID="bd0644cf-caeb-45ed-a2a7-a137d692d404">
+              <SHORT-NAME>DcmIPdu_FD_CAN_1_GST_ALL</SHORT-NAME>
+              <SHORT-NAME-FRAGMENTS>
+                <SHORT-NAME-FRAGMENT>
+                  <ROLE>MessageName</ROLE>
+                  <FRAGMENT>GST_ALL</FRAGMENT>
+                </SHORT-NAME-FRAGMENT>
+              </SHORT-NAME-FRAGMENTS>
+              <LENGTH>8</LENGTH>
+              <DIAG-PDU-TYPE>DIAG-REQUEST</DIAG-PDU-TYPE>
+            </DCM-I-PDU>
+            <DCM-I-PDU UUID="c9272d06-89d8-404e-929e-54750c169d34">
+              <SHORT-NAME>DcmIPdu_FD_CAN_1_GST_VESS</SHORT-NAME>
+              <SHORT-NAME-FRAGMENTS>
+                <SHORT-NAME-FRAGMENT>
+                  <ROLE>MessageName</ROLE>
+                  <FRAGMENT>GST_VESS</FRAGMENT>
+                </SHORT-NAME-FRAGMENT>
+              </SHORT-NAME-FRAGMENTS>
+              <LENGTH>8</LENGTH>
+              <DIAG-PDU-TYPE>DIAG-REQUEST</DIAG-PDU-TYPE>
+            </DCM-I-PDU>
+            <DCM-I-PDU UUID="8155053b-fca1-435f-8d06-d3bfeb042c45">
+              <SHORT-NAME>DcmIPdu_FD_CAN_1_VESS_GST</SHORT-NAME>
+              <SHORT-NAME-FRAGMENTS>
+                <SHORT-NAME-FRAGMENT>
+                  <ROLE>MessageName</ROLE>
+                  <FRAGMENT>VESS_GST</FRAGMENT>
+                </SHORT-NAME-FRAGMENT>
+              </SHORT-NAME-FRAGMENTS>
+              <LENGTH>64</LENGTH>
+              <DIAG-PDU-TYPE>DIAG-RESPONSE</DIAG-PDU-TYPE>
+            </DCM-I-PDU>
+          </ELEMENTS>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="560aa001-8255-4cf6-9817-dce76c2c8a2d">
+          <SHORT-NAME>SYSSIGNALS</SHORT-NAME>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="753ab80f-2815-4e9c-966f-0e216a9466b7">
+          <SHORT-NAME>SYSSIGNALGROUPS</SHORT-NAME>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="b2b461b7-7e63-4c47-ac39-bc40172081d2">
+          <SHORT-NAME>ISIGNALGROUPS</SHORT-NAME>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="693dbe75-cfe9-4830-a97a-3de2862aeb70">
+          <SHORT-NAME>UNITS_FD_CAN_1</SHORT-NAME>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>
+

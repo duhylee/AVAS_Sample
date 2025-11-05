@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00047.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="02137a27-d5b6-43a5-888b-f8397da48e76">
+      <SHORT-NAME>OsImp</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>CompositionSwComponentTypes</SHORT-NAME>
+          <ELEMENTS>
+            <COMPOSITION-SW-COMPONENT-TYPE UUID="c11fc053-979c-4d0b-a60a-839e5df97792">
+              <SHORT-NAME>CSwc_OsImp</SHORT-NAME>
+              <COMPONENTS>
+                <SW-COMPONENT-PROTOTYPE UUID="8bdadfb2-a746-4d62-a70c-1cafbd2e846f">
+                  <SHORT-NAME>OsImp_Master</SHORT-NAME>
+                  <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/OsImp/ServiceSwComponentTypes/OsImp_Master</TYPE-TREF>
+                </SW-COMPONENT-PROTOTYPE>
+                <SW-COMPONENT-PROTOTYPE UUID="39e48604-7422-4477-87ad-83fcad7495ad">
+                  <SHORT-NAME>OsImp_Slave1</SHORT-NAME>
+                  <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/OsImp/ServiceSwComponentTypes/OsImp_Slave1</TYPE-TREF>
+                </SW-COMPONENT-PROTOTYPE>
+                <SW-COMPONENT-PROTOTYPE UUID="3705da7a-6b1d-4c04-9960-cc26effcc122">
+                  <SHORT-NAME>OsImp_Slave2</SHORT-NAME>
+                  <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/OsImp/ServiceSwComponentTypes/OsImp_Slave2</TYPE-TREF>
+                </SW-COMPONENT-PROTOTYPE>
+                <SW-COMPONENT-PROTOTYPE UUID="e23f6934-d85d-49eb-873a-b8f9f4a9ab71">
+                  <SHORT-NAME>OsImp_Slave3</SHORT-NAME>
+                  <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/OsImp/ServiceSwComponentTypes/OsImp_Slave3</TYPE-TREF>
+                </SW-COMPONENT-PROTOTYPE>
+                <SW-COMPONENT-PROTOTYPE UUID="393693a0-3f10-4d2f-a72d-773552a251f1">
+                  <SHORT-NAME>OsImp_Slave4</SHORT-NAME>
+                  <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/OsImp/ServiceSwComponentTypes/OsImp_Slave4</TYPE-TREF>
+                </SW-COMPONENT-PROTOTYPE>
+                <SW-COMPONENT-PROTOTYPE UUID="9e580b82-a17b-4714-ae43-8b46422e2883">
+                  <SHORT-NAME>OsImp_Slave5</SHORT-NAME>
+                  <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/OsImp/ServiceSwComponentTypes/OsImp_Slave5</TYPE-TREF>
+                </SW-COMPONENT-PROTOTYPE>
+              </COMPONENTS>
+            </COMPOSITION-SW-COMPONENT-TYPE>
+          </ELEMENTS>
+        </AR-PACKAGE>
+        <AR-PACKAGE UUID="c6d81824-ee00-461e-92e6-5c4e2f7a2e30">
+          <SHORT-NAME>ServiceSwComponentTypes</SHORT-NAME>
+          <ELEMENTS>
+            <SERVICE-SW-COMPONENT-TYPE UUID="f1c96db4-d4f6-4527-87bf-ddb3a0310d09">
+              <SHORT-NAME>OsImp_Master</SHORT-NAME>
+              <INTERNAL-BEHAVIORS>
+                <SWC-INTERNAL-BEHAVIOR UUID="9f4d35e1-a0f1-43fe-83fa-105a5cef641b">
+                  <SHORT-NAME>SwcIB_OsImp_Master</SHORT-NAME>
+                  <EVENTS>
+                    <TIMING-EVENT>
+                      <SHORT-NAME>OsImp_TE_100ms_Master</SHORT-NAME>
+                      <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/OsImp/ServiceSwComponentTypes/OsImp_Master/SwcIB_OsImp_Master/OsImp_MeasureCPULoad0</START-ON-EVENT-REF>
+                      <PERIOD>0.1</PERIOD>
+                    </TIMING-EVENT>
+                  </EVENTS>
+                  <HANDLE-TERMINATION-AND-RESTART>NO-SUPPORT</HANDLE-TERMINATION-AND-RESTART>
+                  <RUNNABLES>
+                    <RUNNABLE-ENTITY UUID="22413fa7-1d48-4f87-a051-42359fa9cace">
+                      <SHORT-NAME>OsImp_MeasureCPULoad0</SHORT-NAME>
+                      <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                      <CAN-BE-INVOKED-CONCURRENTLY>false</CAN-BE-INVOKED-CONCURRENTLY>
+                      <SYMBOL>OsImp_MeasureCPULoad</SYMBOL>
+                    </RUNNABLE-ENTITY>
+                  </RUNNABLES>
+                  <SUPPORTS-MULTIPLE-INSTANTIATION>false</SUPPORTS-MULTIPLE-INSTANTIATION>
+                </SWC-INTERNAL-BEHAVIOR>
+              </INTERNAL-BEHAVIORS>
+            </SERVICE-SW-COMPONENT-TYPE>
+            <SERVICE-SW-COMPONENT-TYPE UUID="8c8c2da1-e711-4928-a84d-54020f6c7025">
+              <SHORT-NAME>OsImp_Slave1</SHORT-NAME>
+              <INTERNAL-BEHAVIORS>
+                <SWC-INTERNAL-BEHAVIOR UUID="59afa6f3-41fb-469d-8796-bec7e862bbfa">
+                  <SHORT-NAME>SwcIB_OsImp_Slave1</SHORT-NAME>
+                  <EVENTS>
+                    <TIMING-EVENT>
+                      <SHORT-NAME>OsImp_TE_100ms_Slave1</SHORT-NAME>
+                      <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/OsImp/ServiceSwComponentTypes/OsImp_Slave1/SwcIB_OsImp_Slave1/OsImp_MeasureCPULoad1</START-ON-EVENT-REF>
+                      <PERIOD>0.1</PERIOD>
+                    </TIMING-EVENT>
+                  </EVENTS>
+                  <HANDLE-TERMINATION-AND-RESTART>NO-SUPPORT</HANDLE-TERMINATION-AND-RESTART>
+                  <RUNNABLES>
+                    <RUNNABLE-ENTITY UUID="3f0a4ea0-50f0-4a7a-a2b9-26a18c850557">
+                      <SHORT-NAME>OsImp_MeasureCPULoad1</SHORT-NAME>
+                      <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                      <CAN-BE-INVOKED-CONCURRENTLY>false</CAN-BE-INVOKED-CONCURRENTLY>
+                      <SYMBOL>OsImp_MeasureCPULoadSlave1</SYMBOL>
+                    </RUNNABLE-ENTITY>
+                  </RUNNABLES>
+                  <SUPPORTS-MULTIPLE-INSTANTIATION>false</SUPPORTS-MULTIPLE-INSTANTIATION>
+                </SWC-INTERNAL-BEHAVIOR>
+              </INTERNAL-BEHAVIORS>
+            </SERVICE-SW-COMPONENT-TYPE>
+            <SERVICE-SW-COMPONENT-TYPE UUID="e857d491-6977-4709-9829-a772e2cf832f">
+              <SHORT-NAME>OsImp_Slave2</SHORT-NAME>
+              <INTERNAL-BEHAVIORS>
+                <SWC-INTERNAL-BEHAVIOR UUID="2fe514ab-e0df-4860-a552-9d137848ae87">
+                  <SHORT-NAME>SwcIB_OsImp_Slave2</SHORT-NAME>
+                  <EVENTS>
+                    <TIMING-EVENT>
+                      <SHORT-NAME>OsImp_TE_100ms_Slave2</SHORT-NAME>
+                      <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/OsImp/ServiceSwComponentTypes/OsImp_Slave2/SwcIB_OsImp_Slave2/OsImp_MeasureCPULoad2</START-ON-EVENT-REF>
+                      <PERIOD>0.1</PERIOD>
+                    </TIMING-EVENT>
+                  </EVENTS>
+                  <HANDLE-TERMINATION-AND-RESTART>NO-SUPPORT</HANDLE-TERMINATION-AND-RESTART>
+                  <RUNNABLES>
+                    <RUNNABLE-ENTITY UUID="1f754ebe-b4f1-44bc-9585-893e987d0608">
+                      <SHORT-NAME>OsImp_MeasureCPULoad2</SHORT-NAME>
+                      <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                      <CAN-BE-INVOKED-CONCURRENTLY>false</CAN-BE-INVOKED-CONCURRENTLY>
+                      <SYMBOL>OsImp_MeasureCPULoadSlave2</SYMBOL>
+                    </RUNNABLE-ENTITY>
+                  </RUNNABLES>
+                  <SUPPORTS-MULTIPLE-INSTANTIATION>false</SUPPORTS-MULTIPLE-INSTANTIATION>
+                </SWC-INTERNAL-BEHAVIOR>
+              </INTERNAL-BEHAVIORS>
+            </SERVICE-SW-COMPONENT-TYPE>
+            <SERVICE-SW-COMPONENT-TYPE UUID="5d641178-a95a-4d94-b940-a91522745a13">
+              <SHORT-NAME>OsImp_Slave3</SHORT-NAME>
+              <INTERNAL-BEHAVIORS>
+                <SWC-INTERNAL-BEHAVIOR UUID="ce42ffd2-2bbb-42c1-b76a-a99e25c5f096">
+                  <SHORT-NAME>SwcIB_OsImp_Slave3</SHORT-NAME>
+                  <EVENTS>
+                    <TIMING-EVENT>
+                      <SHORT-NAME>OsImp_TE_100ms_Slave3</SHORT-NAME>
+                      <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/OsImp/ServiceSwComponentTypes/OsImp_Slave3/SwcIB_OsImp_Slave3/OsImp_MeasureCPULoad3</START-ON-EVENT-REF>
+                      <PERIOD>0.1</PERIOD>
+                    </TIMING-EVENT>
+                  </EVENTS>
+                  <HANDLE-TERMINATION-AND-RESTART>NO-SUPPORT</HANDLE-TERMINATION-AND-RESTART>
+                  <RUNNABLES>
+                    <RUNNABLE-ENTITY UUID="53336d26-3063-40fd-9d39-334e0fa77cef">
+                      <SHORT-NAME>OsImp_MeasureCPULoad3</SHORT-NAME>
+                      <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                      <CAN-BE-INVOKED-CONCURRENTLY>false</CAN-BE-INVOKED-CONCURRENTLY>
+                      <SYMBOL>OsImp_MeasureCPULoadSlave3</SYMBOL>
+                    </RUNNABLE-ENTITY>
+                  </RUNNABLES>
+                  <SUPPORTS-MULTIPLE-INSTANTIATION>false</SUPPORTS-MULTIPLE-INSTANTIATION>
+                </SWC-INTERNAL-BEHAVIOR>
+              </INTERNAL-BEHAVIORS>
+            </SERVICE-SW-COMPONENT-TYPE>
+            <SERVICE-SW-COMPONENT-TYPE UUID="3176f639-74a9-437e-800c-08227ee9ab4f">
+              <SHORT-NAME>OsImp_Slave4</SHORT-NAME>
+              <INTERNAL-BEHAVIORS>
+                <SWC-INTERNAL-BEHAVIOR UUID="bf638f98-531c-4841-a69f-2c9cecb1c5e0">
+                  <SHORT-NAME>SwcIB_OsImp_Slave4</SHORT-NAME>
+                  <EVENTS>
+                    <TIMING-EVENT>
+                      <SHORT-NAME>OsImp_TE_100ms_Slave4</SHORT-NAME>
+                      <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/OsImp/ServiceSwComponentTypes/OsImp_Slave4/SwcIB_OsImp_Slave4/OsImp_MeasureCPULoad4</START-ON-EVENT-REF>
+                      <PERIOD>0.1</PERIOD>
+                    </TIMING-EVENT>
+                  </EVENTS>
+                  <HANDLE-TERMINATION-AND-RESTART>NO-SUPPORT</HANDLE-TERMINATION-AND-RESTART>
+                  <RUNNABLES>
+                    <RUNNABLE-ENTITY UUID="9619321a-adf4-4d04-9318-045f98c939ca">
+                      <SHORT-NAME>OsImp_MeasureCPULoad4</SHORT-NAME>
+                      <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                      <CAN-BE-INVOKED-CONCURRENTLY>false</CAN-BE-INVOKED-CONCURRENTLY>
+                      <SYMBOL>OsImp_MeasureCPULoadSlave4</SYMBOL>
+                    </RUNNABLE-ENTITY>
+                  </RUNNABLES>
+                  <SUPPORTS-MULTIPLE-INSTANTIATION>false</SUPPORTS-MULTIPLE-INSTANTIATION>
+                </SWC-INTERNAL-BEHAVIOR>
+              </INTERNAL-BEHAVIORS>
+            </SERVICE-SW-COMPONENT-TYPE>
+            <SERVICE-SW-COMPONENT-TYPE UUID="4ecde72a-b295-47b3-a7d8-84f897402514">
+              <SHORT-NAME>OsImp_Slave5</SHORT-NAME>
+              <INTERNAL-BEHAVIORS>
+                <SWC-INTERNAL-BEHAVIOR UUID="33d2a3c4-fa4b-45ba-a16b-f69a0d91c56e">
+                  <SHORT-NAME>SwcIB_OsImp_Slave5</SHORT-NAME>
+                  <EVENTS>
+                    <TIMING-EVENT>
+                      <SHORT-NAME>OsImp_TE_100ms_Slave5</SHORT-NAME>
+                      <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/OsImp/ServiceSwComponentTypes/OsImp_Slave5/SwcIB_OsImp_Slave5/OsImp_MeasureCPULoad5</START-ON-EVENT-REF>
+                      <PERIOD>0.1</PERIOD>
+                    </TIMING-EVENT>
+                  </EVENTS>
+                  <HANDLE-TERMINATION-AND-RESTART>NO-SUPPORT</HANDLE-TERMINATION-AND-RESTART>
+                  <RUNNABLES>
+                    <RUNNABLE-ENTITY UUID="b4724930-3c1e-49aa-a62e-9dccf3e59691">
+                      <SHORT-NAME>OsImp_MeasureCPULoad5</SHORT-NAME>
+                      <MINIMUM-START-INTERVAL>0.0</MINIMUM-START-INTERVAL>
+                      <CAN-BE-INVOKED-CONCURRENTLY>false</CAN-BE-INVOKED-CONCURRENTLY>
+                      <SYMBOL>OsImp_MeasureCPULoadSlave5</SYMBOL>
+                    </RUNNABLE-ENTITY>
+                  </RUNNABLES>
+                  <SUPPORTS-MULTIPLE-INSTANTIATION>false</SUPPORTS-MULTIPLE-INSTANTIATION>
+                </SWC-INTERNAL-BEHAVIOR>
+              </INTERNAL-BEHAVIORS>
+            </SERVICE-SW-COMPONENT-TYPE>
+          </ELEMENTS>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -1,0 +1,157 @@
+2025-10-20 16:26:19,897 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:26:19,897 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [CanTrcv] Module initialization start
+2025-10-20 16:26:19,905 [INFO] com.autron.odin.generator.core.BswCodeGenModule - BSWMD Template Path: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\CanTrcv_R44\generator\Bswmdt_CanTrcv.template
+2025-10-20 16:26:19,908 [INFO] com.autron.odin.generator.core.BswCodeGenModule - SWCD Template Path: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\CanTrcv_R44\generator\Swcdt_CanTrcv.template
+2025-10-20 16:26:19,914 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 44
+2025-10-20 16:26:19,916 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option CommonOptions in YML file. Default value is 
+2025-10-20 16:26:19,916 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is {}
+2025-10-20 16:26:19,916 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:19,916 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:19,916 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:19,916 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:19,918 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [CanTrcv] Get Module Bundle
+2025-10-20 16:26:19,920 [INFO] com.autron.odin.generator.core.BswCodeGenModule - >>> Module [CanTrcv], jar version: [2.0.0.0] found at: 
+[C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\CanTrcv_R44\generator\com.autron.odin.generator.bsw.cantrcv_2.0.0.0.jar]
+2025-10-20 16:26:19,920 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:19,920 [INFO] com.autron.odin.generator.core.util.CoreUtils - Can not found common option ModuleOptions in YML file. Default value is 
+2025-10-20 16:26:19,920 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option GenericValidationPath in YML file. Default value is Build\ruleID.csv
+2025-10-20 16:26:19,920 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [CanTrcv] Module initialization SUCCESS
+2025-10-20 16:26:37,766 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - ________________________________________________________________________________
+2025-10-20 16:26:37,767 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - [CanTrcv] Load Input Files start
+2025-10-20 16:26:37,772 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CanTrcv in YML file. Default value is {DefaultInputs=[Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml], CodeInputs=[Configuration\Ecu\Ecud_CanIf.arxml, Configuration\Ecu\Ecud_CanSM.arxml, Configuration\Ecu\Ecud_EcuM.arxml, Configuration\Ecu\Mcal\Ecud_Can.arxml, Configuration\Ecu\Mcal\Ecud_Dio.arxml, Configuration\Ecu\Mcal\Ecud_Spi.arxml, Configuration\System\Bswmd\Bswmd_Dio.arxml, Configuration\System\Bswmd\Bswmd_Spi.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Dio_infineon_CYTxxx\autosar\Dio.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Spi_infineon_CYTxxx\autosar\Spi.arxml], BswmdInputs=[Configuration\Ecu\Ecud_EcuM.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml], SwcdInputs=[Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml]}
+2025-10-20 16:26:37,772 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml]
+2025-10-20 16:26:37,772 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml]
+2025-10-20 16:26:37,772 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CodeInputs in YML file. Default value is [Configuration\Ecu\Ecud_CanIf.arxml, Configuration\Ecu\Ecud_CanSM.arxml, Configuration\Ecu\Ecud_EcuM.arxml, Configuration\Ecu\Mcal\Ecud_Can.arxml, Configuration\Ecu\Mcal\Ecud_Dio.arxml, Configuration\Ecu\Mcal\Ecud_Spi.arxml, Configuration\System\Bswmd\Bswmd_Dio.arxml, Configuration\System\Bswmd\Bswmd_Spi.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Dio_infineon_CYTxxx\autosar\Dio.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Spi_infineon_CYTxxx\autosar\Spi.arxml]
+2025-10-20 16:26:37,772 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option BswmdInputs in YML file. Default value is [Configuration\Ecu\Ecud_EcuM.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:37,772 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option SwcdInputs in YML file. Default value is [Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml]
+2025-10-20 16:26:37,778 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml]
+2025-10-20 16:26:37,788 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CanTrcv in YML file. Default value is {DefaultInputs=[Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml], CodeInputs=[Configuration\Ecu\Ecud_CanIf.arxml, Configuration\Ecu\Ecud_CanSM.arxml, Configuration\Ecu\Ecud_EcuM.arxml, Configuration\Ecu\Mcal\Ecud_Can.arxml, Configuration\Ecu\Mcal\Ecud_Dio.arxml, Configuration\Ecu\Mcal\Ecud_Spi.arxml, Configuration\System\Bswmd\Bswmd_Dio.arxml, Configuration\System\Bswmd\Bswmd_Spi.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Dio_infineon_CYTxxx\autosar\Dio.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Spi_infineon_CYTxxx\autosar\Spi.arxml], BswmdInputs=[Configuration\Ecu\Ecud_EcuM.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml], SwcdInputs=[Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml]}
+2025-10-20 16:26:37,788 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml]
+2025-10-20 16:26:37,788 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml]
+2025-10-20 16:26:37,788 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CodeInputs in YML file. Default value is [Configuration\Ecu\Ecud_CanIf.arxml, Configuration\Ecu\Ecud_CanSM.arxml, Configuration\Ecu\Ecud_EcuM.arxml, Configuration\Ecu\Mcal\Ecud_Can.arxml, Configuration\Ecu\Mcal\Ecud_Dio.arxml, Configuration\Ecu\Mcal\Ecud_Spi.arxml, Configuration\System\Bswmd\Bswmd_Dio.arxml, Configuration\System\Bswmd\Bswmd_Spi.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Dio_infineon_CYTxxx\autosar\Dio.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Spi_infineon_CYTxxx\autosar\Spi.arxml]
+2025-10-20 16:26:37,788 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option BswmdInputs in YML file. Default value is [Configuration\Ecu\Ecud_EcuM.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:37,788 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option SwcdInputs in YML file. Default value is [Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml]
+2025-10-20 16:26:37,795 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml]
+2025-10-20 16:26:37,804 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CanTrcv in YML file. Default value is {DefaultInputs=[Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml], CodeInputs=[Configuration\Ecu\Ecud_CanIf.arxml, Configuration\Ecu\Ecud_CanSM.arxml, Configuration\Ecu\Ecud_EcuM.arxml, Configuration\Ecu\Mcal\Ecud_Can.arxml, Configuration\Ecu\Mcal\Ecud_Dio.arxml, Configuration\Ecu\Mcal\Ecud_Spi.arxml, Configuration\System\Bswmd\Bswmd_Dio.arxml, Configuration\System\Bswmd\Bswmd_Spi.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Dio_infineon_CYTxxx\autosar\Dio.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Spi_infineon_CYTxxx\autosar\Spi.arxml], BswmdInputs=[Configuration\Ecu\Ecud_EcuM.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml], SwcdInputs=[Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml]}
+2025-10-20 16:26:37,804 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml]
+2025-10-20 16:26:37,804 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml]
+2025-10-20 16:26:37,804 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option CodeInputs in YML file. Default value is [Configuration\Ecu\Ecud_CanIf.arxml, Configuration\Ecu\Ecud_CanSM.arxml, Configuration\Ecu\Ecud_EcuM.arxml, Configuration\Ecu\Mcal\Ecud_Can.arxml, Configuration\Ecu\Mcal\Ecud_Dio.arxml, Configuration\Ecu\Mcal\Ecud_Spi.arxml, Configuration\System\Bswmd\Bswmd_Dio.arxml, Configuration\System\Bswmd\Bswmd_Spi.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Dio_infineon_CYTxxx\autosar\Dio.arxml, Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Spi_infineon_CYTxxx\autosar\Spi.arxml]
+2025-10-20 16:26:37,804 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option BswmdInputs in YML file. Default value is [Configuration\Ecu\Ecud_EcuM.arxml, Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml, Configuration\System\DataTypes\CanStack_DataTypes.arxml, Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml]
+2025-10-20 16:26:37,804 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option SwcdInputs in YML file. Default value is [Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml]
+2025-10-20 16:26:37,815 [INFO] com.autron.odin.generator.core.util.CoreUtils - Found common option DefaultInputs in YML file. Default value is [Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml, Configuration\Ecu\Ecud_CanTrcv.arxml]
+2025-10-20 16:26:37,819 [WARN] c.autron.odin.generator.core.logging.LogForModule - WRN000011: The input files below may be ignored as not found: 
+Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml
+2025-10-20 16:26:37,820 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total input files: 15
+2025-10-20 16:26:37,820 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_CanTrcv.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_CanIf.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_CanSM.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_EcuM.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Mcal\Ecud_Can.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Mcal\Ecud_Dio.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Mcal\Ecud_Spi.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Bswmd\Bswmd_Dio.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Bswmd\Bswmd_Spi.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DataTypes\CanStack_DataTypes.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Dio_infineon_CYTxxx\autosar\Dio.arxml
+C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Spi_infineon_CYTxxx\autosar\Spi.arxml
+
+2025-10-20 16:26:37,827 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Definition\CanTrcv_ECU_Configuration_PDF.arxml
+2025-10-20 16:26:37,828 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_EcuM.arxml
+2025-10-20 16:26:37,829 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_CanSM.arxml
+2025-10-20 16:26:37,828 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_CanIf.arxml
+2025-10-20 16:26:37,829 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Ecud_CanTrcv.arxml
+2025-10-20 16:26:37,830 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Mcal\Ecud_Spi.arxml
+2025-10-20 16:26:37,830 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Mcal\Ecud_Can.arxml
+2025-10-20 16:26:37,830 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\Ecu\Mcal\Ecud_Dio.arxml
+2025-10-20 16:26:37,847 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Bswmd\Bswmd_Dio.arxml
+2025-10-20 16:26:37,850 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\Bswmd\Bswmd_Spi.arxml
+2025-10-20 16:26:37,854 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DataTypes\AUTOSAR_DataTypes.arxml
+2025-10-20 16:26:37,863 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Configuration\System\DataTypes\CanStack_DataTypes.arxml
+2025-10-20 16:26:37,866 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Dio_infineon_CYTxxx\autosar\Dio.arxml
+2025-10-20 16:26:37,866 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\b_mcal_infineon_CYTxxx\b_mcal_Spi_infineon_CYTxxx\autosar\Spi.arxml
+2025-10-20 16:26:37,866 [INFO] c.a.odin.generator.core.util.LoadResourceThread - Debug file name [URI]: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Static_Code\Modules\EcuM_R44\generator\EcuM_ECU_Configuration_PDF.arxml
+2025-10-20 16:26:37,916 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - Total Resource Set Size [URI]: 15
+2025-10-20 16:26:37,916 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_CanSM.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Mcal/Ecud_Spi.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_CanTrcv.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Definition/CanTrcv_ECU_Configuration_PDF.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Mcal/Ecud_Dio.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/Bswmd/Bswmd_Dio.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_EcuM.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/Bswmd/Bswmd_Spi.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Mcal/Ecud_Can.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/EcuM_R44/generator/EcuM_ECU_Configuration_PDF.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/b_mcal_infineon_CYTxxx/b_mcal_Spi_infineon_CYTxxx/autosar/Spi.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/DataTypes/AUTOSAR_DataTypes.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Static_Code/Modules/b_mcal_infineon_CYTxxx/b_mcal_Dio_infineon_CYTxxx/autosar/Dio.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/System/DataTypes/CanStack_DataTypes.arxml
+file:/C:/project/Temp/e_estec_avas_asr_swp/v1.0.0/e_estec_avas_asr_swp_app_v.1.0.0/Configuration/Ecu/Ecud_CanIf.arxml
+
+2025-10-20 16:26:37,916 [INFO] c.a.odin.generator.core.BswCodeGenLoadInputFile - INF000000: [CanTrcv] Load Input Files SUCCESS in 150 ms
+2025-10-20 16:26:49,598 [INFO] com.autron.odin.generator.core.BswCodeGenModule - ________________________________________________________________________________
+2025-10-20 16:26:49,598 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [CanTrcv] Module Generator initialize start
+2025-10-20 16:26:49,625 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Dem with version 3.0.1.1
+2025-10-20 16:26:49,628 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanTrcv with version 2.0.0.0
+2025-10-20 16:26:49,628 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Os with version 2.0.0.1
+2025-10-20 16:26:49,628 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module PduR with version 2.0.0.0
+2025-10-20 16:26:49,631 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Det with version 2.0.0.0
+2025-10-20 16:26:49,631 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module IoHwAb with version 2.0.0.0
+2025-10-20 16:26:49,631 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Dcm with version 2.0.1.1
+2025-10-20 16:26:49,631 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanCM with version 2.0.0.0
+2025-10-20 16:26:49,631 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanTp with version 2.0.1.0
+2025-10-20 16:26:49,631 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module WdgIf with version 2.0.0.1
+2025-10-20 16:26:49,631 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Com with version 2.0.0.0
+2025-10-20 16:26:49,631 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module NvM with version 2.0.2.0
+2025-10-20 16:26:49,631 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module Crc with version 2.0.0.0
+2025-10-20 16:26:49,631 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module CanIf with version 2.0.0.0
+2025-10-20 16:26:49,631 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module FiM with version 2.0.0.0
+2025-10-20 16:26:49,634 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module MemIf with version 2.0.1.0
+2025-10-20 16:26:49,634 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module ComM with version 2.0.1.0
+2025-10-20 16:26:49,634 [INFO] c.a.odin.generator.core.CodeGeneratorDescriptor - Initialize module WdgM with version 2.0.1.1
+2025-10-20 16:26:49,634 [INFO] c.a.o.g.core.module.provider.BswGeneratorRegistry - Get module [CanTrcv] with version 2.0.0.0
+2025-10-20 16:26:49,661 [INFO] c.autron.odin.generator.core.logging.LogForModule - 
+****************************************************************************************
+*                         HYUNDAI AUTOEVER Corp.                                       *
+*          AUTOSAR CanTrcv Generation Tool Version 2.0.0.0 [22-Aug-2025]               *
+*                    AUTOSAR Architecture Version 4.4.0.                               *
+****************************************************************************************
+
+2025-10-20 16:26:49,661 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Executing with FW version: 1.2.6.2
+2025-10-20 16:26:49,661 [INFO] com.autron.odin.generator.core.BswCodeGenModule - INF000000: Execute module: CanTrcv, version: 2.0.0.0 started at 22-Aug-2025
+2025-10-20 16:26:49,661 [INFO] com.autron.odin.generator.core.BswCodeGenModule - START Module: CanTrcv, version: 2.0.0.0
+2025-10-20 16:26:49,661 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Module options: 0 
+ {}
+2025-10-20 16:26:49,661 [INFO] com.autron.odin.generator.core.BswCodeGenModule - Code Generator is loading all the required files.
+2025-10-20 16:26:49,672 [INFO] c.a.o.g.bsw.cantrcv.generator.CanTrcvGenerator - Call getEcucModuleConfigurationValues on com.autron.odin.generator.bsw.cantrcv.generator.CanTrcvGenerator
+2025-10-20 16:26:49,672 [INFO] c.autron.odin.generator.core.logging.LogForModule - excuteGenerateFile init
+2025-10-20 16:26:49,672 [INFO] com.autron.odin.generator.core.module.ABaseModule - Start CanTrcv set ABaseModule FileGenerator Settings
+2025-10-20 16:26:49,768 [INFO] com.autron.odin.generator.core.module.ABaseModule - End ABaseModule FileGenerator Settings...
+2025-10-20 16:26:49,768 [INFO] com.autron.odin.generator.core.BswCodeGenModule - [CanTrcv] Module Generator initialization SUCCESS
+2025-10-20 16:26:54,631 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - ________________________________________________________________________________
+2025-10-20 16:26:54,631 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - [CanTrcv] Generate BSWMD File...
+2025-10-20 16:26:54,631 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - Starting BSWMD generation...
+2025-10-20 16:26:54,709 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\bswmd\Bswmd_CanTrcv.arxml successfully!
+2025-10-20 16:26:54,726 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - Generate BSWMD has FINISHED.
+2025-10-20 16:26:54,726 [INFO] com.autron.odin.generator.core.BswCodeGenBswmd - INF000000: [CanTrcv] BSWMD File Generation SUCCESS in 95 ms
+2025-10-20 16:27:00,785 [INFO] com.autron.odin.generator.core.BswCodeGenSwcd - ________________________________________________________________________________
+2025-10-20 16:27:00,788 [INFO] com.autron.odin.generator.core.BswCodeGenSwcd - [CanTrcv] Generate SWCD File...
+2025-10-20 16:27:00,788 [INFO] com.autron.odin.generator.core.BswCodeGenSwcd - Starting SWCD generation...
+2025-10-20 16:27:00,838 [INFO] com.autron.odin.generator.core.util.FileUtils - write: C:\project\Temp\e_estec_avas_asr_swp\v1.0.0\e_estec_avas_asr_swp_app_v.1.0.0\Generated\Bsw_Output\swcd\Swcd_Bsw_CanTrcv.arxml successfully!
+2025-10-20 16:27:00,838 [INFO] com.autron.odin.generator.core.BswCodeGenSwcd - Generate SWCD has FINISHED.
+2025-10-20 16:27:00,838 [INFO] com.autron.odin.generator.core.BswCodeGenSwcd - INF000000: [CanTrcv] SWCD File Generation SUCCESS in 53 ms
+2025-10-20 16:27:03,957 [INFO] c.autron.odin.generator.core.BswModuleValidation - [CanTrcv] Module Validation start
+2025-10-20 16:27:03,957 [INFO] c.autron.odin.generator.core.BswModuleValidation - Starting Validation...
+2025-10-20 16:27:03,957 [INFO] com.autron.odin.generator.core.module.ABaseModule - Starting validation for module: CanTrcv
+2025-10-20 16:27:03,957 [INFO] com.autron.odin.generator.core.module.ABaseModule - [CanTrcv] Generic Validation start
+2025-10-20 16:27:03,957 [INFO] com.autron.odin.generator.core.module.ABaseModule - [CanTrcv] Module Specific Validation start
+2025-10-20 16:27:03,961 [INFO] com.autron.odin.generator.core.module.ABaseModule - [CanTrcv] Generic Validation SUCCESS in 4 ms
+2025-10-20 16:27:03,981 [WARN] c.autron.odin.generator.core.logging.LogForModule - WRN070001: The parameter 'CanTrcvWakeUpSupport' is configured as CANTRCV_WAKEUP_BY_POLLING but do not have any channels configured CanTrcvWakeupByBusUsed as TRUE.
+2025-10-20 16:27:03,981 [INFO] com.autron.odin.generator.core.module.ABaseModule - [CanTrcv] Module Specific Validation SUCCESS in 24 ms
+2025-10-20 16:27:03,981 [INFO] com.autron.odin.generator.core.module.ABaseModule - Validation completed successfully for module 'CanTrcv' in 24ms
+2025-10-20 16:27:03,981 [INFO] c.autron.odin.generator.core.BswModuleValidation - INF000000: [CanTrcv] Validation SUCCESS in 24 ms
+2025-10-20 16:27:08,119 [INFO] com.autron.odin.generator.core.BswCodeGenCode - ________________________________________________________________________________
+2025-10-20 16:27:08,119 [INFO] com.autron.odin.generator.core.BswCodeGenCode - [CanTrcv] Generate CODE File...
+2025-10-20 16:27:08,132 [INFO] com.autron.odin.generator.core.BswCodeGenCode - INF000000: [CanTrcv] CODE Files Generation SUCCESS in 13 ms
